@@ -1,0 +1,43 @@
+.DS_Store
+.env
+.env.*.local
+node_modules
+.next
+*.log
+
+# Optional private local training artifacts
+training/output/
+__pycache__/
+*.pyc
+
+# Private local configuration and verification output
+.env.local
+.env.backup-*
+release-checks/
+
+# Locally generated Hostinger upload archives
+hostinger-upload/
+
+# Additional deployment security
+.env.*
+!.env.example
+!.env.production.example
+*.pem
+*.key
+*.pfx
+*.backup
+*.bak
+*.zip
+*.sqlite
+*.sqlite3
+*.db
+*.tsbuildinfo
+uploads/
+backups/
+verification-reports/
+coverage/
+credentials.json
+client_secret*.json
+token.json
+
+.upgrade-state.json

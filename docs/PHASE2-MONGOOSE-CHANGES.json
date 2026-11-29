@@ -1,0 +1,74 @@
+[
+  {
+    "file": "backend/controllers/leadController.js",
+    "count": 1
+  },
+  {
+    "file": "backend/controllers/reviewController.js",
+    "count": 1
+  },
+  {
+    "file": "backend/controllers/crudController.js",
+    "count": 1
+  },
+  {
+    "file": "backend/routes/applicationRoutes.js",
+    "count": 3
+  },
+  {
+    "file": "backend/routes/assistantRoutes.js",
+    "count": 1
+  },
+  {
+    "file": "backend/routes/supportRoutes.js",
+    "count": 3
+  },
+  {
+    "file": "backend/routes/quizTemplateRoutes.js",
+    "count": 1
+  },
+  {
+    "file": "backend/routes/settingsRoutes.js",
+    "count": 2
+  },
+  {
+    "file": "backend/routes/assistantKnowledgeRoutes.js",
+    "count": 1
+  },
+  {
+    "file": "backend/routes/portalRecoveryRoutes.js",
+    "count": 2
+  },
+  {
+    "file": "backend/routes/employeeCardRoutes.js",
+    "count": 1
+  },
+  {
+    "file": "backend/routes/certificateRoutes.js",
+    "count": 2
+  },
+  {
+    "file": "backend/services/supportReplyQueue.js",
+    "count": 2
+  },
+  {
+    "file": "backend/services/ownerNotifications.js",
+    "count": 1
+  },
+  {
+    "file": "backend/services/supportHandoff.js",
+    "count": 1
+  },
+  {
+    "file": "backend/services/assistantDelivery.js",
+    "count": 2
+  },
+  {
+    "file": "backend/services/supportLead.js",
+    "count": 1
+  },
+  {
+    "file": "backend/services/emailOutbox.js",
+    "count": 1
+  }
+]

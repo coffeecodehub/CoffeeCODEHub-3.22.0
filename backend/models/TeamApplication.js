@@ -1,0 +1,13 @@
+const mongoose=require('mongoose');
+const {Schema}=mongoose;
+const QuestionSchema=new Schema({question:String,options:[String],correct:Number},{_id:false});
+const TestSchema=new Schema({title:String,instructions:String,dueDate:Date,status:{type:String,enum:['not-assigned','draft','assigned','submitted','reviewed'],default:'not-assigned'},questions:{type:[Schema.Types.Mixed],default:undefined},answers:{type:[Schema.Types.Mixed],default:undefined},submissionLink:String,score:Number,maxScore:Number,reviewNotes:String,reviewedAt:Date,reviewedBy:{type:Schema.Types.ObjectId,ref:'Admin'},assignedAt:Date,submittedAt:Date,generatedAt:Date,generatedBy:{type:Schema.Types.ObjectId,ref:'Admin'},templateCategory:String,templateKey:String,templateRevision:Number,emailStatus:{type:String,enum:['not-sent','queued','sent','failed'],default:'not-sent'},emailSentAt:Date,emailSendingAt:Date,emailError:String},{_id:false});
+const CertificateSchema=new Schema({issued:{type:Boolean,default:false},requestStatus:{type:String,enum:['not-requested','pending','approved','rejected'],default:'not-requested'},requestedAt:Date,reviewedAt:Date,reviewedBy:{type:Schema.Types.ObjectId,ref:'Admin'},issuedAt:Date,recipientName:String,roleLabel:String,layoutVersion:Number,certificateType:{type:String,default:'Certificate of Appreciation'},certificateNumber:String,settingsSnapshot:Schema.Types.Mixed,emailStatus:{type:String,enum:['not-sent','sending','sent','failed','uncertain','blocked'],default:'not-sent'},emailSentAt:Date,emailProviderId:String,emailError:String,emailSendingAt:Date,emailOwner:String,revokedAt:Date,revocationReason:String},{_id:false});
+module.exports=mongoose.model('TeamApplication',new Schema({
+ fullName:{type:String,required:true,trim:true,maxLength:120},email:{type:String,required:true,trim:true,lowercase:true,index:true},phone:String,city:String,skills:String,education:String,availability:String,consentAt:Date,
+ appliedFor:{type:String,enum:['employee','intern','both'],default:'both'},desiredRole:String,experienceLevel:String,portfolioUrl:String,linkedinUrl:String,resumeUrl:String,coverLetter:String,
+ status:{type:String,enum:['new','under-review','test-assigned','shortlisted','approved','rejected','joined'],default:'new',index:true},employmentType:{type:String,enum:['pending','employee','intern'],default:'pending'},adminNotes:String,
+ assignedTest:{type:TestSchema,default:()=>({})},certificate:{type:CertificateSchema,default:()=>({})},
+ accessTokenHash:{type:String,select:false},accessTokenExpiresAt:Date,
+ testQuestions:{type:[QuestionSchema],default:[],select:false},testAnswers:{type:[Number],default:[]}
+},{timestamps:true}));

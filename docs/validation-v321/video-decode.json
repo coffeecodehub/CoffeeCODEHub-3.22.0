@@ -1,0 +1,176 @@
+{
+  "total": 34,
+  "passed": true,
+  "videos": [
+    {
+      "file": "frontend/public/assets/videos/branding.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/commerce-preview-v38.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/commerce.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/design.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/marketing.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/mobile-preview-v38.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/mobile.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/premium/app.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/premium/design.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/premium/search.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/premium/social.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/premium/video.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/premium/web.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/requested/app.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/requested/editing.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/requested/seo.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/requested/social.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/requested/uiux.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/requested/website.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/seo.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/software.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/studio-process-v38.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/studio-v318/app.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/studio-v318/design.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/studio-v318/search.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/studio-v318/social.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/studio-v318/video.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/studio-v318/web.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/teamwork.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/video.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/web.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/assets/videos/wordpress.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/media/bg-video.mp4",
+      "decoded": true,
+      "error": ""
+    },
+    {
+      "file": "frontend/public/media/hero-loop-v36.mp4",
+      "decoded": true,
+      "error": ""
+    }
+  ]
+}

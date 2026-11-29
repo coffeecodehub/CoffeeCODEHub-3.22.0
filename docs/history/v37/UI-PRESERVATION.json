@@ -1,0 +1,74 @@
+[
+  {
+    "path": "frontend/app/globals.css",
+    "baseline": "370e233b7b256920de6301f394a511822f7e4093ad803acff6a1532caf640f4c",
+    "current": "370e233b7b256920de6301f394a511822f7e4093ad803acff6a1532caf640f4c",
+    "unchanged": true
+  },
+  {
+    "path": "frontend/src/Home.jsx",
+    "baseline": "1c0c271dc912c29446a3a2fc2da1b665f73f0249f704f6376781d7398a56fe42",
+    "current": "1c0c271dc912c29446a3a2fc2da1b665f73f0249f704f6376781d7398a56fe42",
+    "unchanged": true
+  },
+  {
+    "path": "frontend/src/About.jsx",
+    "baseline": "b60c0bfcba3919f7b13305c27afe1cc80f209fced5b647a72100becd7721ab01",
+    "current": "b60c0bfcba3919f7b13305c27afe1cc80f209fced5b647a72100becd7721ab01",
+    "unchanged": true
+  },
+  {
+    "path": "frontend/src/Team.jsx",
+    "baseline": "f5bee81be149abdcb2833bb2a366790966290f782b63adbc0f7ea73ab35d7e6b",
+    "current": "f5bee81be149abdcb2833bb2a366790966290f782b63adbc0f7ea73ab35d7e6b",
+    "unchanged": true
+  },
+  {
+    "path": "frontend/src/Services.jsx",
+    "baseline": "3f2c0a01e56d48f0d39938bc1376530181412789aa64989dbf5d66483967184d",
+    "current": "3f2c0a01e56d48f0d39938bc1376530181412789aa64989dbf5d66483967184d",
+    "unchanged": true
+  },
+  {
+    "path": "frontend/src/Review.jsx",
+    "baseline": "ed01ca875291139b036cb8968db753a545a975c5bb4a7c4deff91292b3b60164",
+    "current": "ed01ca875291139b036cb8968db753a545a975c5bb4a7c4deff91292b3b60164",
+    "unchanged": true
+  },
+  {
+    "path": "frontend/src/Contact.jsx",
+    "baseline": "1d13cc359f62d06700e933727892763b21c5940ae3f65bd1e34dd41ad8d6baf5",
+    "current": "1d13cc359f62d06700e933727892763b21c5940ae3f65bd1e34dd41ad8d6baf5",
+    "unchanged": true
+  },
+  {
+    "path": "frontend/src/Navbar.jsx",
+    "baseline": "dc9d88e141029d091bd38f9cdf720bdc7f1ae7060ef8ec028290b37936920e46",
+    "current": "dc9d88e141029d091bd38f9cdf720bdc7f1ae7060ef8ec028290b37936920e46",
+    "unchanged": true
+  },
+  {
+    "path": "frontend/src/Footer.jsx",
+    "baseline": "37eee32c8fd379bccebbb377b4e9e29d59bc27df0e54b1bbc68cd339cb5bd2e5",
+    "current": "37eee32c8fd379bccebbb377b4e9e29d59bc27df0e54b1bbc68cd339cb5bd2e5",
+    "unchanged": true
+  },
+  {
+    "path": "frontend/src/components/HeroBackground.jsx",
+    "baseline": "f8549d76cae03e956812966e70489e0d059166d2d7d63498386ce5aca33769e7",
+    "current": "f8549d76cae03e956812966e70489e0d059166d2d7d63498386ce5aca33769e7",
+    "unchanged": true
+  },
+  {
+    "path": "frontend/src/components/MediaShowcase.jsx",
+    "baseline": "c252ff0cd1c9d9fec86b6b15fc44529072fffba92d7bc54ac769d39f891a799e",
+    "current": "c252ff0cd1c9d9fec86b6b15fc44529072fffba92d7bc54ac769d39f891a799e",
+    "unchanged": true
+  },
+  {
+    "path": "frontend/src/components/BackButton.jsx",
+    "baseline": "9cffd0b3b057635de6832728990f58bf0571cac423a775de99df0b95ffbd2d5d",
+    "current": "9cffd0b3b057635de6832728990f58bf0571cac423a775de99df0b95ffbd2d5d",
+    "unchanged": true
+  }
+]

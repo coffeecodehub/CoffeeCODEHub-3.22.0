@@ -1,0 +1,53 @@
+{
+  "tests": [
+    {
+      "test": "Input focused on conversation start",
+      "pass": true
+    },
+    {
+      "test": "Composer remains editable while waiting",
+      "pass": true
+    },
+    {
+      "test": "Reply preserves new draft and focus",
+      "pass": true
+    },
+    {
+      "test": "Mouse send keeps composer focus",
+      "pass": true
+    },
+    {
+      "test": "Failed message restores draft",
+      "pass": true
+    },
+    {
+      "test": "Failed request preserves a newer typed draft",
+      "pass": true
+    },
+    {
+      "test": "Review shown without removing composer",
+      "pass": true
+    },
+    {
+      "test": "Incoming reply does not steal focus or discard review changes",
+      "pass": true
+    },
+    {
+      "test": "Typing from the dialog activates composer",
+      "pass": true
+    },
+    {
+      "test": "Closing returns focus to agent icon",
+      "pass": true
+    },
+    {
+      "test": "Reopening a saved conversation focuses composer",
+      "pass": true
+    },
+    {
+      "test": "Icon has accessible name with no visible text label",
+      "pass": true
+    }
+  ],
+  "pageErrors": []
+}

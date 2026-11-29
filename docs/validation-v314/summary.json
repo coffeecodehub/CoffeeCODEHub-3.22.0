@@ -1,0 +1,43 @@
+{
+  "backend": {
+    "tests": 187,
+    "passed": 187,
+    "failed": 0,
+    "skipped": 0
+  },
+  "frontend": {
+    "tests": 85,
+    "passed": 85,
+    "failed": 0,
+    "skipped": 0
+  },
+  "browser": {
+    "passed": 13,
+    "failed": 0,
+    "pageErrors": 0,
+    "scope": "Actual React 19 components + real Express routes, in-memory database test doubles and controlled model streaming; isolated about:blank fixture because sandbox navigations are blocked"
+  },
+  "syntax": {
+    "files": 224,
+    "passed": 224,
+    "failures": []
+  },
+  "videos": {
+    "verified": 11,
+    "codec": "H.264",
+    "pixelFormat": "yuv420p",
+    "audioTracks": 0
+  },
+  "fullNextBuild": {
+    "status": "not completed",
+    "reason": "Linux SWC binary missing from Windows dependency bundle; downloading @next/swc-linux-x64-gnu failed with EAI_AGAIN registry.npmjs.org"
+  },
+  "notVerified": [
+    "Real MongoDB persistence and index creation",
+    "Live Ollama response latency on the user PC",
+    "SMTP/Meta/Twilio deliveries",
+    "Production Next.js hydration/build",
+    "Hostinger deployment",
+    "Current dependency advisory audit (registry unreachable)"
+  ]
+}

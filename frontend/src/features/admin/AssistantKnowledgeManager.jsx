@@ -1,0 +1,17 @@
+'use client';
+import {useEffect,useState} from 'react';
+import {FiPlus,FiTrash2} from 'react-icons/fi';
+import {api} from '../../lib/api';
+export default function AssistantKnowledgeManager(){
+ const [items,setItems]=useState([]),[loading,setLoading]=useState(true),[error,setError]=useState(''),[notice,setNotice]=useState('');
+ async function load(){try{const r=await api('/assistant-knowledge',{cache:'no-store'});setItems(r.data||[]);}catch(e){setError(e.message);}finally{setLoading(false);}}
+ useEffect(()=>{load();},[]);
+ const edit=(i,k,v)=>setItems(a=>a.map((x,j)=>j===i?{...x,[k]:v}:x));
+ async function save(i){setError('');setNotice('');try{const x=items[i];const r=await api(x._id?`/assistant-knowledge/${x._id}`:'/assistant-knowledge',{method:x._id?'PUT':'POST',body:JSON.stringify(x)});setItems(a=>a.map((e,j)=>j===i?r.data:e));setNotice('Knowledge saved and published to the assistant.');}catch(e){setError(e.message);}}
+ async function remove(i){try{const x=items[i];if(x._id)await api(`/assistant-knowledge/${x._id}`,{method:'DELETE'});setItems(a=>a.filter((_,j)=>j!==i));}catch(e){setError(e.message);}}
+ return <section className="rounded-3xl bg-white border p-6"><h2 className="text-2xl font-black">AI Knowledge & Answers</h2><p className="mt-2 text-sm text-slate-600 leading-7">Teach the CoffeeCODEHub assistant verified website facts by adding questions and answers. This builds an editable knowledge base, not a newly trained language model. Add only public information—never passwords, private applicant data or API keys.</p>
+ {error&&<p role="alert" className="mt-4 text-red-700">{error}</p>}{notice&&<p className="mt-4 text-green-700">{notice}</p>}
+ <button type="button" disabled={items.length>=100} onClick={()=>setItems(a=>[{question:'',answer:'',tags:[],isPublished:true,displayOrder:0},...a])} className="mt-5 rounded-xl bg-blue-700 px-4 py-3 font-bold text-white flex gap-2 items-center"><FiPlus/> New knowledge answer</button>
+ {loading?<p className="mt-5">Loading…</p>:<div className="mt-5 space-y-5">{items.map((x,i)=><article key={x._id||`new-${i}`} className="rounded-2xl border p-5 space-y-3"><label className="text-sm font-bold block">Visitor question<input value={x.question||''} maxLength={240} onChange={e=>edit(i,'question',e.target.value)} className="mt-2 border rounded-xl w-full p-3" placeholder="What happens after a website launch?"/></label><label className="text-sm font-bold block">Verified answer<textarea rows={4} maxLength={1800} value={x.answer||''} onChange={e=>edit(i,'answer',e.target.value)} className="mt-2 border rounded-xl w-full p-3" placeholder="Answer clearly, without promising unverified outcomes."/></label><label className="text-sm font-bold block">Keywords (comma-separated)<input value={(x.tags||[]).join(', ')} onChange={e=>edit(i,'tags',e.target.value.split(',').map(x=>x.trim()).filter(Boolean).slice(0,12))} className="mt-2 border rounded-xl w-full p-3"/></label><div className="flex flex-wrap items-center gap-3"><label className="text-sm font-semibold"><input type="checkbox" checked={x.isPublished!==false} onChange={e=>edit(i,'isPublished',e.target.checked)}/> Published</label><button type="button" onClick={()=>save(i)} className="ml-auto rounded-xl bg-blue-700 text-white px-4 py-2.5 font-bold">Save</button><button type="button" onClick={()=>remove(i)} aria-label="Delete knowledge entry" className="p-3 text-red-700"><FiTrash2/></button></div></article>)}</div>}
+ </section>;
+}

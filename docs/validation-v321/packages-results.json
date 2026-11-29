@@ -1,0 +1,87 @@
+{
+  "archiveInspection": {
+    "frontend": {
+      "archive": "01-Frontend.zip",
+      "bytes": 25684873,
+      "sha256": "406f864aaf1274e1eea06ddf97931cda15ee0b1f493807c3780a72ec1c49a809",
+      "entryCount": 246,
+      "requiredFilesPresent": true,
+      "excludedSecretEnvDependenciesGitTemporaryReports": true,
+      "unsafePaths": [],
+      "sha256StillMatchesTestedBytes": true
+    },
+    "api": {
+      "archive": "02-API.zip",
+      "bytes": 9435275,
+      "sha256": "f9dc9009ca7eefc0ac954e14b9ef1aa2fccc8bf9e0561b184ee92c60be44ca4d",
+      "entryCount": 170,
+      "requiredFilesPresent": true,
+      "excludedSecretEnvDependenciesGitTemporaryReports": true,
+      "unsafePaths": [],
+      "sha256StillMatchesTestedBytes": true
+    }
+  },
+  "status": "passed",
+  "isolatedPaths": {
+    "frontend": "/workspace/scratch/0c24150bef8e/qa-packages/frontend",
+    "api": "/workspace/scratch/0c24150bef8e/qa-packages/api"
+  },
+  "apiPackageHasFrontendDirectory": false,
+  "apiRuntime": {
+    "isolatedApiDirectory": "/workspace/scratch/0c24150bef8e/qa-packages/api",
+    "frontendDirectoryPresent": false,
+    "externalEmailsSent": 0,
+    "realCalendarEventsCreated": 0,
+    "simulationExitCode": 0,
+    "simulationPassed": true,
+    "simulationSteps": 6,
+    "httpIntegrationExitCode": 0,
+    "mongoVersion": "7.0.24",
+    "httpIntegrationPassed": true,
+    "httpChecks": 29,
+    "failedHttpChecks": [],
+    "httpError": null,
+    "passed": true
+  },
+  "installations": {
+    "frontend": {
+      "command": "npm ci --include=dev --no-fund --no-audit",
+      "exitCode": 0,
+      "installedPackages": 45
+    },
+    "api": {
+      "command": "npm ci --no-fund --no-audit",
+      "exitCode": 0,
+      "installedPackages": 162
+    }
+  },
+  "frontendProductionBuild": {
+    "command": "npm run build",
+    "exitCode": 0,
+    "nextVersion": "15.5.29",
+    "compiledSuccessfully": true,
+    "staticPagesGenerated": 17,
+    "sourceCheck": {
+      "criticalFiles": 25,
+      "sourceFiles": 113,
+      "localImports": 270,
+      "windowsCasing": "pass"
+    },
+    "environment": "NODE_ENV=production; public API/site use CoffeeCODEHub HTTPS origins; internal API is isolated unavailable loopback so only source fallbacks are used during build"
+  },
+  "passed": true,
+  "sourceFilesModifiedByGate": false,
+  "externalProviderDeliveryVerified": false,
+  "hostingerDeploymentPerformed": false,
+  "logs": [
+    "packages-frontend-install.log",
+    "packages-api-install.log",
+    "packages-frontend-build.log",
+    "packages-api-simulation.log",
+    "packages-api-http.log",
+    "package-api-http.json",
+    "packages-api-results.json",
+    "packages-mongo.log"
+  ],
+  "completedAtUtc": "2026-11-25T17:06:21.734783+00:00"
+}

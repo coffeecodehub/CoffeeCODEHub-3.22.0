@@ -1,0 +1,495 @@
+{
+  "baselineArchive": "CoffeeCODEHub-V3.15-Complete.zip",
+  "baselineSha256": "3dcbdb7c1fc3a8b788d0333179ad7352c6529db6cb74f9db35d1c3a074201beb",
+  "originalFrontendFiles": 206,
+  "unchangedFrontendFiles": 202,
+  "changedFrontendFiles": [
+    "frontend/tests/v38.test.mjs",
+    "frontend/tests/v312-support.test.mjs",
+    "frontend/src/components/LoopVideo.jsx",
+    "frontend/src/lib/stock-media.mjs"
+  ],
+  "protectedFilesIdentical": 120,
+  "protectedFiles": [
+    {
+      "path": "backend/services/documentService.js",
+      "sha256": "82a1d94085063cdc451716ebd978da371861752778591b38f26ce1b73e81dcf2"
+    },
+    {
+      "path": "frontend/src/Home.jsx",
+      "sha256": "97c5561e93ca3091b804b00a2e318142736e875769c88dcac1fcd2359faae520"
+    },
+    {
+      "path": "frontend/src/Team.jsx",
+      "sha256": "67c2cc5b6af5644dc1db6b027f88e7e3c5e35710ba30cf6036c384d9a1957129"
+    },
+    {
+      "path": "frontend/src/About.jsx",
+      "sha256": "2ce97e1605940cf11e117cfc38c3b6401129b639f95e00a221224e47a7880daa"
+    },
+    {
+      "path": "frontend/src/Services.jsx",
+      "sha256": "ddfa1c48208c149b7c593585e67653327245979815c3be81f78ff2aca05926ce"
+    },
+    {
+      "path": "frontend/app/layout.jsx",
+      "sha256": "b99e0a08f3dd88400d146bfdfea169f232993fd17535a626252724a6fbc04ea8"
+    },
+    {
+      "path": "frontend/app/refinements.css",
+      "sha256": "96d8351b0df396d7c19c61f219061423fbf4068ed0e756cad6ce2617f039b380"
+    },
+    {
+      "path": "frontend/app/certificate.css",
+      "sha256": "d0ee1ccbcef366846cd9537238c5a73595a5631d6ecbf44627a3a06003bb63b4"
+    },
+    {
+      "path": "frontend/app/robots.js",
+      "sha256": "f69ffecb38b6c6f616e4e843479ccc281fb329958d0e9c003229949cd954e029"
+    },
+    {
+      "path": "frontend/app/globals.css",
+      "sha256": "bfba7958822757080104ee0c0061a12c22a44f1458b682488e070f25014d3d4e"
+    },
+    {
+      "path": "frontend/app/sitemap.js",
+      "sha256": "3810d01b2c1dd665f4590414986dfcb6e07efb717f38576cd7b589680e7df0af"
+    },
+    {
+      "path": "frontend/app/admin.css",
+      "sha256": "4cebee5fb6274c8e343a33e4beb4186821b197afe75493b33b059005cadcc40b"
+    },
+    {
+      "path": "frontend/app/not-found.jsx",
+      "sha256": "3a17e54b56fe970ee4e47614d0fa4313131c1f98f5616483f917d8e106817a97"
+    },
+    {
+      "path": "frontend/public/favicon.ico",
+      "sha256": "3a266dc08f5109f05faa7ee6a4f694fd11c11b055ffbafa5f62687030ab3e908"
+    },
+    {
+      "path": "frontend/public/favicon.png",
+      "sha256": "65ac8c94dd6bbbfe1d67bed3b16fff9354edd0dfd1b2cb752eba1e9edadf6075"
+    },
+    {
+      "path": "frontend/public/certificate-wordmark.png",
+      "sha256": "751dd0a6ee795274a9074d3b3a987f8db152d136f7e31fd4454479963b0b814f"
+    },
+    {
+      "path": "frontend/public/og-image.png",
+      "sha256": "79cdce2448ecb736ee9f7c774e1e87eb3246f0ffcd3b121b4b1334c09f62818c"
+    },
+    {
+      "path": "frontend/public/coffeecodehub-logo-new.png",
+      "sha256": "751dd0a6ee795274a9074d3b3a987f8db152d136f7e31fd4454479963b0b814f"
+    },
+    {
+      "path": "frontend/public/favicon-brand.png",
+      "sha256": "65ac8c94dd6bbbfe1d67bed3b16fff9354edd0dfd1b2cb752eba1e9edadf6075"
+    },
+    {
+      "path": "frontend/public/coffeecodehub-brand-original.png",
+      "sha256": "751dd0a6ee795274a9074d3b3a987f8db152d136f7e31fd4454479963b0b814f"
+    },
+    {
+      "path": "frontend/public/favicon.svg",
+      "sha256": "4163ed00dc8ec9d099b750e2cf068f2ad9c3082143415f332892d3da9049e1cb"
+    },
+    {
+      "path": "frontend/public/certificate-reference-clean.png",
+      "sha256": "c7822901daa1534a5002b65efcfaf3f8feb1bec4aa8d57a62eed07e166c26b03"
+    },
+    {
+      "path": "frontend/public/coffeecodehub-logo.png",
+      "sha256": "751dd0a6ee795274a9074d3b3a987f8db152d136f7e31fd4454479963b0b814f"
+    },
+    {
+      "path": "frontend/public/icons.svg",
+      "sha256": "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a"
+    },
+    {
+      "path": "frontend/public/media/hero-loop-v36.mp4",
+      "sha256": "00b5b780ee3957995bc62d2600428c87b25cca63c8080c20a2582e59a297f904"
+    },
+    {
+      "path": "frontend/public/media/pic6.webp",
+      "sha256": "a453ec45a78e88f12c020b2fcdf8d2389c9b357ebc3988da0b1a507867744d69"
+    },
+    {
+      "path": "frontend/public/media/bg-video.mp4",
+      "sha256": "bf7e0b7be708997bfd03969e981db60b978f897a1a0af546eb35ca26232ab9bb"
+    },
+    {
+      "path": "frontend/public/media/pic3.webp",
+      "sha256": "a3f34cc16e2b1a2b3a85f4a2d85ea4549abc82826836569d34cca61b2ee4d164"
+    },
+    {
+      "path": "frontend/public/media/pic2.webp",
+      "sha256": "a593740c57f023c8cc08abb2b05f61d1068b01daae1cc0e02916f40059d0abee"
+    },
+    {
+      "path": "frontend/public/media/pic1.webp",
+      "sha256": "b6b20adb2c5b6c82bd93237b49941419bbc8f4ff63b97f17aea201a7de574062"
+    },
+    {
+      "path": "frontend/public/media/pic6.png",
+      "sha256": "21734a6ed32e55ef844c83333a6d5686511c935e339f2987abb10c57a86d82d2"
+    },
+    {
+      "path": "frontend/public/media/pic2.png",
+      "sha256": "4c29482a1fb1e1f8ae695511fc56ae5d58907e34473806908b9ed2725f922bb4"
+    },
+    {
+      "path": "frontend/public/media/pic3.png",
+      "sha256": "c2405c99f513479930762a02ece73c1b4902fc5e949264bb3db5cdf9d18af26d"
+    },
+    {
+      "path": "frontend/public/media/hero-background.webp",
+      "sha256": "517bde77a41ffb5bc93de8fe5003650926c83726fe3b60252787ed8258dff452"
+    },
+    {
+      "path": "frontend/public/media/pic1.png",
+      "sha256": "1ccf6b1d92050a90f93a08f010f16a83a801a3df7235ef53ddbd18484d814bfd"
+    },
+    {
+      "path": "frontend/public/media/pic4.webp",
+      "sha256": "8d81398260098ebbb046dd89dd73c37bcb8cb72f7c7dfa4d47a0ee90f02120d1"
+    },
+    {
+      "path": "frontend/public/media/hero-loop-v36.webm",
+      "sha256": "da343e37b5e824a7e06a1532e43f4365a411dd32e96e48d4050712896c694f42"
+    },
+    {
+      "path": "frontend/public/media/pic5.webp",
+      "sha256": "cc134ae1e465149dbb6faeab0f557defd104c75a4b5c7eb9822e3fb51d9e2df3"
+    },
+    {
+      "path": "frontend/public/media/pic5.png",
+      "sha256": "7be43cce47710b30e153a39579df79b8b2895acc230926928ce1bd841ec0c766"
+    },
+    {
+      "path": "frontend/public/media/pic4.png",
+      "sha256": "3810ec6faeac6af5860019c08ba9b14a03b8cb85e1af5200febad6951989523b"
+    },
+    {
+      "path": "frontend/public/brand/favicon-v36.png",
+      "sha256": "5d394611763e9dc5b144290ec548b715a0fa5738b70e696c4503566cc20cd1f3"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-mark.svg",
+      "sha256": "4163ed00dc8ec9d099b750e2cf068f2ad9c3082143415f332892d3da9049e1cb"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-wordmark-v36.svg",
+      "sha256": "50da82cb065defb4cd2aef981673a664c7ea701f0aa7b68e83bc5dbae723c2dd"
+    },
+    {
+      "path": "frontend/public/brand/social-card-v37.png",
+      "sha256": "559e55fac858647ea83c91e14b6b75e44218c4fd74cd6dbe7eee2d871a78b273"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-stamp-v37.png",
+      "sha256": "27904484b5c7d67ae62742fbc9e5855cb6d9700b4a273b04d62e0331c26cd30a"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-stamp-v36.png",
+      "sha256": "42a5a14b47c662635c18cafd6e8813fdf6e3fe8890f10c0681c0d9119d51eee1"
+    },
+    {
+      "path": "frontend/public/brand/support-agent-original.png",
+      "sha256": "f38b05210ba97a8de34600ac10ec8b162d0b7250f57e10875d8b5f77dca9ac07"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-mark-v36.svg",
+      "sha256": "4163ed00dc8ec9d099b750e2cf068f2ad9c3082143415f332892d3da9049e1cb"
+    },
+    {
+      "path": "frontend/public/brand/favicon.png",
+      "sha256": "d0e680c95685f2fbf716ba85d1b8c0777ae84bf7f179e63794b8da56a8680b7d"
+    },
+    {
+      "path": "frontend/public/brand/apple-touch-icon.png",
+      "sha256": "d4d576f2b60f31be26b6d82b8bb4ac43419e14d43d98bd6cce44205022bf350a"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-wordmark.svg",
+      "sha256": "50da82cb065defb4cd2aef981673a664c7ea701f0aa7b68e83bc5dbae723c2dd"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-stamp-v40.png",
+      "sha256": "27904484b5c7d67ae62742fbc9e5855cb6d9700b4a273b04d62e0331c26cd30a"
+    },
+    {
+      "path": "frontend/public/brand/social-card-v36.png",
+      "sha256": "79cdce2448ecb736ee9f7c774e1e87eb3246f0ffcd3b121b4b1334c09f62818c"
+    },
+    {
+      "path": "frontend/public/brand/support-agent-v38.webp",
+      "sha256": "dc2e9f28838b323b35d597253483db2f88ecf491b9645f10b4892d4dedf68db1"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-wordmark-light-v36.svg",
+      "sha256": "50da82cb065defb4cd2aef981673a664c7ea701f0aa7b68e83bc5dbae723c2dd"
+    },
+    {
+      "path": "frontend/public/brand/gold-certificate-badge.png",
+      "sha256": "f6b57b0470338bf37ebc2ac58a37500a400d6b9ef1b66d8fee1b4e8bcb0e92df"
+    },
+    {
+      "path": "frontend/public/brand/apple-touch-icon-v36.png",
+      "sha256": "ed6246c840584b8ab103b290e39773af4846a2950f6c9261dbf4a310df09bc34"
+    },
+    {
+      "path": "frontend/public/brand/approved-logo-original.png",
+      "sha256": "a72f926950a89bc6e0fba7d0b151b1d7e2734042acbb47cf2ad595a4bdb36226"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-stamp.png",
+      "sha256": "27904484b5c7d67ae62742fbc9e5855cb6d9700b4a273b04d62e0331c26cd30a"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-stamp-v36.svg",
+      "sha256": "da3c35d9a1ae5b30fdb529315dce4e7a366884be00157e6a15f543bdbad16cfe"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-wordmark-v37.png",
+      "sha256": "751dd0a6ee795274a9074d3b3a987f8db152d136f7e31fd4454479963b0b814f"
+    },
+    {
+      "path": "frontend/public/brand/favicon-v37.png",
+      "sha256": "65ac8c94dd6bbbfe1d67bed3b16fff9354edd0dfd1b2cb752eba1e9edadf6075"
+    },
+    {
+      "path": "frontend/public/brand/apple-touch-icon-v37.png",
+      "sha256": "c8641124dddb6f499e5ad249136669ae05ac795221488a886dcdae06b1ec4fc2"
+    },
+    {
+      "path": "frontend/public/brand/social-card.png",
+      "sha256": "4fc3dbfb3f6be6daff63c7825a065973cd29f26858164dd9ed024e02d2c9460e"
+    },
+    {
+      "path": "frontend/public/brand/ceo-signature-ghaliya.png",
+      "sha256": "1c6754cb4b00c787f0669e8303d9fd5cd6a955c15e7784a0fcc26789f02cd021"
+    },
+    {
+      "path": "frontend/public/brand/digital-studio.svg",
+      "sha256": "0b3629962c77fce0b604efe70e7acbde68702b153e5547c38526037ca1e88886"
+    },
+    {
+      "path": "frontend/public/brand/founder-signature-hafiz.png",
+      "sha256": "e7a4910539e3b8848d00f2ee1c0380741f1b2a88d858e737697c5e5a420e1a2a"
+    },
+    {
+      "path": "frontend/public/media/stock/manifest.json",
+      "sha256": "8ecefc68a8c74ac6f37113e785c4b7068d5c86ccec3b81059666ac2c997128e9"
+    },
+    {
+      "path": "frontend/public/assets/videos/teamwork.jpg",
+      "sha256": "2b26f0d7ea91b2f5cd189bc5e82550d528ccac4e7654b649b876fff25d26340e"
+    },
+    {
+      "path": "frontend/public/assets/videos/seo.mp4",
+      "sha256": "76d0599b0cad94ec56dc324e9467f9ad9acb56d9ea1676d374e097a61beb6c60"
+    },
+    {
+      "path": "frontend/public/assets/videos/commerce.jpg",
+      "sha256": "b98cdfcb613e6b97f13126bfab68fe2ee01ab6ef87c312b4a746efa01fb40ffa"
+    },
+    {
+      "path": "frontend/public/assets/videos/marketing.jpg",
+      "sha256": "09ca961437c5e2e9fa627f2a197487dfeb8ec9e0816eabd6338ff31df15a07c8"
+    },
+    {
+      "path": "frontend/public/assets/videos/branding.jpg",
+      "sha256": "1de92b3b0afd6d3e1c1c8efe22629c2618fcd5e0a64a69ded0b70313f4ebb333"
+    },
+    {
+      "path": "frontend/public/assets/videos/design.mp4",
+      "sha256": "ff459e6216c1e3316b2cc77f5cd205cfbc1174d69193c8028ce69ddd70e452a3"
+    },
+    {
+      "path": "frontend/public/assets/videos/teamwork.mp4",
+      "sha256": "c2f2afa3633f78a875071aeeed426a8d31cb0f499a942dcbc5a796e2fa37c6a4"
+    },
+    {
+      "path": "frontend/public/assets/videos/seo.jpg",
+      "sha256": "be4a58d5b63cdcc885c5c1793754d6e8587e065caaf74567e871d1e6f039d1b4"
+    },
+    {
+      "path": "frontend/public/assets/videos/wordpress.jpg",
+      "sha256": "7ce820994f34b6bf430c3182bc746fe98d02ea02785ff0b000588c84a8822780"
+    },
+    {
+      "path": "frontend/public/assets/videos/software.mp4",
+      "sha256": "d6ce7bb2ff004bf0829b2638ea97903dea3a1265c43ab7e079881f0884478317"
+    },
+    {
+      "path": "frontend/public/assets/videos/software.jpg",
+      "sha256": "3a70b23795b10a4fe5338b8920c34edd0817d3963b0857cca0cccee98d6d9307"
+    },
+    {
+      "path": "frontend/public/assets/videos/commerce-preview-v38.mp4",
+      "sha256": "6a78b0103a18eb1b4947ef47eaa58c830432b7753fdc0c11b948c536f01acc66"
+    },
+    {
+      "path": "frontend/public/assets/videos/web.mp4",
+      "sha256": "fd512c1c66f469439ca2581e26728061591d76b9a78373a35c5bd8708e107a51"
+    },
+    {
+      "path": "frontend/public/assets/videos/README.md",
+      "sha256": "47f027283925fc283b3b6dddc8c3aff63f33773657594ed2ed9d7cb44e05e508"
+    },
+    {
+      "path": "frontend/public/assets/videos/manifest-v314.json",
+      "sha256": "411268090836231825067ef393ee824fa407d17bc93a4114d7d9db75d57de7e2"
+    },
+    {
+      "path": "frontend/public/assets/videos/mobile.jpg",
+      "sha256": "a5080dbbd6c502fd0b90ae5728e5a1b5784ad0bfca9decd2f877c06ee3fede8d"
+    },
+    {
+      "path": "frontend/public/assets/videos/commerce.mp4",
+      "sha256": "d5cb40c760f4d76f579069202fbb4a1a09f11308bb6de5daf818b234eb7a1d7d"
+    },
+    {
+      "path": "frontend/public/assets/videos/web.jpg",
+      "sha256": "ab79bfbdb0f199e28764b3d964aae15efc7c551989a4cfccc13697355b28b4cc"
+    },
+    {
+      "path": "frontend/public/assets/videos/mobile.mp4",
+      "sha256": "250c1e8932358dbfc7d92aa831f5c117bffa591137e0e4f718547b10e99b590a"
+    },
+    {
+      "path": "frontend/public/assets/videos/mobile-preview-v38.mp4",
+      "sha256": "0db6188c52fb0ca69b978db0b180acf23a6a94339c42a06d709b8b985e875998"
+    },
+    {
+      "path": "frontend/public/assets/videos/video.jpg",
+      "sha256": "d157bb3d37e0f925cc165fdcfea6844f986934ade53637f2eeb07d208402bae0"
+    },
+    {
+      "path": "frontend/public/assets/videos/video.mp4",
+      "sha256": "8fb34bf1339a632794eb459da10c36b5d689638db04c4728c9ee4ac0459d8463"
+    },
+    {
+      "path": "frontend/public/assets/videos/branding.mp4",
+      "sha256": "3d6f4bbf9dbcfec7c9d988e0b7df304cd12008b20f534fbe0df62fc49220b0c8"
+    },
+    {
+      "path": "frontend/public/assets/videos/wordpress.mp4",
+      "sha256": "e6f17ff7963a6a154f83e2e0350f121e1b03b22b6b456a50ee22af2415d0e527"
+    },
+    {
+      "path": "frontend/public/assets/videos/studio-process-v38.mp4",
+      "sha256": "4d098b1a9257e581335a8461e43936aeabfa64103f08e670d1c3ea1f39dda95e"
+    },
+    {
+      "path": "frontend/public/assets/videos/design.jpg",
+      "sha256": "7b255644205778f3c499d0e7a5e203829b9c6ec96f09ea5b9061bd82bba12196"
+    },
+    {
+      "path": "frontend/public/assets/videos/marketing.mp4",
+      "sha256": "1cbd11948c9a22cec36bb82aca94a432ac49fd64b44f334821fe1a8174f25245"
+    },
+    {
+      "path": "frontend/app/application/layout.jsx",
+      "sha256": "52007453c2a7e97d0efcd69cb5006646139c512586543ef7f95346a604804b16"
+    },
+    {
+      "path": "frontend/app/application/page.jsx",
+      "sha256": "01b4725869a6ccf7acdbeb848d5278b2dffed7db3ce317de519dc6be91094421"
+    },
+    {
+      "path": "frontend/app/admin/layout.jsx",
+      "sha256": "4d24609df8dfab658fac2f3a8d48629d8d13f2421b4f88bd902bd1bd153d7145"
+    },
+    {
+      "path": "frontend/app/admin/page.jsx",
+      "sha256": "e293e7a85b56875ec5669a982f74a5a26b24be9c3df4722c655aa9c9fae37720"
+    },
+    {
+      "path": "frontend/app/(public)/layout.jsx",
+      "sha256": "c10e0c68364b0c5afa0298b0e9dc824f779b37ba1d65375b3eb3894e4a238ec2"
+    },
+    {
+      "path": "frontend/app/(public)/loading.jsx",
+      "sha256": "3b029f4d774305df89597059a49890ccfe56ab61765b533ea9620e38b2f24047"
+    },
+    {
+      "path": "frontend/app/(public)/page.jsx",
+      "sha256": "209016632a9407bad3945140a08c6c999c80a05514eec322a5b92e189d1e3bf9"
+    },
+    {
+      "path": "frontend/app/api/revalidate/route.js",
+      "sha256": "4ff06da5172b31fd9ce79b875d79bcca77e82b5ef5d481094dfbf017bb476786"
+    },
+    {
+      "path": "frontend/app/login/admin/layout.jsx",
+      "sha256": "82ea209d33e9ac3c61d9e2d0309dbdf819c465dcdc5eaf0d54676a5cc0579d53"
+    },
+    {
+      "path": "frontend/app/login/admin/page.jsx",
+      "sha256": "4b9f050d42442517e2f4af432a47306353fed18a1f3f864c7719b542368a5f3f"
+    },
+    {
+      "path": "frontend/app/(public)/contact/page.jsx",
+      "sha256": "0858616b28319941c57e4a311b5c3e54d20d7f3df21b5d521d1c57130c23cc29"
+    },
+    {
+      "path": "frontend/app/(public)/blog/page.jsx",
+      "sha256": "1c42e6361a5dea0ee6c2a7d31eba49cf8ee2d61a362d64949890fcb3a992745c"
+    },
+    {
+      "path": "frontend/app/(public)/review/page.jsx",
+      "sha256": "16dfa73118a01261ba06b14c89be101dac4bb124a01ed38ecdfc704e5bebd4d5"
+    },
+    {
+      "path": "frontend/app/(public)/services/page.jsx",
+      "sha256": "388881734a7a9455100a30d8b67da744bd673b085b088e7c4e14e1d50c9488c8"
+    },
+    {
+      "path": "frontend/app/(public)/about/page.jsx",
+      "sha256": "59952c0cb54b8e608287ca387c29dc7936038250ba630867c98d726588ff861c"
+    },
+    {
+      "path": "frontend/app/(public)/projects/page.jsx",
+      "sha256": "bf8c4cfce8ab5c0352844ffb49270693f802b65e424725fd97a9be8188332f5b"
+    },
+    {
+      "path": "frontend/app/(public)/team/page.jsx",
+      "sha256": "189316ceccca5dfc0467604d6a1a5c3ecd4bb379e7df4e0c318b6aa51efbffb6"
+    },
+    {
+      "path": "frontend/app/(public)/projects/[id]/page.jsx",
+      "sha256": "839bbc8009bb97367ccb7beaa4b7097fc3a671ca81042486d85e649415309342"
+    },
+    {
+      "path": "frontend/app/(public)/services/[slug]/page.jsx",
+      "sha256": "b1a936abca7f9f4336e8ff7a540ff5fa58671698cb941e34cc016790fa88498f"
+    },
+    {
+      "path": "frontend/app/(public)/blog/[slug]/page.jsx",
+      "sha256": "021e1fcd6584e66d8821d05c3afff3c056f230cf5cddc3d536ba7bb79994d9cd"
+    },
+    {
+      "path": "frontend/app/(public)/project/[id]/page.jsx",
+      "sha256": "c349a9b84624384e1e0a8ae4f7693cc8eca7568f9c84a949482abdd221441473"
+    },
+    {
+      "path": "frontend/app/certificate/[id]/page.jsx",
+      "sha256": "38c613c8339a8b9143b2bb87dd27c56e0a4e065143b4ba1c8a89de9da0567218"
+    },
+    {
+      "path": "frontend/app/application/[id]/page.jsx",
+      "sha256": "34a78349c9dcbafa7cf411e818fff9372bb6d8a56ac50e59930d9105ff2e97f1"
+    },
+    {
+      "path": "frontend/src/components/AssistantLauncher.jsx",
+      "sha256": "5e2753abe6b435d9e19b14227855e3c185d3566cb0898d0102c0b32c87dab8d3"
+    },
+    {
+      "path": "frontend/src/components/SupportChatPanel.jsx",
+      "sha256": "5ee5adaf186e82ef1c2edce94c1eb8e50f7f7936d838053574af252f9d77295b"
+    }
+  ]
+}

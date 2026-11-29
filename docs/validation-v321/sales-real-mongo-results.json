@@ -1,0 +1,57 @@
+{
+  "suite": "sales-real-mongo",
+  "database": "MongoDB (actual Mongoose models and unique indexes)",
+  "providers": "in-process fictional Google mailbox/calendar only",
+  "realEmailsSent": 0,
+  "realMeetingsBooked": 0,
+  "checks": [
+    {
+      "name": "Required unique indexes are actually created in MongoDB",
+      "pass": true
+    },
+    {
+      "name": "Concurrent queue inserts produce one durable intro",
+      "pass": true
+    },
+    {
+      "name": "Independent worker instances share the Mongo lease and send once",
+      "pass": true
+    },
+    {
+      "name": "Human takeover and return restore an unsent intro once",
+      "pass": true
+    },
+    {
+      "name": "Latest unanswered response survives human takeover and return",
+      "pass": true
+    },
+    {
+      "name": "Service reply, slot choices and repeated booking create one event",
+      "pass": true
+    },
+    {
+      "name": "Accepted-but-timed-out transmission reconciles without resend",
+      "pass": true
+    },
+    {
+      "name": "Uncertain calendar creation is reconciled without duplicate event",
+      "pass": true
+    },
+    {
+      "name": "Paused automation still records opt-out and suppresses company",
+      "pass": true
+    },
+    {
+      "name": "An expired lock recovers; a currently held lock blocks another worker",
+      "pass": true
+    },
+    {
+      "name": "Human reply request retries reuse the exact persistent message key",
+      "pass": true
+    }
+  ],
+  "passed": true,
+  "mongoVersion": "7.0.24",
+  "count": 11,
+  "temporaryDatabaseRemoved": true
+}

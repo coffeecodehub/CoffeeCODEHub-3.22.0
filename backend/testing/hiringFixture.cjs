@@ -1,0 +1,31 @@
+'use strict';
+// Route-level in-memory exercise. Fake PDF/mail transport, no real MongoDB or email.
+const load=require('../tests/load-mocked.cjs');
+const {model}=require('./applicationMemory.cjs');
+const {defaultTemplate,categoryFor,questionsFromTemplate}=require('../services/assessmentService');
+const {createCertificateDelivery}=require('../services/certificateDelivery');
+function router(){const routes=[],uses=[];const r={routes,uses,use(...args){uses.push(...args);return r;}};for(const verb of ['get','post','put','delete'])r[verb]=(path,...handlers)=>{routes.push({verb,path,handlers});return r;};return r;}
+function fixture(options={}){
+ const Application=model(),appRouter=router(),certRouter=router(),state={blocked:false,configured:true,queueFail:false,pdfFail:false,renderFail:false,sendError:false,flags:{applicationQuizEnabled:true,certificatePortalEnabled:true},...options};
+ const assessmentService=load('services/quizTemplateService.js',{'../models/QuizTemplate':{findOne:({category})=>({lean:async()=>state.templates?.[category]||null})}});
+ const receipts=[],notices=[],renders=[],queued=[];const auth=(req,res,next)=>next();
+ const actualEmail={emailConfigured:()=>state.configured,sendApplicationEmail:async()=>{throw Error('Unexpected synchronous acknowledgement');},sendCertificateEmail:async(app,pdf)=>{receipts.push({to:app.email,number:app.certificate.certificateNumber,pdfBytes:pdf.length});if(state.sendError)throw Error('Simulated provider timeout');return {id:'SIMULATED-PROVIDER-'+receipts.length};}};
+ const settings={ceoName:'Existing configured CEO',founderName:'Existing configured founder',stampEnabled:true};
+ const documents={renderCertificate:async(app)=>{if(state.renderFail)throw Error('Simulated renderer error');renders.push(app.certificate?.certificateNumber);return Buffer.from('SIMULATED-PNG');},certificatePDF:async()=>{if(state.pdfFail)throw Error('Simulated PDF error');return Buffer.from('%PDF-1.4\nSIMULATION ONLY, NOT A REAL RENDERED CERTIFICATE');}};
+ load('routes/applicationRoutes.js',{'express':{Router:()=>appRouter},'express-rate-limit':()=>()=>{},'../middleware/auth':auth,'../models/TeamApplication':Application,
+ '../services/quizTemplateService':assessmentService,
+ '../services/featureFlagsService':{featureFlags:async()=>state.flags},'../services/emailOutbox':{enqueueApplication:async(...x)=>{if(state.queueFail)throw Error('Simulated queue failure');queued.push(x);}},'../services/emailService':actualEmail,
+ '../services/ownerNotifications':{adminLink:path=>'/admin'+path,enqueueOwnerNotice:async(...x)=>{notices.push(x);if(state.noticeFail)throw Error('Simulated notice failure');return [{id:'SIMULATED-NOTICE'}];}}});
+ load('routes/certificateRoutes.js',{'express':{Router:()=>certRouter},'../middleware/auth':auth,'../models/TeamApplication':Application,'../services/emailService':actualEmail,'../services/documentService':documents,'../services/certificateService':{documentSettings:async()=>settings,publicCertificate:async()=>{throw Error('Not exercised');}},'../services/certificateDelivery':{createCertificateDelivery:opts=>createCertificateDelivery({...opts,blocked:()=>state.blocked})}});
+ async function call(which,verb,path,{id,body={},token='',admin=true}={}){const r=which==='application'?appRouter:certRouter;const route=r.routes.find(x=>x.verb===verb&&x.path===path);if(!route)throw Error('Missing fixture route');const res={statusCode:200,status(n){this.statusCode=n;return this;},set(){return this;},json(value){this.body=value;return this;},type(){return this;},send(value){this.body=value;return this;}};
+ const req={params:{id},body,headers:{'x-application-token':token},admin:admin?{id:'111111111111111111111111'}:undefined};try{await route.handlers.at(-1)(req,res);}catch(e){res.status(e.status||500).json({success:false,message:e.message});}return res;}
+ const input={fullName:'Fictional Applicant',email:'applicant@example.invalid',phone:'+92 300 1234567',city:'Lahore',desiredRole:'Frontend Developer',experienceLevel:'Beginner',skills:'HTML CSS React',education:'Computer science',availability:'Part-time',coverLetter:'This is a fictional applicant in a local isolated test only.',appliedFor:'intern',consent:true};
+ return {state,Application,receipts,notices,renders,queued,call,input,appRouter,certRouter};
+}
+async function simulate(){const f=fixture(),steps=[];let r=await f.call('application','post','/',{body:f.input});if(r.statusCode!==201||!r.body.quiz?.questions.length)throw Error('Immediate quiz failed');const id=r.body.data._id,token=r.body.accessToken;steps.push({step:'apply',quizQuestions:r.body.quiz.questions.length,answerKeysExposed:r.body.quiz.questions.some(q=>q.correct!==undefined)});
+ const answers=f.Application.rows[0].testQuestions.map(q=>q.correct);r=await f.call('application','post','/:id/test/submit',{id,token,body:{answers}});if(r.statusCode!==200)throw Error('Submission failed');steps.push({step:'submit',score:r.body.data.score,adminNoticesQueued:f.notices.length,issued:f.Application.rows[0].certificate.issued});
+ r=await f.call('application','post','/:id/review',{id,body:{decision:'approved',employmentType:'intern',reviewNotes:'Reviewed the saved answers in this simulation.'}});if(r.statusCode!==200)throw Error('Review failed');steps.push({step:'review',status:r.body.data.assignedTest.status,issued:r.body.data.certificate.issued});
+ r=await f.call('certificate','post','/:id/issue',{id,body:{sendEmail:true}});if(r.statusCode!==201||r.body.emailDelivery!=='sent')throw Error('Issue/email fixture failed: '+JSON.stringify(r.body));steps.push({step:'issue-and-email',emailDelivery:r.body.emailDelivery,recipient:r.body.recipient,simulatedAttachmentBytes:f.receipts[0]?.pdfBytes});
+ r=await f.call('certificate','post','/:id/issue',{id,body:{sendEmail:true}});if(r.statusCode!==409||f.receipts.length!==1)throw Error('Duplicate issuance protection failed');steps.push({step:'repeat-issue-blocked',status:r.statusCode});
+ return {passed:true,kind:'ISOLATED ROUTE SIMULATION',steps,realEmailsSent:0,realCertificatesRendered:0,realDatabaseWrites:0,note:'Production route handlers with memory persistence and fake rendering/mail. Not authentication, real MongoDB, PDF rendering or inbox-delivery certification.'};}
+module.exports={fixture,simulate};

@@ -1,0 +1,620 @@
+{
+  "input": "CoffeeCODEHub-V3.8-Complete(3).zip",
+  "approved_brand_assets": [
+    {
+      "file": "frontend/public/coffeecodehub-logo.png",
+      "unchanged": true,
+      "sha256": "751dd0a6ee795274a9074d3b3a987f8db152d136f7e31fd4454479963b0b814f"
+    },
+    {
+      "file": "frontend/public/coffeecodehub-logo-new.png",
+      "unchanged": true,
+      "sha256": "751dd0a6ee795274a9074d3b3a987f8db152d136f7e31fd4454479963b0b814f"
+    },
+    {
+      "file": "frontend/public/brand/favicon-v36.png",
+      "unchanged": true,
+      "sha256": "5d394611763e9dc5b144290ec548b715a0fa5738b70e696c4503566cc20cd1f3"
+    },
+    {
+      "file": "frontend/public/brand/support-agent-v38.webp",
+      "unchanged": true,
+      "sha256": "dc2e9f28838b323b35d597253483db2f88ecf491b9645f10b4892d4dedf68db1"
+    },
+    {
+      "file": "frontend/public/brand/coffeecodehub-mark.svg",
+      "unchanged": true,
+      "sha256": "4163ed00dc8ec9d099b750e2cf068f2ad9c3082143415f332892d3da9049e1cb"
+    },
+    {
+      "file": "frontend/public/brand/coffeecodehub-stamp.png",
+      "unchanged": true,
+      "sha256": "ca0ec6683ddb645639223bb1fb8238fa27bc5365fde1a655ed6325600a23c21a"
+    },
+    {
+      "file": "frontend/public/brand/apple-touch-icon.png",
+      "unchanged": true,
+      "sha256": "d4d576f2b60f31be26b6d82b8bb4ac43419e14d43d98bd6cce44205022bf350a"
+    },
+    {
+      "file": "frontend/public/brand/coffeecodehub-stamp-v37.png",
+      "unchanged": true,
+      "sha256": "ca0ec6683ddb645639223bb1fb8238fa27bc5365fde1a655ed6325600a23c21a"
+    },
+    {
+      "file": "frontend/public/brand/support-agent-original.png",
+      "unchanged": true,
+      "sha256": "f38b05210ba97a8de34600ac10ec8b162d0b7250f57e10875d8b5f77dca9ac07"
+    },
+    {
+      "file": "frontend/public/brand/coffeecodehub-wordmark-v36.svg",
+      "unchanged": true,
+      "sha256": "50da82cb065defb4cd2aef981673a664c7ea701f0aa7b68e83bc5dbae723c2dd"
+    },
+    {
+      "file": "frontend/public/brand/coffeecodehub-stamp-v36.png",
+      "unchanged": true,
+      "sha256": "42a5a14b47c662635c18cafd6e8813fdf6e3fe8890f10c0681c0d9119d51eee1"
+    },
+    {
+      "file": "frontend/public/brand/apple-touch-icon-v37.png",
+      "unchanged": true,
+      "sha256": "c8641124dddb6f499e5ad249136669ae05ac795221488a886dcdae06b1ec4fc2"
+    },
+    {
+      "file": "frontend/public/brand/digital-studio.svg",
+      "unchanged": true,
+      "sha256": "0b3629962c77fce0b604efe70e7acbde68702b153e5547c38526037ca1e88886"
+    },
+    {
+      "file": "frontend/public/brand/social-card-v37.png",
+      "unchanged": true,
+      "sha256": "559e55fac858647ea83c91e14b6b75e44218c4fd74cd6dbe7eee2d871a78b273"
+    },
+    {
+      "file": "frontend/public/brand/apple-touch-icon-v36.png",
+      "unchanged": true,
+      "sha256": "ed6246c840584b8ab103b290e39773af4846a2950f6c9261dbf4a310df09bc34"
+    },
+    {
+      "file": "frontend/public/brand/social-card-v36.png",
+      "unchanged": true,
+      "sha256": "79cdce2448ecb736ee9f7c774e1e87eb3246f0ffcd3b121b4b1334c09f62818c"
+    },
+    {
+      "file": "frontend/public/brand/approved-logo-original.png",
+      "unchanged": true,
+      "sha256": "a72f926950a89bc6e0fba7d0b151b1d7e2734042acbb47cf2ad595a4bdb36226"
+    },
+    {
+      "file": "frontend/public/brand/coffeecodehub-wordmark-v37.png",
+      "unchanged": true,
+      "sha256": "751dd0a6ee795274a9074d3b3a987f8db152d136f7e31fd4454479963b0b814f"
+    },
+    {
+      "file": "frontend/public/brand/social-card.png",
+      "unchanged": true,
+      "sha256": "4fc3dbfb3f6be6daff63c7825a065973cd29f26858164dd9ed024e02d2c9460e"
+    },
+    {
+      "file": "frontend/public/brand/coffeecodehub-stamp-v36.svg",
+      "unchanged": true,
+      "sha256": "da3c35d9a1ae5b30fdb529315dce4e7a366884be00157e6a15f543bdbad16cfe"
+    },
+    {
+      "file": "frontend/public/brand/coffeecodehub-wordmark.svg",
+      "unchanged": true,
+      "sha256": "50da82cb065defb4cd2aef981673a664c7ea701f0aa7b68e83bc5dbae723c2dd"
+    },
+    {
+      "file": "frontend/public/brand/favicon.png",
+      "unchanged": true,
+      "sha256": "d0e680c95685f2fbf716ba85d1b8c0777ae84bf7f179e63794b8da56a8680b7d"
+    },
+    {
+      "file": "frontend/public/brand/coffeecodehub-mark-v36.svg",
+      "unchanged": true,
+      "sha256": "4163ed00dc8ec9d099b750e2cf068f2ad9c3082143415f332892d3da9049e1cb"
+    },
+    {
+      "file": "frontend/public/brand/coffeecodehub-wordmark-light-v36.svg",
+      "unchanged": true,
+      "sha256": "50da82cb065defb4cd2aef981673a664c7ea701f0aa7b68e83bc5dbae723c2dd"
+    },
+    {
+      "file": "frontend/public/brand/favicon-v37.png",
+      "unchanged": true,
+      "sha256": "65ac8c94dd6bbbfe1d67bed3b16fff9354edd0dfd1b2cb752eba1e9edadf6075"
+    }
+  ],
+  "backend_except_package_version": [
+    {
+      "file": "backend/.env.example",
+      "unchanged": true,
+      "sha256": "e6aa4a9cbc91376bca5eb5342a1e89d3c51bf30ae3225f753a024885a8f3ada4"
+    },
+    {
+      "file": "backend/server.js",
+      "unchanged": true,
+      "sha256": "88440b8c189f3ea89d849f2b0f43b862d5245101a6c123223ba94d79189fc7dd"
+    },
+    {
+      "file": "backend/.gitignore",
+      "unchanged": true,
+      "sha256": "73c9a280f6545c327b34e3b730ad939fae1e04ed81b71c7c1c51f85ecf132c25"
+    },
+    {
+      "file": "backend/tests/instant-quiz.test.cjs",
+      "unchanged": true,
+      "sha256": "eb9c3a26623799fa6461881e2bf20566c645f0d7d08b7c86669f90421d93bfff"
+    },
+    {
+      "file": "backend/tests/admin-controls.test.cjs",
+      "unchanged": true,
+      "sha256": "2e87158bae3e1fbba6ff288291e72ca141ae82627220412a6c8eed3fa32c67b6"
+    },
+    {
+      "file": "backend/tests/assistant-direct.test.cjs",
+      "unchanged": true,
+      "sha256": "c7591fc1f24fde2aa466410d5ea6c35ba3af3e83197e3f13a567382329d54bbb"
+    },
+    {
+      "file": "backend/tests/domain.test.cjs",
+      "unchanged": true,
+      "sha256": "bad9c66898019e58882bf2523e9b8a9afca42a916d7f55d35b5acdd2c322275b"
+    },
+    {
+      "file": "backend/tests/portal-recovery.test.cjs",
+      "unchanged": true,
+      "sha256": "8f470adbd1fabebcf77022e7c835cf71774c28f0d9129b79744bf135db4396e1"
+    },
+    {
+      "file": "backend/tests/assistant-chat.test.cjs",
+      "unchanged": true,
+      "sha256": "3dc7e22dbfe8c3c61e6a4cf91a7686fb35a23d23109c5549c3f68ab325851e0b"
+    },
+    {
+      "file": "backend/tests/media-runtime.test.cjs",
+      "unchanged": true,
+      "sha256": "2c6fa1092a846141d5c2c6ee2d6656b6081972e2d1ac1bda725b26cad06f71ff"
+    },
+    {
+      "file": "backend/tests/assistant.test.cjs",
+      "unchanged": true,
+      "sha256": "81022814f631d5c4f05cb72d9f52fcd054b8d5c2ad5ddf27340c7023236246f3"
+    },
+    {
+      "file": "backend/tests/load-mocked.cjs",
+      "unchanged": true,
+      "sha256": "009091493bc30596a5c4edb54b6242d12af9634cbeb44e1fa52c7b70f41db43c"
+    },
+    {
+      "file": "backend/routes/employeeCardRoutes.js",
+      "unchanged": true,
+      "sha256": "ed6f9c68fbbaea5687028dd18a3def43a708c28b13be27a899eeeac7c6818e89"
+    },
+    {
+      "file": "backend/routes/quizTemplateRoutes.js",
+      "unchanged": true,
+      "sha256": "9138922d9aacddcf1ceb029216d95c08e86c7b49dc12d52da5fc44f27365311c"
+    },
+    {
+      "file": "backend/routes/formRoutes.js",
+      "unchanged": true,
+      "sha256": "30c29e7b739b5784bda4a0e3e5ae4590c79fae04aae4566d9053f94ccdac0b79"
+    },
+    {
+      "file": "backend/routes/certificateRoutes.js",
+      "unchanged": true,
+      "sha256": "cb223d4e3e4df9803b074d7d0b546f24ec6696258a9c644fe772726379f7464a"
+    },
+    {
+      "file": "backend/routes/portalRecoveryRoutes.js",
+      "unchanged": true,
+      "sha256": "148c269b648b1b2f766f4d086f65fee90210a0e0f487116579e54bf606ab5082"
+    },
+    {
+      "file": "backend/routes/dashboardRoutes.js",
+      "unchanged": true,
+      "sha256": "a60b79c7a4d96b7dacbdbdb0fd624dee0d9558423edc1d36ea72e41a91137163"
+    },
+    {
+      "file": "backend/routes/whatsappWebhookRoutes.js",
+      "unchanged": true,
+      "sha256": "ffa0ab2affcd8574622a84541fa4892391e256b71396c0b46d86f6d7f2e1e98a"
+    },
+    {
+      "file": "backend/routes/leadRoutes.js",
+      "unchanged": true,
+      "sha256": "5d2c144383a913ab07d464fd343cff394075cb85512cfbd26430c9bf4fa04fee"
+    },
+    {
+      "file": "backend/routes/blogRoutes.js",
+      "unchanged": true,
+      "sha256": "d54be28e323069ee6e88c768be31a50cf3fd76fe8352601dfde65f021725b8b6"
+    },
+    {
+      "file": "backend/routes/applicationRoutes.js",
+      "unchanged": true,
+      "sha256": "a256a06976131cabfea5f1de3b3426d19e10ee6ae44e09dc86b396d0bf02d2e8"
+    },
+    {
+      "file": "backend/routes/serviceRoutes.js",
+      "unchanged": true,
+      "sha256": "ba37f7f3cf0229ea5721e10e27bc157b9a8718cc92a12f0863821e572fa978ea"
+    },
+    {
+      "file": "backend/routes/authRoutes.js",
+      "unchanged": true,
+      "sha256": "a9910b633f43ae01dbd978a6f0699a9d816a6c6516784dec941c7ca2fdd795fe"
+    },
+    {
+      "file": "backend/routes/projectRoutes.js",
+      "unchanged": true,
+      "sha256": "59752b85699a59cf1b2c4c0dd8346b4c41265fa6a6b8117f414f45c2aa7a295f"
+    },
+    {
+      "file": "backend/routes/reviewRoutes.js",
+      "unchanged": true,
+      "sha256": "27133a454a7308e950b9be1b0c243464cbba243f480d09c6a1ce1aee8dcf2301"
+    },
+    {
+      "file": "backend/routes/settingsRoutes.js",
+      "unchanged": true,
+      "sha256": "6e9f4f8f0744848ff7c3945333ff380c518fe5a4cc73c02be0532371f5041d4b"
+    },
+    {
+      "file": "backend/routes/assistantRoutes.js",
+      "unchanged": true,
+      "sha256": "849caf3b9b6c2ec3dc91a6546578e89927617c5b5d298ab9114ac002c28689d3"
+    },
+    {
+      "file": "backend/routes/mediaRoutes.js",
+      "unchanged": true,
+      "sha256": "d7d54dbcc6fe653acccd6bd1ed073e8ab5056c6f63fa04f77eefe5677c0b211c"
+    },
+    {
+      "file": "backend/routes/teamRoutes.js",
+      "unchanged": true,
+      "sha256": "2f45ee92e5081be7ce721114680a50bf202c350351c0585503dae660b5afd30d"
+    },
+    {
+      "file": "backend/utils/validation.js",
+      "unchanged": true,
+      "sha256": "69f8d681794bd8b290caabb88bebf7c913f006bf8e521bc3d4930b2934bcf41e"
+    },
+    {
+      "file": "backend/utils/teamSort.js",
+      "unchanged": true,
+      "sha256": "b3a082b2b8ce90c2bde94ee2610741f295c3778137895d3f3bbb22e40a09e853"
+    },
+    {
+      "file": "backend/assets/coffeecodehub-mark.svg",
+      "unchanged": true,
+      "sha256": "0e64ca592638584101ae403b3af32212e978d73190a1ee180fde37131c333c51"
+    },
+    {
+      "file": "backend/assets/coffeecodehub-stamp.png",
+      "unchanged": true,
+      "sha256": "ca0ec6683ddb645639223bb1fb8238fa27bc5365fde1a655ed6325600a23c21a"
+    },
+    {
+      "file": "backend/assets/coffeecodehub-stamp-v37.png",
+      "unchanged": true,
+      "sha256": "ca0ec6683ddb645639223bb1fb8238fa27bc5365fde1a655ed6325600a23c21a"
+    },
+    {
+      "file": "backend/assets/certificate-reference-clean.png",
+      "unchanged": true,
+      "sha256": "7d4ac3487707780222bd396a0e615ac456557574e848296151e3c972dc510109"
+    },
+    {
+      "file": "backend/assets/coffeecodehub-wordmark-v36.svg",
+      "unchanged": true,
+      "sha256": "50da82cb065defb4cd2aef981673a664c7ea701f0aa7b68e83bc5dbae723c2dd"
+    },
+    {
+      "file": "backend/assets/coffeecodehub-stamp-v36.png",
+      "unchanged": true,
+      "sha256": "42a5a14b47c662635c18cafd6e8813fdf6e3fe8890f10c0681c0d9119d51eee1"
+    },
+    {
+      "file": "backend/assets/coffeecodehub-wordmark-v37.png",
+      "unchanged": true,
+      "sha256": "751dd0a6ee795274a9074d3b3a987f8db152d136f7e31fd4454479963b0b814f"
+    },
+    {
+      "file": "backend/assets/coffeecodehub-wordmark.svg",
+      "unchanged": true,
+      "sha256": "50da82cb065defb4cd2aef981673a664c7ea701f0aa7b68e83bc5dbae723c2dd"
+    },
+    {
+      "file": "backend/assets/coffeecodehub-mark-v36.svg",
+      "unchanged": true,
+      "sha256": "4163ed00dc8ec9d099b750e2cf068f2ad9c3082143415f332892d3da9049e1cb"
+    },
+    {
+      "file": "backend/scripts/reset-admin.js",
+      "unchanged": true,
+      "sha256": "da4da3b0509ba32dfaaaa2652463efb5017e5df2b3ef929332fbf456795ac2b2"
+    },
+    {
+      "file": "backend/scripts/doctor.js",
+      "unchanged": true,
+      "sha256": "588e746de2dada9c80f134cbde5162dd33c62b07f21b922a5f49ba01c7d086cf"
+    },
+    {
+      "file": "backend/services/assessmentService.js",
+      "unchanged": true,
+      "sha256": "079fab0e92dd4d40c1913a559b18a60b841091bfbb2b31b13bdf3d7dd1ff2f2d"
+    },
+    {
+      "file": "backend/services/mediaService.js",
+      "unchanged": true,
+      "sha256": "83a91fc04fa116857743b39c1f368666442b98ce622681de7278d0badd540f47"
+    },
+    {
+      "file": "backend/services/assistantChat.js",
+      "unchanged": true,
+      "sha256": "5cba096bcbbf3f83487a0481401116921c0db1c9c813ab5fb979657bfc6a5f02"
+    },
+    {
+      "file": "backend/services/documentService.js",
+      "unchanged": true,
+      "sha256": "4807c39cb45b3b24173228e9a3dd7ee2c01c84fcb7d95d53aee5a5cbb1d36760"
+    },
+    {
+      "file": "backend/services/certificatePolicy.js",
+      "unchanged": true,
+      "sha256": "01d5d9878979a4129b4f12a960c566d203e21068de2a088da770b627125d3cd0"
+    },
+    {
+      "file": "backend/services/assistantDelivery.js",
+      "unchanged": true,
+      "sha256": "4d2639207b62b6614a31c0257205184051cd4cb94c4e0084195aab38ac1b8259"
+    },
+    {
+      "file": "backend/services/mediaConfig.js",
+      "unchanged": true,
+      "sha256": "be2115f81b3f378ab089ca68f5f61af162f3cb195b0dbfcf7367eef8ce699c68"
+    },
+    {
+      "file": "backend/services/emailOutbox.js",
+      "unchanged": true,
+      "sha256": "4837aeb7fc25fadffa67a5ac6060931f434480be97d159bc229bcffe5d5321f2"
+    },
+    {
+      "file": "backend/services/intakeService.js",
+      "unchanged": true,
+      "sha256": "cbb6fd1e5a345a37ee3fe4c05cd272428fab8986e5f0eb2d08e1bb72c6148879"
+    },
+    {
+      "file": "backend/services/documentAssets.js",
+      "unchanged": true,
+      "sha256": "ec3194225159330f902e96f3d60efeaba139b0a97d1745bbc74fda576b17b0a9"
+    },
+    {
+      "file": "backend/services/whatsappWebhook.js",
+      "unchanged": true,
+      "sha256": "934d6973b4e5afedb3c5140999b1fc33cf098102965bef2aa79ab74a7e90ed17"
+    },
+    {
+      "file": "backend/services/certificateService.js",
+      "unchanged": true,
+      "sha256": "586693fa5832082179d7d948cbbbfddae005bf93c1644fc7403af728e1ef13fb"
+    },
+    {
+      "file": "backend/services/quizTemplateService.js",
+      "unchanged": true,
+      "sha256": "0cc30e62561a311e0aab14f33339aa57a12ab1b26c509761bb7671383072ce24"
+    },
+    {
+      "file": "backend/services/emailService.js",
+      "unchanged": true,
+      "sha256": "6fa674510e9c7444a5c3f66900c344bfaf76a328ad3511794749f9cb5bdec8de"
+    },
+    {
+      "file": "backend/services/assistantKnowledge.js",
+      "unchanged": true,
+      "sha256": "83d91811d41c310676512366def1c9b4d4fba6b4bcda7021ac0346ea1f2d04e9"
+    },
+    {
+      "file": "backend/services/whatsappService.js",
+      "unchanged": true,
+      "sha256": "851ea53f2296dc4fcc8c58d7fe87abd108593e35e70fe7aeca2aaa15c607d830"
+    },
+    {
+      "file": "backend/services/candidateAccess.js",
+      "unchanged": true,
+      "sha256": "2c2b2b71d90680cda4c222dd0e08cab091bccc27ebd0289229a1532d26813bdf"
+    },
+    {
+      "file": "backend/seed-assets/pic1.png",
+      "unchanged": true,
+      "sha256": "1ccf6b1d92050a90f93a08f010f16a83a801a3df7235ef53ddbd18484d814bfd"
+    },
+    {
+      "file": "backend/seed-assets/pic4.png",
+      "unchanged": true,
+      "sha256": "3810ec6faeac6af5860019c08ba9b14a03b8cb85e1af5200febad6951989523b"
+    },
+    {
+      "file": "backend/seed-assets/pic6.png",
+      "unchanged": true,
+      "sha256": "21734a6ed32e55ef844c83333a6d5686511c935e339f2987abb10c57a86d82d2"
+    },
+    {
+      "file": "backend/seed-assets/pic3.png",
+      "unchanged": true,
+      "sha256": "c2405c99f513479930762a02ece73c1b4902fc5e949264bb3db5cdf9d18af26d"
+    },
+    {
+      "file": "backend/seed-assets/pic5.png",
+      "unchanged": true,
+      "sha256": "7be43cce47710b30e153a39579df79b8b2895acc230926928ce1bd841ec0c766"
+    },
+    {
+      "file": "backend/seed-assets/pic2.png",
+      "unchanged": true,
+      "sha256": "4c29482a1fb1e1f8ae695511fc56ae5d58907e34473806908b9ed2725f922bb4"
+    },
+    {
+      "file": "backend/controllers/authController.js",
+      "unchanged": true,
+      "sha256": "dc053679d2cbc780c8df351e94249e7b3412fc3067a2f06b87d47b371e05469d"
+    },
+    {
+      "file": "backend/controllers/crudController.js",
+      "unchanged": true,
+      "sha256": "0525cb6202025a51bb9f5b5814a40c10b62e2ffa1761a03a9750b19eda2a7802"
+    },
+    {
+      "file": "backend/controllers/mediaController.js",
+      "unchanged": true,
+      "sha256": "27467495ccf856c197d8967c1860ded6dccd5ae3b5670bef7a4e418ecf3e6982"
+    },
+    {
+      "file": "backend/controllers/leadController.js",
+      "unchanged": true,
+      "sha256": "91a019f7529e56ee5885cfe8db77348d4a05a3e5de86d7eb03b7ccc69ce3f860"
+    },
+    {
+      "file": "backend/controllers/reviewController.js",
+      "unchanged": true,
+      "sha256": "737df40efe6bf014eeae7a1ae129444719c39d9425796a90eadccf2a1b60c1e5"
+    },
+    {
+      "file": "backend/middleware/upload.js",
+      "unchanged": true,
+      "sha256": "3f24c6d0110b87ad22c176bf094d876c065749d74294a40bb6c8a10b9921e163"
+    },
+    {
+      "file": "backend/middleware/auth.js",
+      "unchanged": true,
+      "sha256": "4a6289d5f64de3b477c009a3f360712f22aacb16fbdd42b2d98b207b22c8de03"
+    },
+    {
+      "file": "backend/config/env.js",
+      "unchanged": true,
+      "sha256": "626ccd8efe25f37e44855f97ca1c0237a49eabef6349100958f82be8c68b15e9"
+    },
+    {
+      "file": "backend/config/seed.js",
+      "unchanged": true,
+      "sha256": "50a33e4eed969a2c5ff26f0dfb1874067f2851594960f9bf40c2cc3b008096f8"
+    },
+    {
+      "file": "backend/models/Service.js",
+      "unchanged": true,
+      "sha256": "18280d7152e3b75fd9b130a6a1fbfdad8e59d3443b8cdbc81a69a18baf42d520"
+    },
+    {
+      "file": "backend/models/Lead.js",
+      "unchanged": true,
+      "sha256": "db5474131e70fdbb306183ca9e17a889a825d6d1720e656d34713bd5e8fde806"
+    },
+    {
+      "file": "backend/models/Homepage.js",
+      "unchanged": true,
+      "sha256": "e68341fb91d982ef4382e10ca222b1bf09a10c14ddb8a1525e5b9ff5eefdc9cd"
+    },
+    {
+      "file": "backend/models/IntakeSession.js",
+      "unchanged": true,
+      "sha256": "21c14fc5c9f1cdb1dde93abc436ac340c94dbdfcc56a9e74c1edf77e59feff75"
+    },
+    {
+      "file": "backend/models/SiteSettings.js",
+      "unchanged": true,
+      "sha256": "042ceb380bee4533fea380847c6133c8e27aa0a43f6522e7163406186474cc31"
+    },
+    {
+      "file": "backend/models/PortalRecovery.js",
+      "unchanged": true,
+      "sha256": "30e75cdb3bb8203f5f9ad119a25ad28f2b2e419c98e2ce8ab7feee4200585fd8"
+    },
+    {
+      "file": "backend/models/Review.js",
+      "unchanged": true,
+      "sha256": "5f80049f45af1a2556ee24b6e024c79ac6dc6821ac7b0e6ad039b0444cca8dba"
+    },
+    {
+      "file": "backend/models/Project.js",
+      "unchanged": true,
+      "sha256": "d0a3b41fb77d08524c0d875b23d0dd323b209352a547aec1c11c5ff9ce837455"
+    },
+    {
+      "file": "backend/models/EmailJob.js",
+      "unchanged": true,
+      "sha256": "8a00f4e9adab6f13f47bb2559e295316296cebf854671933c7f3d7e12f5770ca"
+    },
+    {
+      "file": "backend/models/TeamMember.js",
+      "unchanged": true,
+      "sha256": "bdda6d0b35912433f39a18d78fd43b0721d6825211b897cbfa33048d87eb3416"
+    },
+    {
+      "file": "backend/models/TeamApplication.js",
+      "unchanged": true,
+      "sha256": "87ed12f6e42449a9c6877089e9ce59ffbefcf527c7d0a38697f2fe80bed9fce4"
+    },
+    {
+      "file": "backend/models/EmployeeCard.js",
+      "unchanged": true,
+      "sha256": "f878801bd4256af253fe5cfb621075c975d7d993da0d0932fc41c5f43713a5b0"
+    },
+    {
+      "file": "backend/models/FormSubmission.js",
+      "unchanged": true,
+      "sha256": "2daf85bb768cb8f14ba72d125b43d2c5a41ffb298eeacb42b43f97719df1f33a"
+    },
+    {
+      "file": "backend/models/Admin.js",
+      "unchanged": true,
+      "sha256": "922158b1d29f69636a1e9f1b00d8826a236803e7ddc54f8ed3bc2fe52cc0956c"
+    },
+    {
+      "file": "backend/models/Blog.js",
+      "unchanged": true,
+      "sha256": "58deee353354ed5ac133027e21ae66e7dd65be6a9d1a3c3854dcfb19f1fe5b3c"
+    },
+    {
+      "file": "backend/models/QuizTemplate.js",
+      "unchanged": true,
+      "sha256": "1b224d1e5e30ed89a23930d436682a6f0079cc6c4d301466b6b1a0859d3304de"
+    }
+  ],
+  "other_untouched_sources": [
+    {
+      "file": "frontend/src/Team.jsx",
+      "unchanged": true,
+      "sha256": "f5bee81be149abdcb2833bb2a366790966290f782b63adbc0f7ea73ab35d7e6b"
+    },
+    {
+      "file": "frontend/src/Review.jsx",
+      "unchanged": true,
+      "sha256": "ed01ca875291139b036cb8968db753a545a975c5bb4a7c4deff91292b3b60164"
+    },
+    {
+      "file": "frontend/src/Contact.jsx",
+      "unchanged": true,
+      "sha256": "1d13cc359f62d06700e933727892763b21c5940ae3f65bd1e34dd41ad8d6baf5"
+    },
+    {
+      "file": "frontend/src/Footer.jsx",
+      "unchanged": true,
+      "sha256": "37eee32c8fd379bccebbb377b4e9e29d59bc27df0e54b1bbc68cd339cb5bd2e5"
+    },
+    {
+      "file": "frontend/src/components/HeroBackground.jsx",
+      "unchanged": true,
+      "sha256": "83f33c1837505ce8981adabd02b4b47ea5b12b529aff598695c3edb3326ecede"
+    },
+    {
+      "file": "frontend/app/globals.css",
+      "unchanged": true,
+      "sha256": "bfba7958822757080104ee0c0061a12c22a44f1458b682488e070f25014d3d4e"
+    }
+  ],
+  "note": "Home, Services, media/chat components, navbar header measurement and a new refinement stylesheet intentionally changed. This is not a claim that every frontend file is identical."
+}

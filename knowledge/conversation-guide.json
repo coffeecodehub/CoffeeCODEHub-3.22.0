@@ -1,0 +1,237 @@
+{
+  "note": "Authored support explanations grounded in bundled public services; no prices, client results or availability invented. Not real visitor transcripts. Admin can edit these files.",
+  "faq": [
+    {
+      "question": "What is a responsive website?",
+      "answer": "A responsive website fits phones, tablets, and computers. People can read the text and use the buttons without zooming in.",
+      "translations": {
+        "roman": "Responsive website phone, tablet aur computer ki screen ke mutabiq adjust hoti hai. Content, menu aur forms har screen par asani se use ho sakte hain.",
+        "urdu": "ریسپانسیو ویب سائٹ فون، ٹیبلٹ اور کمپیوٹر کی اسکرین کے مطابق ترتیب بدلتی ہے، تاکہ مواد، مینو اور فارم آسانی سے استعمال ہو سکیں۔"
+      }
+    },
+    {
+      "question": "Can my website work on mobile phones?",
+      "answer": "Yes. We build websites that fit phone and computer screens. The team checks the pages and forms on the devices agreed for your project.",
+      "translations": {
+        "roman": "Ji, responsive websites CoffeeCODEHub ki services mein hain. Project ke scope ke mutabiq mobile aur desktop layouts aur forms test kiye jate hain.",
+        "urdu": "جی، ریسپانسیو ویب سائٹس CoffeeCODEHub کی خدمات میں شامل ہیں۔ پروجیکٹ کے اسکوپ کے مطابق موبائل اور ڈیسک ٹاپ پر لے آؤٹ اور فارم چیک کیے جاتے ہیں۔"
+      }
+    },
+    {
+      "question": "What is the difference between a business website and an e-commerce store?",
+      "answer": "A business website explains what you do and helps people contact you. An online store also lets people choose products, pay, and place orders.",
+      "translations": {
+        "roman": "Business website company aur services introduce karti hai aur inquiries leti hai. E-commerce store mein products, cart, checkout aur orders manage hote hain. Farq yeh hai ke customer ko online khareedna hai ya sirf contact karna hai.",
+        "urdu": "بزنس ویب سائٹ کمپنی اور خدمات متعارف کراتی اور رابطے میں مدد دیتی ہے۔ ای کامرس اسٹور میں مصنوعات، کارٹ، چیک آؤٹ اور آرڈر مینجمنٹ بھی ہوتے ہیں۔ انتخاب اس بات پر ہے کہ گاہک کو آن لائن خریداری کرنی ہے یا رابطہ۔"
+      }
+    },
+    {
+      "question": "Can you improve or redesign an existing website?",
+      "answer": "Website improvement can be discussed within CoffeeCODEHub’s website-development work. Describe the current problem and share a public link; the team should review the existing site before confirming scope.",
+      "translations": {
+        "roman": "Ji, existing website ki improvement ya redesign discuss kar sakte hain. Website ka public link aur asal problem batayein; team review ke baad scope confirm karegi.",
+        "urdu": "جی، موجودہ ویب سائٹ کی بہتری یا دوبارہ ڈیزائن پر بات ہو سکتی ہے۔ عوامی لنک اور اصل مسئلہ بتائیں؛ ٹیم جائزے کے بعد اسکوپ کی تصدیق کرے گی۔"
+      }
+    },
+    {
+      "question": "Can I edit my website content myself?",
+      "answer": "Yes, an admin panel (CMS) can let you edit text, pictures, and other agreed content. Tell us which parts you want to update yourself.",
+      "translations": {
+        "roman": "CMS ya admin panel se agreed text, images aur content code edit kiye baghair badla ja sakta hai. Kaun se controls aur access roles chahiye, yeh development se pehle decide hoga.",
+        "urdu": "CMS یا ایڈمن پینل سے طے شدہ متن، تصاویر اور مواد کو کوڈ بدلے بغیر تبدیل کیا جا سکتا ہے۔ مطلوبہ کنٹرولز اور رسائی کے کردار کام سے پہلے طے ہوں گے۔"
+      }
+    },
+    {
+      "question": "What information do you need to start a project?",
+      "answer": "Start with your business, what visitors need to do, the main features, any existing site or design, and a target date. Budget and content readiness help the team scope a quotation. Do not share passwords or private customer data in chat.",
+      "translations": {
+        "roman": "Pehle apna business, users ka kaam, zaroori features, existing website ya design aur target date batayein. Budget aur content ki tayari se quotation mein madad milti hai. Passwords ya customers ka private data chat mein na dein.",
+        "urdu": "پہلے اپنا کاروبار، صارفین کا مقصد، اہم فیچرز، موجودہ ویب سائٹ یا ڈیزائن اور مطلوبہ تاریخ بتائیں۔ بجٹ اور مواد کی تیاری قیمت طے کرنے میں مدد دیتے ہیں۔ پاس ورڈ یا گاہکوں کا نجی ڈیٹا یہاں نہ دیں۔"
+      }
+    },
+    {
+      "question": "How long will my website take to build?",
+      "answer": "The delivery time depends on the pages, features, content, and review work. The team will confirm a schedule after checking the scope.",
+      "translations": {
+        "roman": "Website ki fixed delivery duration published nahi hai. Pages, integrations, content ki tayari aur feedback se time decide hota hai. Apni target date batayein; team feasibility aur milestones confirm karegi.",
+        "urdu": "ویب سائٹ کے لیے کوئی مقررہ دورانیہ شائع نہیں کیا گیا۔ صفحات، انٹیگریشن، مواد کی تیاری اور رائے کے مراحل وقت پر اثر انداز ہوتے ہیں۔ مطلوبہ تاریخ بتائیں؛ ٹیم امکان اور مراحل کی تصدیق کرے گی۔"
+      }
+    },
+    {
+      "question": "Are hosting and domain charges included?",
+      "answer": "Hosting, domain registration and renewals should be agreed separately in the quotation. The published knowledge does not say they are included for free. Ownership and access arrangements should be confirmed before launch.",
+      "translations": {
+        "roman": "Hosting, domain aur renewal charges quotation mein alag clear honi chahiye. Published information mein inka free hona confirm nahi hai. Launch se pehle ownership aur access bhi confirm karein.",
+        "urdu": "ہوسٹنگ، ڈومین اور تجدید کی فیس قیمت کی پیش کش میں واضح طے ہونی چاہیے۔ شائع شدہ معلومات میں ان کا مفت ہونا درج نہیں ہے۔ لانچ سے پہلے ملکیت اور رسائی کی تصدیق بھی کریں۔"
+      }
+    },
+    {
+      "question": "Will you maintain the website after launch?",
+      "answer": "Maintenance is scoped separately. Agree which updates, backups, fixes and support hours are included; the website knowledge does not promise unlimited support.",
+      "translations": {
+        "roman": "Maintenance alag scope hoti hai. Updates, backups, fixes aur support ka time quotation mein clear karein; unlimited support ka promise published nahi hai.",
+        "urdu": "مینٹیننس الگ طے ہوتی ہے۔ اپ ڈیٹس، بیک اپ، اصلاحات اور سپورٹ کے اوقات واضح کریں؛ غیر محدود سپورٹ کا وعدہ شائع نہیں کیا گیا۔"
+      }
+    },
+    {
+      "question": "Can my online store accept payments?",
+      "answer": "Payment integration can be part of an online store. The available payment methods depend on your country and provider. The team will confirm the right setup.",
+      "translations": {
+        "roman": "E-commerce mein payment integration listed hai. Gateway aapke business ke country, provider approval aur scope par depend karega. Card details ya gateway password chat mein share na karein.",
+        "urdu": "ای کامرس کے کام میں ادائیگی کی انٹیگریشن شامل ہے۔ گیٹ وے کا انتخاب کاروبار کے ملک، فراہم کنندہ کی منظوری اور اسکوپ پر منحصر ہے۔ کارڈ کی تفصیل یا پاس ورڈ چیٹ میں نہ دیں۔"
+      }
+    },
+    {
+      "question": "Can I have an Android and iPhone app?",
+      "answer": "Cross-platform Android and iOS development is in the published services. Flutter or React Native and backend requirements are selected for the agreed scope. App-store acceptance is a separate review, not a guaranteed result.",
+      "translations": {
+        "roman": "Android aur iOS ki cross-platform apps services mein hain. Flutter ya React Native aur backend scope ke mutabiq select honge. App store ki approval alag review hai, guarantee nahi.",
+        "urdu": "Android اور iOS کے لیے کراس پلیٹ فارم ایپس خدمات میں شامل ہیں۔ Flutter یا React Native اور بیک اینڈ اسکوپ کے مطابق منتخب ہوں گے۔ ایپ اسٹور کی منظوری الگ جائزہ ہے، ضمانت نہیں۔"
+      }
+    },
+    {
+      "question": "What is UI/UX design?",
+      "answer": "UI is how the screens look. UX is how easy they are to use. We plan both so people can complete tasks without getting confused.",
+      "translations": {
+        "roman": "UI interface ki appearance hai, UX user ko kaam asani se complete karwata hai. CoffeeCODEHub flows, wireframes, Figma prototypes aur usability review provide karta hai. Prototype aur coded website alag deliverables hain.",
+        "urdu": "UI انٹرفیس کی ظاہری شکل ہے جبکہ UX صارف کے کام کی آسانی سے متعلق ہے۔ CoffeeCODEHub یوزر فلوز، وائر فریمز، Figma پروٹوٹائپس اور استعمال کے جائزے پر کام کرتا ہے۔ پروٹوٹائپ اور کوڈ شدہ ویب سائٹ الگ چیزیں ہیں۔"
+      }
+    },
+    {
+      "question": "What is SEO and GEO?",
+      "answer": "SEO helps people find your website through search engines. GEO helps make your information clear to AI search tools. Neither guarantees a top result.",
+      "translations": {
+        "roman": "SEO search engines ko website samajhne mein madad deta hai; GEO generative search mein discovery se related hai. Helpful content, metadata, schema aur performance par kaam ho sakta hai. Top ranking ya AI mention ki guarantee nahi.",
+        "urdu": "SEO سرچ انجن کو ویب سائٹ سمجھنے میں مدد دیتا ہے؛ GEO جنریٹو سرچ میں دریافت سے متعلق ہے۔ مفید مواد، میٹا ڈیٹا، اسکیما اور کارکردگی پر کام ہوتا ہے۔ مخصوص رینکنگ یا AI میں ذکر کی ضمانت نہیں۔"
+      }
+    },
+    {
+      "question": "Why is my website slow?",
+      "answer": "Large images, videos, scripts, or slow hosting can make a page slow. The team needs to check the page before confirming the cause.",
+      "translations": {
+        "roman": "Bari images/videos, slow hosting, blocking scripts ya database requests loading slow kar sakti hain. Kaun sa page slow hai aur kab hota hai batayein; exact cause aur score ke liye measured audit chahiye.",
+        "urdu": "بڑی تصاویر یا ویڈیوز، سست ہوسٹنگ، اسکرپٹس اور ڈیٹا بیس کی درخواستیں رفتار کم کر سکتی ہیں۔ متاثرہ صفحہ اور وقت بتائیں؛ اصل وجہ اور اسکور کے لیے پیمائش کے ساتھ جائزہ ضروری ہے۔"
+      }
+    },
+    {
+      "question": "Is WordPress or a custom website better?",
+      "answer": "WordPress makes it easy to manage content with themes and plugins. A custom website can be built around more specific needs. The right choice depends on your features and editing needs.",
+      "translations": {
+        "roman": "WordPress content manage karne ka CMS hai, jisme themes aur plugins hote hain. Custom app specific workflows ke liye ban sakti hai lekin uski implementation aur maintenance alag hoti hai. Best option aapki editing, integrations aur scope par depend karta hai.",
+        "urdu": "WordPress تھیمز اور پلگ انز کے ساتھ مواد سنبھالنے کا CMS ہے۔ کسٹم ایپ مخصوص ورک فلو کے لیے بنتی ہے مگر اس کی تیاری اور دیکھ بھال الگ ہوتی ہے۔ بہتر انتخاب تدوین، انٹیگریشن اور اسکوپ کی ضرورت پر ہے۔"
+      }
+    },
+    {
+      "question": "Can you show examples of your work?",
+      "answer": "You can see our published work on the Projects page at /projects. The team can explain which examples are closest to your needs.",
+      "translations": {
+        "roman": "Hamare published projects /projects par dekhe ja sakte hain. Sirf published entries ko example samjhein; listing se ongoing client relationship ya revenue result confirm nahi hota.",
+        "urdu": "شائع شدہ پروجیکٹس /projects پر دیکھے جا سکتے ہیں۔ صرف شائع شدہ اندراج مثال ہیں؛ محض فہرست سے جاری کلائنٹ تعلق یا مالی نتیجہ ثابت نہیں ہوتا۔"
+      }
+    },
+    {
+      "question": "How can I track my application or certificate?",
+      "answer": "Open /application to return to your private portal. You can request an email recovery link there. Quiz and certificate options appear only when admin enables them.",
+      "translations": {
+        "roman": "/application se apne private portal par wapas aa sakte hain ya email recovery kar sakte hain. Quiz aur certificate request admin enable kare tab available hoti hain. Bot private application dekh ya certificate approve nahi kar sakta.",
+        "urdu": "/application سے اپنے نجی پورٹل میں واپس جائیں یا ای میل ریکوری لیں۔ کوئز اور سرٹیفکیٹ کی درخواست صرف ایڈمن کے فعال کرنے پر دستیاب ہوتی ہے۔ بوٹ نجی درخواست دیکھ یا سرٹیفکیٹ منظور نہیں کر سکتا۔"
+      }
+    },
+    {
+      "question": "Can you guarantee sales or first place on Google?",
+      "answer": "No. We can improve your site and marketing, but we cannot guarantee sales or a top Google result.",
+      "translations": {
+        "roman": "Fixed sales, Google par first rank ya campaign return ki guarantee nahi hai. Content, technical SEO aur measurement improve ki ja sakti hai; results par doosre factors bhi asar dalte hain.",
+        "urdu": "مقررہ فروخت، گوگل میں پہلا مقام یا مہم کی واپسی کی ضمانت نہیں ہے۔ مواد، تکنیکی بنیاد اور پیمائش بہتر کی جا سکتی ہے؛ نتائج پر دوسرے عوامل بھی اثر انداز ہوتے ہیں۔"
+      }
+    },
+    {
+      "question": "Can I get a refund or a fixed discount?",
+      "answer": "I don’t have confirmed refund or discount terms. Please ask the team to explain the written agreement.",
+      "translations": {
+        "roman": "Is knowledge base mein refund policy ya fixed discount confirm nahi hai. Written proposal aur agreement team se confirm karein; is chat se approval assume na karein.",
+        "urdu": "اس معلوماتی ذخیرے میں رقم کی واپسی یا مستقل رعایت کی شرائط درج نہیں۔ تحریری پیش کش اور معاہدہ ٹیم سے تصدیق کریں؛ اس چیٹ کو منظوری نہ سمجھیں۔"
+      }
+    },
+    {
+      "question": "How do I keep project details private?",
+      "answer": "Only share what is needed to explain your project. Do not send passwords, API keys, bank card details, or ID documents in chat.",
+      "translations": {
+        "roman": "Project samjhane ke liye sirf zaroori details dein. Passwords, API keys, card data ya ID documents na bhejein. Private account aur project status authorized human workflow se check hota hai.",
+        "urdu": "پروجیکٹ سمجھانے کے لیے صرف ضروری تفصیل دیں۔ پاس ورڈ، API کیز، کارڈ ڈیٹا یا شناختی دستاویزات نہ بھیجیں۔ نجی اکاؤنٹ اور پروجیکٹ اسٹیٹس مجاز انسانی طریقے سے چیک ہوں گے۔"
+      }
+    },
+    {
+      "question": "What is a website?",
+      "answer": "A website is a set of pages you can open in a browser. It can explain your business, take bookings, or sell products."
+    },
+    {
+      "question": "What is a domain name?",
+      "answer": "A domain name is your website’s address, such as example.com. Hosting is where the website files run. The team will confirm who manages each one."
+    },
+    {
+      "question": "What is a backend?",
+      "answer": "The backend runs behind the screens. It can save data, handle logins, and connect services. Visitors use these features through the website or app."
+    },
+    {
+      "question": "What is a frontend?",
+      "answer": "The frontend is the part people see and use. It includes pages, buttons, forms, and menus."
+    },
+    {
+      "question": "What is an API?",
+      "answer": "An API lets one system share data or actions with another. For example, a website can use one to connect to a payment service."
+    },
+    {
+      "question": "What is a CMS?",
+      "answer": "A CMS is an admin tool for editing website content. It can let you change text and images without editing code."
+    },
+    {
+      "question": "What is SEO?",
+      "answer": "SEO means improving a website so search engines can understand it. It can help people find your pages. No one can promise a specific rank."
+    },
+    {
+      "question": "What is GEO?",
+      "answer": "GEO means making your website information clear to AI search tools. It does not guarantee that an AI tool will mention your business."
+    },
+    {
+      "question": "What is UI?",
+      "answer": "UI is the part of a website or app people see, such as buttons, menus, and screens."
+    },
+    {
+      "question": "What is UX?",
+      "answer": "UX is how easy and useful a website or app feels. Good UX helps people finish tasks without getting lost."
+    },
+    {
+      "question": "Can you build a restaurant website?",
+      "answer": "We can discuss a restaurant website with a menu, contact details, and booking options. The team will agree the exact features with you."
+    },
+    {
+      "question": "Can I add bookings and a menu to my website?",
+      "answer": "Booking and menu features can be included in a website project. Tell the team how you want bookings to work so they can confirm the scope."
+    },
+    {
+      "question": "Can I add weather to a website?",
+      "answer": "A weather feature would need a weather data service. We can discuss it as a website integration. The team must confirm the provider, cost, and setup."
+    },
+    {
+      "question": "My website is not working",
+      "answer": "I can help you explain the problem to the team. What happens when you open the page: an error, a blank screen, or something else?"
+    },
+    {
+      "question": "My video is not playing",
+      "answer": "Videos may fail because of a missing file, an unsupported format, or a browser playback rule. Tell us which page and device you are using so the team can check."
+    },
+    {
+      "question": "Can you fix my existing website?",
+      "answer": "We can review changes to an existing website. Please explain what is broken or what you want to improve. The team will confirm the work after checking it."
+    },
+    {
+      "question": "What services do you offer?",
+      "answer": "We offer websites, software, mobile apps, UI/UX design, online stores, digital marketing, video editing, SEO/GEO, WordPress, and branding. Which one do you need?"
+    },
+    {
+      "question": "Can you book a call?",
+      "answer": "I cannot book a call from this chat. Ask for a human, and the team can confirm a time using the contact details you shared."
+    }
+  ]
+}

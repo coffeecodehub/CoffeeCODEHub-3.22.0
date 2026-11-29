@@ -1,0 +1,97 @@
+{
+  "method": "Isolated Chromium fixture using existing native CSS and actual assets. NOT a Next.js build, hydration test, full-site screenshot comparison or end-to-end integration.",
+  "checks": [
+    {
+      "viewport": 375,
+      "cards": [
+        300,
+        300,
+        300,
+        300
+      ],
+      "fit": "contain",
+      "overflow": false,
+      "logoLoaded": true,
+      "pass": true
+    },
+    {
+      "viewport": 768,
+      "cards": [
+        229.328125,
+        229.328125,
+        229.328125,
+        229.328125
+      ],
+      "fit": "contain",
+      "overflow": false,
+      "logoLoaded": true,
+      "pass": true
+    },
+    {
+      "viewport": 1024,
+      "cards": [
+        290,
+        290,
+        290,
+        290
+      ],
+      "fit": "contain",
+      "overflow": false,
+      "logoLoaded": true,
+      "pass": true
+    },
+    {
+      "viewport": 1280,
+      "cards": [
+        290,
+        290,
+        290,
+        290
+      ],
+      "fit": "contain",
+      "overflow": false,
+      "logoLoaded": true,
+      "pass": true
+    },
+    {
+      "viewport": 1440,
+      "cards": [
+        290,
+        290,
+        290,
+        290
+      ],
+      "fit": "contain",
+      "overflow": false,
+      "logoLoaded": true,
+      "pass": true
+    },
+    {
+      "time": 0.813328,
+      "duration": 35.033333,
+      "paused": false,
+      "width": 848,
+      "height": 478,
+      "loop": true,
+      "error": null,
+      "format": "mp4",
+      "progressed": true,
+      "loopWrapped": true,
+      "pass": true
+    },
+    {
+      "time": 0.822359,
+      "duration": 35.033,
+      "paused": false,
+      "width": 848,
+      "height": 478,
+      "loop": true,
+      "error": null,
+      "format": "webm",
+      "progressed": true,
+      "loopWrapped": true,
+      "pass": true
+    }
+  ],
+  "pass": true
+}

@@ -1,0 +1,19 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import path from 'node:path';
+const root=path.resolve(import.meta.dirname,'..');const read=p=>fs.readFileSync(path.join(root,p),'utf8');
+const moduleOf=p=>import(`data:text/javascript;base64,${Buffer.from(read(p)).toString('base64')}`);
+test('the homepage keeps CMS copy and working project and portfolio links above the background',()=>{
+ const hero=read('src/Home.jsx').split('</section>')[0];
+ for(const field of ['title','description','primaryCta','secondaryCta'])assert.ok(hero.includes('home.hero?.'+field),field);
+ assert.match(hero,/<Link to="\/contact" className=\{scoped\.heroPrimary\}/);
+ assert.match(hero,/<Link to="\/projects" className=\{scoped\.heroSecondary\}/);
+ assert.match(hero,/<Link to="\/contact">Build your next project/);
+ assert.match(hero,/Clean engineering/);assert.match(hero,/Product design/);
+});
+test('original generated support portrait is used by the chat header and launcher',()=>{for(const p of ['src/components/AssistantLauncher.jsx','src/components/SupportChatPanel.jsx'])assert.match(read(p),/<AgentAvatar/);assert.ok(fs.statSync(path.join(root,'public/brand/support-agent-v38.webp')).size>1000);});
+test('support composer remains in the same chat with no external confirmation handoff',()=>{const s=read('src/components/SupportChatPanel.jsx');assert.match(s,/assistant-composer/);assert.match(s,/onSubmit=\{send\}/);assert.doesNotMatch(s,/wa\.me|continue on WhatsApp/);});
+test('empty CMS gallery uses bundled local motion videos on About and no separate Services gallery',async()=>{const m=await moduleOf('src/lib/about-content.js');const items=m.showcaseItems({items:[]},'about');assert.equal(items.length,3);for(const item of items){assert.match(item.url,/^\/assets\/videos\/[-a-z]+\.mp4$/);assert.ok(item.url.startsWith('/assets/videos/'));}assert.deepEqual(m.showcaseItems({items:[]},'services'),[]);});
+test('admin can disable defaults and explicitly unpublished/custom videos are respected',async()=>{const m=await moduleOf('src/lib/about-content.js');assert.deepEqual(m.showcaseItems({showDefaultVideos:false,items:[]}),[]);assert.deepEqual(m.showcaseItems({items:[{url:'/hidden.mp4',isPublished:false}]}),[]);assert.equal(m.showcaseItems({items:[{url:'/custom.mp4',placement:'services'}]},'services')[0].url,'/custom.mp4');assert.equal(m.showcaseItems({items:[{url:'/custom.mp4',placement:'services'}]},'about').length,0);});
+test('about/media admin exposes edit defaults and disable default controls',()=>{const s=read('src/features/admin/AboutMediaManager.jsx');assert.match(s,/Load stock video defaults for editing/);assert.match(s,/showDefaultVideos/);});
+test('stock videos are lazy, silent, looping with owner-requested autoplay',()=>{const s=read('src/components/LoopVideo.jsx');assert.match(s,/IntersectionObserver/);assert.match(s,/prefers-reduced-motion/);assert.match(s,/muted loop playsInline/);assert.match(s,/autoPlay muted loop playsInline/);assert.ok(!/<video[^>]*\bcontrols(?:=|\s|>)/s.test(s));assert.ok(!s.includes('<button'));});
+test('service cards use the requested service-specific video covers and inquiry CTA',()=>{const s=read('src/Services.jsx');assert.match(s,/<ServiceShowcase service=\{s\}/);assert.match(s,/setSelected\(s\)/);assert.ok(!s.includes('<MediaShowcase'));assert.match(read('src/components/ServiceShowcase.jsx'),/<LoopVideo/);assert.match(read('src/components/LoopVideo.jsx'),/autoPlay muted loop playsInline/);assert.match(read('app/service-motion.css'),/object-fit:cover/);});
+test('support chat preserves drafts and idempotency on a failed network response',()=>{const s=read('src/components/SupportChatPanel.jsx');assert.match(s,/failedDraft/);assert.match(s,/clientMessageId/);assert.match(s,/setDraft\(x=>x\|\|text\)/);});

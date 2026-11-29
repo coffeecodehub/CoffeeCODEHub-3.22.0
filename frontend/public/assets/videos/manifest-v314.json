@@ -1,0 +1,136 @@
+{
+  "assets": {
+    "web": {
+      "url": "/assets/videos/web.mp4?v=314",
+      "poster": "/assets/videos/web.jpg?v=314",
+      "sha256": "fd512c1c66f469439ca2581e26728061591d76b9a78373a35c5bd8708e107a51",
+      "bytes": 40719,
+      "durationSeconds": 8.0,
+      "codec": "h264",
+      "width": 960,
+      "height": 540,
+      "description": "Responsive websites",
+      "provenance": "Original procedurally animated UI demonstration; not stock footage or client work."
+    },
+    "software": {
+      "url": "/assets/videos/software.mp4?v=314",
+      "poster": "/assets/videos/software.jpg?v=314",
+      "sha256": "d6ce7bb2ff004bf0829b2638ea97903dea3a1265c43ab7e079881f0884478317",
+      "bytes": 30752,
+      "durationSeconds": 8.0,
+      "codec": "h264",
+      "width": 960,
+      "height": 540,
+      "description": "Software engineering",
+      "provenance": "Original procedurally animated UI demonstration; not stock footage or client work."
+    },
+    "mobile": {
+      "url": "/assets/videos/mobile.mp4?v=314",
+      "poster": "/assets/videos/mobile.jpg?v=314",
+      "sha256": "250c1e8932358dbfc7d92aa831f5c117bffa591137e0e4f718547b10e99b590a",
+      "bytes": 38089,
+      "durationSeconds": 8.0,
+      "codec": "h264",
+      "width": 960,
+      "height": 540,
+      "description": "Mobile app experiences",
+      "provenance": "Original procedurally animated UI demonstration; not stock footage or client work."
+    },
+    "design": {
+      "url": "/assets/videos/design.mp4?v=314",
+      "poster": "/assets/videos/design.jpg?v=314",
+      "sha256": "ff459e6216c1e3316b2cc77f5cd205cfbc1174d69193c8028ce69ddd70e452a3",
+      "bytes": 35631,
+      "durationSeconds": 8.0,
+      "codec": "h264",
+      "width": 960,
+      "height": 540,
+      "description": "UI / UX prototyping",
+      "provenance": "Original procedurally animated UI demonstration; not stock footage or client work."
+    },
+    "wordpress": {
+      "url": "/assets/videos/wordpress.mp4?v=314",
+      "poster": "/assets/videos/wordpress.jpg?v=314",
+      "sha256": "e6f17ff7963a6a154f83e2e0350f121e1b03b22b6b456a50ee22af2415d0e527",
+      "bytes": 35562,
+      "durationSeconds": 8.0,
+      "codec": "h264",
+      "width": 960,
+      "height": 540,
+      "description": "Content & publishing",
+      "provenance": "Original procedurally animated UI demonstration; not stock footage or client work."
+    },
+    "commerce": {
+      "url": "/assets/videos/commerce.mp4?v=314",
+      "poster": "/assets/videos/commerce.jpg?v=314",
+      "sha256": "d5cb40c760f4d76f579069202fbb4a1a09f11308bb6de5daf818b234eb7a1d7d",
+      "bytes": 27464,
+      "durationSeconds": 8.0,
+      "codec": "h264",
+      "width": 960,
+      "height": 540,
+      "description": "Digital commerce",
+      "provenance": "Original procedurally animated UI demonstration; not stock footage or client work."
+    },
+    "marketing": {
+      "url": "/assets/videos/marketing.mp4?v=314",
+      "poster": "/assets/videos/marketing.jpg?v=314",
+      "sha256": "1cbd11948c9a22cec36bb82aca94a432ac49fd64b44f334821fe1a8174f25245",
+      "bytes": 26835,
+      "durationSeconds": 8.0,
+      "codec": "h264",
+      "width": 960,
+      "height": 540,
+      "description": "Social media campaigns",
+      "provenance": "Original procedurally animated UI demonstration; not stock footage or client work."
+    },
+    "branding": {
+      "url": "/assets/videos/branding.mp4?v=314",
+      "poster": "/assets/videos/branding.jpg?v=314",
+      "sha256": "3d6f4bbf9dbcfec7c9d988e0b7df304cd12008b20f534fbe0df62fc49220b0c8",
+      "bytes": 36554,
+      "durationSeconds": 8.0,
+      "codec": "h264",
+      "width": 960,
+      "height": 540,
+      "description": "Brand identity systems",
+      "provenance": "Original procedurally animated UI demonstration; not stock footage or client work."
+    },
+    "teamwork": {
+      "url": "/assets/videos/teamwork.mp4?v=314",
+      "poster": "/assets/videos/teamwork.jpg?v=314",
+      "sha256": "c2f2afa3633f78a875071aeeed426a8d31cb0f499a942dcbc5a796e2fa37c6a4",
+      "bytes": 36688,
+      "durationSeconds": 8.0,
+      "codec": "h264",
+      "width": 960,
+      "height": 540,
+      "description": "Collaborative delivery",
+      "provenance": "Original procedurally animated UI demonstration; not stock footage or client work."
+    },
+    "seo": {
+      "url": "/assets/videos/seo.mp4?v=314",
+      "poster": "/assets/videos/seo.jpg?v=314",
+      "sha256": "76d0599b0cad94ec56dc324e9467f9ad9acb56d9ea1676d374e097a61beb6c60",
+      "bytes": 27379,
+      "durationSeconds": 8.0,
+      "codec": "h264",
+      "width": 960,
+      "height": 540,
+      "description": "SEO / GEO foundations",
+      "provenance": "Original procedurally animated UI demonstration; not stock footage or client work."
+    },
+    "video": {
+      "url": "/assets/videos/video.mp4?v=314",
+      "poster": "/assets/videos/video.jpg?v=314",
+      "sha256": "8fb34bf1339a632794eb459da10c36b5d689638db04c4728c9ee4ac0459d8463",
+      "bytes": 51065,
+      "durationSeconds": 8.0,
+      "codec": "h264",
+      "width": 960,
+      "height": 540,
+      "description": "Video editing & motion",
+      "provenance": "Original procedurally animated UI demonstration; not stock footage or client work."
+    }
+  }
+}

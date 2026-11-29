@@ -1,0 +1,74 @@
+[
+  {
+    "file": "frontend/app/globals.css",
+    "unchanged": true,
+    "sourceSHA256": "bfba7958822757080104ee0c0061a12c22a44f1458b682488e070f25014d3d4e",
+    "outputSHA256": "bfba7958822757080104ee0c0061a12c22a44f1458b682488e070f25014d3d4e"
+  },
+  {
+    "file": "frontend/app/refinements.css",
+    "unchanged": true,
+    "sourceSHA256": "96d8351b0df396d7c19c61f219061423fbf4068ed0e756cad6ce2617f039b380",
+    "outputSHA256": "96d8351b0df396d7c19c61f219061423fbf4068ed0e756cad6ce2617f039b380"
+  },
+  {
+    "file": "frontend/src/Home.jsx",
+    "unchanged": true,
+    "sourceSHA256": "97c5561e93ca3091b804b00a2e318142736e875769c88dcac1fcd2359faae520",
+    "outputSHA256": "97c5561e93ca3091b804b00a2e318142736e875769c88dcac1fcd2359faae520"
+  },
+  {
+    "file": "frontend/src/Navbar.jsx",
+    "unchanged": true,
+    "sourceSHA256": "ca85048c504d33dfae4aa0c5d276c0be0d08139df22f5d980261f8329c17723b",
+    "outputSHA256": "ca85048c504d33dfae4aa0c5d276c0be0d08139df22f5d980261f8329c17723b"
+  },
+  {
+    "file": "frontend/src/Footer.jsx",
+    "unchanged": true,
+    "sourceSHA256": "8fd6174aff0565e731a4d92fe9026f0e8882972efbf2bb3e56b2363b12127cac",
+    "outputSHA256": "8fd6174aff0565e731a4d92fe9026f0e8882972efbf2bb3e56b2363b12127cac"
+  },
+  {
+    "file": "frontend/src/About.jsx",
+    "unchanged": true,
+    "sourceSHA256": "2ce97e1605940cf11e117cfc38c3b6401129b639f95e00a221224e47a7880daa",
+    "outputSHA256": "2ce97e1605940cf11e117cfc38c3b6401129b639f95e00a221224e47a7880daa"
+  },
+  {
+    "file": "frontend/src/Team.jsx",
+    "unchanged": true,
+    "sourceSHA256": "67c2cc5b6af5644dc1db6b027f88e7e3c5e35710ba30cf6036c384d9a1957129",
+    "outputSHA256": "67c2cc5b6af5644dc1db6b027f88e7e3c5e35710ba30cf6036c384d9a1957129"
+  },
+  {
+    "file": "backend/services/documentService.js",
+    "unchanged": true,
+    "sourceSHA256": "82a1d94085063cdc451716ebd978da371861752778591b38f26ce1b73e81dcf2",
+    "outputSHA256": "82a1d94085063cdc451716ebd978da371861752778591b38f26ce1b73e81dcf2"
+  },
+  {
+    "file": "backend/assets/certificate-reference-clean.png",
+    "unchanged": true,
+    "sourceSHA256": "c7822901daa1534a5002b65efcfaf3f8feb1bec4aa8d57a62eed07e166c26b03",
+    "outputSHA256": "c7822901daa1534a5002b65efcfaf3f8feb1bec4aa8d57a62eed07e166c26b03"
+  },
+  {
+    "file": "frontend/public/brand/coffeecodehub-wordmark-v37.png",
+    "unchanged": true,
+    "sourceSHA256": "751dd0a6ee795274a9074d3b3a987f8db152d136f7e31fd4454479963b0b814f",
+    "outputSHA256": "751dd0a6ee795274a9074d3b3a987f8db152d136f7e31fd4454479963b0b814f"
+  },
+  {
+    "file": "backend/routes/applicationRoutes.js",
+    "unchanged": true,
+    "sourceSHA256": "3b709c8ad91b27f028c02fcda4d0861b46611ed35f174300b84b3e754b2a8bfc",
+    "outputSHA256": "3b709c8ad91b27f028c02fcda4d0861b46611ed35f174300b84b3e754b2a8bfc"
+  },
+  {
+    "file": "backend/routes/certificateRoutes.js",
+    "unchanged": true,
+    "sourceSHA256": "97a83404c09e791d029cdbf998e6a73e9ed36574ec5423974ced7a982a634879",
+    "outputSHA256": "97a83404c09e791d029cdbf998e6a73e9ed36574ec5423974ced7a982a634879"
+  }
+]

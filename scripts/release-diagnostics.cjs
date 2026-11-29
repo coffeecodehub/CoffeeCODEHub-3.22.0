@@ -1,0 +1,6 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path');
+function privateValues(root){const values=[];for(const file of ['backend/.env','frontend/.env.local']){try{for(const line of fs.readFileSync(path.join(root,file),'utf8').split(/\r?\n/)){const m=line.match(/^\s*([A-Z_0-9]+)\s*=\s*(.*?)\s*$/);if(m&&/(SECRET|PASSWORD|TOKEN|API_KEY|ENCRYPTION_KEY|SMTP_PASS)/.test(m[1])){const v=m[2].replace(/^(['"])(.*)\1$/,'$2');if(v.length>=8)values.push(v);}}}catch{}}return values;}
+function redact(value,secrets=[]){let s=String(value||'').replace(/\x1b\[[0-9;]*m/g,'');for(const v of [...new Set(secrets)].sort((a,b)=>b.length-a.length))s=s.split(v).join('[REDACTED]');return s.replace(/(Bearer\s+)[\w.+\/~=-]{12,}/gi,'$1[REDACTED]').replace(/((?:mongodb(?:\+srv)?|https?):\/\/)[^\s/@]+:[^\s/@]+@/gi,'$1[REDACTED]@');}
+function errorExcerpt(log){const lines=String(log).split(/\r?\n/);const at=lines.findIndex(x=>/(?:\bError\b|Module not found|Failed to compile|Error occurred prerendering|Cannot find|not recognized|not found|ERR!)/i.test(x));const from=at<0?Math.max(0,lines.length-60):Math.max(0,at-8);const head=lines.slice(from,from+85);if(from+85<lines.length)head.push('... last log lines ...',...lines.slice(-15));return head.join('\n');}
+module.exports={privateValues,redact,errorExcerpt};

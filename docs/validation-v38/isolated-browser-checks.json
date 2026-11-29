@@ -1,0 +1,131 @@
+{
+  "scope": "Isolated real Chromium CSS/layout and native-media checks. Static fixtures, not React hydration, not full Next.js end-to-end.",
+  "viewports": [
+    {
+      "width": 360,
+      "overflow": false,
+      "copyBelowImage": true,
+      "headlineInsideCopy": true,
+      "topBadgeSeparate": true,
+      "bottomBadgeSeparate": true,
+      "teamObjectFit": [
+        "contain",
+        "contain"
+      ],
+      "logoLoaded": true,
+      "chatFits": true
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "copyBelowImage": true,
+      "headlineInsideCopy": true,
+      "topBadgeSeparate": true,
+      "bottomBadgeSeparate": true,
+      "teamObjectFit": [
+        "contain",
+        "contain"
+      ],
+      "logoLoaded": true,
+      "chatFits": true
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "copyBelowImage": true,
+      "headlineInsideCopy": true,
+      "topBadgeSeparate": true,
+      "bottomBadgeSeparate": true,
+      "teamObjectFit": [
+        "contain",
+        "contain"
+      ],
+      "logoLoaded": true,
+      "chatFits": true
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "copyBelowImage": true,
+      "headlineInsideCopy": true,
+      "topBadgeSeparate": true,
+      "bottomBadgeSeparate": true,
+      "teamObjectFit": [
+        "contain",
+        "contain"
+      ],
+      "logoLoaded": true,
+      "chatFits": true
+    },
+    {
+      "width": 1280,
+      "overflow": false,
+      "copyBelowImage": true,
+      "headlineInsideCopy": true,
+      "topBadgeSeparate": true,
+      "bottomBadgeSeparate": true,
+      "teamObjectFit": [
+        "contain",
+        "contain"
+      ],
+      "logoLoaded": true,
+      "chatFits": true
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "copyBelowImage": true,
+      "headlineInsideCopy": true,
+      "topBadgeSeparate": true,
+      "bottomBadgeSeparate": true,
+      "teamObjectFit": [
+        "contain",
+        "contain"
+      ],
+      "logoLoaded": true,
+      "chatFits": true
+    }
+  ],
+  "videos": [
+    {
+      "asset": "hero-loop-v36.mp4",
+      "duration": 35.033333,
+      "advancing": true,
+      "looped": true,
+      "ready": 4,
+      "error": null
+    },
+    {
+      "asset": "hero-loop-v36.webm",
+      "duration": 35.033,
+      "advancing": true,
+      "looped": true,
+      "ready": 4,
+      "error": null
+    },
+    {
+      "asset": "studio-process-v38.mp4",
+      "duration": 8,
+      "advancing": true,
+      "looped": true,
+      "ready": 4,
+      "error": null
+    },
+    {
+      "asset": "commerce-preview-v38.mp4",
+      "duration": 8,
+      "advancing": true,
+      "looped": true,
+      "ready": 4,
+      "error": null
+    },
+    {
+      "asset": "mobile-preview-v38.mp4",
+      "duration": 8,
+      "advancing": true,
+      "looped": true,
+      "ready": 4,
+      "error": null
+    }
+  ]
+}

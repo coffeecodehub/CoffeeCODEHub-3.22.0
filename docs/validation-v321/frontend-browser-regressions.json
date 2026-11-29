@@ -1,0 +1,57 @@
+{
+  "suite": "Actual React component interaction in Chromium; isolated mocked API; no live sends",
+  "passed": 10,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "sales inbox ignores stale thread reads",
+      "passed": true,
+      "ms": 1258
+    },
+    {
+      "name": "sales inbox preserves drafts per recipient",
+      "passed": true,
+      "ms": 528
+    },
+    {
+      "name": "sales reply retry retains one request key",
+      "passed": true,
+      "ms": 503
+    },
+    {
+      "name": "support selection hides previous recipient while loading",
+      "passed": true,
+      "ms": 1445
+    },
+    {
+      "name": "support reply retry retains one request key",
+      "passed": true,
+      "ms": 644
+    },
+    {
+      "name": "unsaved sales policy cannot activate previously stored rules",
+      "passed": true,
+      "ms": 294
+    },
+    {
+      "name": "emergency pause remains available during a pending sales cycle",
+      "passed": true,
+      "ms": 302
+    },
+    {
+      "name": "all 11 native workspace tabs work without Sellbird",
+      "passed": true,
+      "ms": 789
+    },
+    {
+      "name": "deleted or expired visitor sessions return to a usable start form",
+      "passed": true,
+      "ms": 606
+    },
+    {
+      "name": "temporary visitor API outage retains saved conversation access",
+      "passed": true,
+      "ms": 189
+    }
+  ]
+}

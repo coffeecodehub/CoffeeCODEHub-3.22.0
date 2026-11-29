@@ -1,0 +1,107 @@
+{
+  "organization": "CoffeeCODEHub — digital services agency based in Pakistan. Tagline: Find the problem, solve the problem. We help businesses design, build and improve digital products. Prices, delivery dates and commitments require a human quotation.",
+  "primaryService": "Website development is our main service. We build business websites, web apps, online stores, and sites you can edit. Features, budget, and dates are agreed before work starts.",
+  "services": [
+    {
+      "title": "Website development",
+      "description": "We build websites and web apps for businesses. We can add contact forms, bookings, and other features. The design works on phones and computers. Ongoing maintenance is agreed separately.",
+      "translations": {
+        "roman": "CoffeeCODEHub responsive business websites, business portals aur MERN/Next.js web applications banata hai. Performance, accessibility aur SEO ki bunyad scope ka hissa ho sakti hai; maintenance alag agree hoti hai",
+        "urdu": "CoffeeCODEHub ریسپانسیو کاروباری ویب سائٹس، بزنس پورٹلز اور MERN/Next.js ویب ایپس بناتا ہے۔ کارکردگی، رسائی اور SEO کی بنیاد پر کام کیا جاتا ہے؛ مینٹیننس الگ طے ہوتی ہے"
+      }
+    },
+    {
+      "title": "Mobile app development",
+      "description": "We build apps for Android and iPhone. Features can include login, account screens, and links to your business system. The team agrees the features with you first.",
+      "translations": {
+        "roman": "Android aur iOS ke liye cross-platform apps, Flutter/React Native planning, APIs, login aur backend integration agreed scope ke mutabiq ki ja sakti hai",
+        "urdu": "Android اور iOS کے لیے کراس پلیٹ فارم ایپس، Flutter/React Native کی منصوبہ بندی، APIs، لاگ ان اور بیک اینڈ انٹیگریشن طے شدہ اسکوپ کے مطابق کی جاتی ہے"
+      }
+    },
+    {
+      "title": "Software development",
+      "description": "We build custom software for everyday business tasks. This can include dashboards, staff tools, and work that runs automatically. The features depend on your needs.",
+      "translations": {
+        "roman": "Business dashboards, internal tools, automation, admin workflows, APIs aur data integrations hamari software development ki services hain",
+        "urdu": "بزنس ڈیش بورڈز، اندرونی ٹولز، آٹومیشن، ایڈمن ورک فلوز، APIs اور ڈیٹا انٹیگریشن ہماری سافٹ ویئر ڈیویلپمنٹ کی خدمات ہیں"
+      }
+    },
+    {
+      "title": "UI/UX design",
+      "description": "We plan how a website or app looks and how people use it. We create screen designs and clickable previews in Figma, then check that they are easy to use.",
+      "translations": {
+        "roman": "UI/UX mein wireframes, user flows, Figma prototypes, responsive interface aur usability review shamil hain",
+        "urdu": "UI/UX میں وائر فریمز، یوزر فلوز، Figma پروٹوٹائپس، ریسپانسیو انٹرفیس اور استعمال میں آسانی کا جائزہ شامل ہیں"
+      }
+    },
+    {
+      "title": "E-commerce",
+      "description": "We build online stores with products, a cart, checkout, and order management. Payment options depend on your country and payment provider.",
+      "translations": {
+        "roman": "Online stores, product catalogs, cart, checkout, payment integration aur order management ke features project scope ke mutabiq banaye ja sakte hain",
+        "urdu": "آن لائن اسٹور، پروڈکٹ کیٹلاگ، کارٹ، چیک آؤٹ، ادائیگی کی انٹیگریشن اور آرڈر مینجمنٹ پروجیکٹ کے اسکوپ کے مطابق بنائے جا سکتے ہیں"
+      }
+    },
+    {
+      "title": "Digital marketing",
+      "description": "We help with social media content, campaigns, and tracking results. We can also plan ways to help people find your business online. Sales and search rankings are not guaranteed.",
+      "translations": {
+        "roman": "Social media marketing, content campaigns, SEO, analytics aur search visibility strategy discuss kar sakte hain. Results ki guarantee nahi di jati",
+        "urdu": "سوشل میڈیا مارکیٹنگ، مواد کی مہمات، SEO، اینالیٹکس اور سرچ میں نظر آنے کی حکمت عملی پر کام ہو سکتا ہے۔ نتائج کی ضمانت نہیں دی جاتی"
+      }
+    },
+    {
+      "title": "Video editing",
+      "description": "We can discuss editing videos and making short content for social media. The team will confirm the length, style, and number of videos before work starts.",
+      "translations": {
+        "roman": "Video editing aur short-form marketing content ki requirements discuss kar sakte hain; exact deliverables team confirm karegi",
+        "urdu": "ویڈیو ایڈیٹنگ اور مختصر مارکیٹنگ ویڈیوز کی ضروریات پر بات ہو سکتی ہے؛ حتمی ڈیلیوری کی تفصیل ٹیم تصدیق کرے گی"
+      }
+    },
+    {
+      "title": "SEO and GEO",
+      "description": "We help make your website easier to find in search engines and AI search tools. This includes useful content, clear page details, and technical checks. We cannot promise a top search position.",
+      "translations": {
+        "roman": "SEO/GEO mein content strategy, technical metadata, schema, performance, helpful pages aur natural citations shamil hain. Kisi specific ranking ki guarantee nahi hai",
+        "urdu": "SEO/GEO میں مواد کی حکمت عملی، تکنیکی میٹا ڈیٹا، اسکیما، کارکردگی، مفید صفحات اور قدرتی حوالہ جات شامل ہیں۔ کسی مخصوص رینکنگ کی ضمانت نہیں"
+      }
+    },
+    {
+      "title": "WordPress development",
+      "description": "We build WordPress websites and landing pages. An admin panel lets you update content. Speed and basic SEO work are agreed as part of the project.",
+      "translations": {
+        "roman": "WordPress business websites, landing pages aur CMS setup banaya ja sakta hai. On-page SEO aur speed ka kaam agreed scope ke mutabiq hota hai.",
+        "urdu": "WordPress بزنس ویب سائٹس، لینڈنگ پیجز اور CMS سیٹ اپ بنایا جا سکتا ہے۔ SEO اور رفتار کا کام طے شدہ اسکوپ کے مطابق ہوتا ہے۔"
+      }
+    },
+    {
+      "title": "Branding and strategy",
+      "description": "We help plan your brand’s look, message, and visual style. The team confirms the exact items in your proposal.",
+      "translations": {
+        "roman": "Brand identity, visual direction, messaging aur digital guidelines services mein hain. Final deliverables proposal mein agree honge.",
+        "urdu": "برانڈ کی شناخت، بصری سمت، پیغام رسانی اور ڈیجیٹل رہنما اصول خدمات میں شامل ہیں۔ حتمی کام پیش کش میں طے ہوگا۔"
+      }
+    }
+  ],
+  "process": "First, we discuss your needs and agree the work. Then we design, build, test, and launch the project. The team confirms the price, dates, hosting, and support with you.",
+  "contact": "You can use the Contact page at /contact or ask for a human in this chat. Tell the team what you need, your budget, and your target date. A person will confirm the quote and availability.",
+  "applications": "Team / Join our team collects applicant details. The separate application portal may offer quizzes and certificate requests only when admin enables those features. Team management and certificate issuance require an authorized human decision.",
+  "faq": [
+    {
+      "question": "How much does a website cost?",
+      "answer": "The price depends on the pages and features you need. The team will review your requirements and give you a quote.",
+      "translations": {
+        "roman": "Website ki price pages, features, design, integrations, content aur maintenance par depend karti hai. Fixed price dene ke bajaye team requirements dekh kar quotation confirm karegi",
+        "urdu": "ویب سائٹ کی قیمت صفحات، فیچرز، ڈیزائن، انٹیگریشن، مواد اور مینٹیننس پر منحصر ہے۔ ٹیم ضروریات دیکھ کر قیمت کی تصدیق کرے گی"
+      }
+    },
+    {
+      "question": "Do you guarantee first place on Google?",
+      "answer": "No. We can improve technical SEO and content strategy but nobody can guarantee a specific search rank."
+    },
+    {
+      "question": "How can I contact a human?",
+      "answer": "Request a human in chat, or use the Contact page. A human agent replies when available."
+    }
+  ]
+}

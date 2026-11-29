@@ -1,0 +1,12 @@
+const router=require('express').Router();
+const auth=require('../middleware/auth');
+const Model=require('../models/AssistantKnowledge');
+const {invalidateKnowledge}=require('../services/assistantKnowledge');
+router.use(auth);
+const clean=(v,max)=>String(v||'').trim().slice(0,max);
+const payload=body=>({question:clean(body.question,240),answer:clean(body.answer,1800),tags:Array.isArray(body.tags)?body.tags.slice(0,12).map(x=>clean(x,45)).filter(Boolean):[],isPublished:body.isPublished!==false,displayOrder:Number(body.displayOrder)||0});
+router.get('/',async(req,res,next)=>{try{const data=await Model.find().sort({displayOrder:1,createdAt:-1}).limit(100).lean();res.json({success:true,data});}catch(e){next(e);}});
+router.post('/',async(req,res,next)=>{try{const record=payload(req.body||{});if(record.question.length<5||record.answer.length<10)return res.status(422).json({success:false,message:'Add a clear question (5+) and answer (10+).'});if(await Model.countDocuments()>=100)return res.status(422).json({success:false,message:'Maximum 100 knowledge entries.'});const data=await Model.create(record);invalidateKnowledge();res.status(201).json({success:true,data});}catch(e){next(e);}});
+router.put('/:id',async(req,res,next)=>{try{const record=payload(req.body||{});if(record.question.length<5||record.answer.length<10)return res.status(422).json({success:false,message:'Add a clear question and answer.'});const data=await Model.findByIdAndUpdate(req.params.id,record,{returnDocument:'after',runValidators:true});if(!data)return res.status(404).json({success:false,message:'Entry not found'});invalidateKnowledge();res.json({success:true,data});}catch(e){next(e);}});
+router.delete('/:id',async(req,res,next)=>{try{const data=await Model.findByIdAndDelete(req.params.id);if(!data)return res.status(404).json({success:false,message:'Entry not found'});invalidateKnowledge();res.json({success:true});}catch(e){next(e);}});
+module.exports=router;

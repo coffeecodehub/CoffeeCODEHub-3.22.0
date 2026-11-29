@@ -1,0 +1,2 @@
+const mongoose=require('mongoose');
+module.exports=mongoose.model('Review',new mongoose.Schema({clientName:{type:String,required:true,trim:true},companyName:String,clientWebsiteUrl:String,projectLink:String,rating:{type:Number,min:1,max:5,required:true},feedbackText:{type:String,required:true},clientImage:String,proofScreenshot:String,proofScreenshotPublicId:String,proofScreenshots:{type:[String],default:undefined},verifiedClient:{type:Boolean,default:false},status:{type:String,enum:['pending','approved','rejected'],default:'pending',index:true}},{timestamps:true}));

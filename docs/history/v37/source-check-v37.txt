@@ -1,0 +1,9 @@
+
+> coffeecodehub-fullstack@3.7.0 check
+> npm run check --prefix frontend
+
+
+> coffeecodehub-nextjs-frontend@3.7.0 check
+> node scripts/check-project.mjs
+
+CoffeeCODEHub Next.js check PASS (17 critical files, 89 source files, 214 local imports; Windows casing check OK)

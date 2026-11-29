@@ -1,0 +1,523 @@
+{
+  "input": "CoffeeCODEHub-V3.6-Updated(2).zip",
+  "release": "3.7.0",
+  "note": "This inventory excludes its own hash and output ZIP hash; logs describe authoring environment, not a production deployment.",
+  "counts": {
+    "modified": 53,
+    "added": 23,
+    "deleted": 11
+  },
+  "changes": [
+    {
+      "path": "CHANGELOG.md",
+      "status": "modified",
+      "before_sha256": "9a0f69694f0154b05e7115a1ed8d0dfc9bfe834c45be5f957135a93a05b0aeef",
+      "after_sha256": "81b9957cedfc4ae81749e616e522879220563c8c2eec43b125a0810e379a1e13"
+    },
+    {
+      "path": "README.md",
+      "status": "modified",
+      "before_sha256": "4869f9682e196a605f7613f45f84af661e3ed30ce80da2d6fa49327de2a15442",
+      "after_sha256": "e072fd1d8ee41f6b69d3115d702d210e11accf70f39135150d4a0ed61ae24bfa"
+    },
+    {
+      "path": "WINDOWS-FIX-INSTRUCTIONS.md",
+      "status": "modified",
+      "before_sha256": "89d91e515483ebab872faf18695c1aa27b36be3edf28a8b9d94831db10436b11",
+      "after_sha256": "9b68d4d82c779ad9fc63f59c1fc6bf628882bbf04e050c4ba37d1e0e0af6499c"
+    },
+    {
+      "path": "backend/.env.example",
+      "status": "modified",
+      "before_sha256": "53430f9284bdd69dff9e90a74823629eb428d7fcaa0e5220bd2b853d8fa9a355",
+      "after_sha256": "98f12dddae4803702271a819eefbc0a8871dee703308bc7c0ad179500f32b2e4"
+    },
+    {
+      "path": "backend/assets/coffeecodehub-stamp-v37.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "ca0ec6683ddb645639223bb1fb8238fa27bc5365fde1a655ed6325600a23c21a"
+    },
+    {
+      "path": "backend/assets/coffeecodehub-stamp.png",
+      "status": "modified",
+      "before_sha256": "9b0cf030e00acbc5c961c427abbdde6712860571f09fe1f908aa489b535455e6",
+      "after_sha256": "ca0ec6683ddb645639223bb1fb8238fa27bc5365fde1a655ed6325600a23c21a"
+    },
+    {
+      "path": "backend/assets/coffeecodehub-wordmark-v36.svg",
+      "status": "modified",
+      "before_sha256": "487980cbdf44c6c60b057c9beb9abc0724d1dcfbaabcef3854d6342243374b65",
+      "after_sha256": "50da82cb065defb4cd2aef981673a664c7ea701f0aa7b68e83bc5dbae723c2dd"
+    },
+    {
+      "path": "backend/assets/coffeecodehub-wordmark-v37.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "751dd0a6ee795274a9074d3b3a987f8db152d136f7e31fd4454479963b0b814f"
+    },
+    {
+      "path": "backend/assets/coffeecodehub-wordmark.svg",
+      "status": "modified",
+      "before_sha256": "580dacedf5ac8ca5fbef5a9ee076d6fe53170b777f5e00482bf7d352098abafb",
+      "after_sha256": "50da82cb065defb4cd2aef981673a664c7ea701f0aa7b68e83bc5dbae723c2dd"
+    },
+    {
+      "path": "backend/controllers/leadController.js",
+      "status": "modified",
+      "before_sha256": "f8ad3eba7331f13324eb3328005bf929c629f0a31faa663acb45ec3eebacd5e1",
+      "after_sha256": "91a019f7529e56ee5885cfe8db77348d4a05a3e5de86d7eb03b7ccc69ce3f860"
+    },
+    {
+      "path": "backend/models/IntakeSession.js",
+      "status": "modified",
+      "before_sha256": "3d298c970d59cdfe93963c3ed0f24b6fa6dd4217c4371dc5e670b88504b986d4",
+      "after_sha256": "21c14fc5c9f1cdb1dde93abc436ac340c94dbdfcc56a9e74c1edf77e59feff75"
+    },
+    {
+      "path": "backend/package.json",
+      "status": "modified",
+      "before_sha256": "093e29ddddc65a5c2c163b4705a84589c3b367df8513419317aa0bd80943eb79",
+      "after_sha256": "0ea680197c54c0ddfb161c9127e270b5a8cf3157d9aafd70c7f3de2ff8514621"
+    },
+    {
+      "path": "backend/routes/assistantRoutes.js",
+      "status": "modified",
+      "before_sha256": "892ec634f5c4d176e6375e854d573d382927a02723b7f1da9a35ea841915b938",
+      "after_sha256": "1ecdc38b06a412e274b3391c78b057114ab2d4468b29bfec850f6874eff35565"
+    },
+    {
+      "path": "backend/routes/dashboardRoutes.js",
+      "status": "modified",
+      "before_sha256": "92ba88b67108864c18fb2215c2621ba30cfb398a5344c13cdefbaaccdcfe5b65",
+      "after_sha256": "a60b79c7a4d96b7dacbdbdb0fd624dee0d9558423edc1d36ea72e41a91137163"
+    },
+    {
+      "path": "backend/routes/settingsRoutes.js",
+      "status": "modified",
+      "before_sha256": "1599f8bb3631fc75d8322b0b40f897567dc6b5ce5703f62bbe84fbb019dc5473",
+      "after_sha256": "6e9f4f8f0744848ff7c3945333ff380c518fe5a4cc73c02be0532371f5041d4b"
+    },
+    {
+      "path": "backend/routes/whatsappWebhookRoutes.js",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "ffa0ab2affcd8574622a84541fa4892391e256b71396c0b46d86f6d7f2e1e98a"
+    },
+    {
+      "path": "backend/scripts/doctor.js",
+      "status": "modified",
+      "before_sha256": "299276233414dcc717c1e98d320f0e3c66bcaf1fb044d5db28b8ce9deb378063",
+      "after_sha256": "588e746de2dada9c80f134cbde5162dd33c62b07f21b922a5f49ba01c7d086cf"
+    },
+    {
+      "path": "backend/server.js",
+      "status": "modified",
+      "before_sha256": "ccc01b86a27a33373a7c8f858e1f98a3f968c121a1ddf03826fa5f7f1a8a72fe",
+      "after_sha256": "88440b8c189f3ea89d849f2b0f43b862d5245101a6c123223ba94d79189fc7dd"
+    },
+    {
+      "path": "backend/services/assistantDelivery.js",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "4d2639207b62b6614a31c0257205184051cd4cb94c4e0084195aab38ac1b8259"
+    },
+    {
+      "path": "backend/services/certificateService.js",
+      "status": "modified",
+      "before_sha256": "9191ab8588ec75056022c1c1c150773645f6de696ff69021b8807d5e72c0f9a5",
+      "after_sha256": "586693fa5832082179d7d948cbbbfddae005bf93c1644fc7403af728e1ef13fb"
+    },
+    {
+      "path": "backend/services/documentAssets.js",
+      "status": "modified",
+      "before_sha256": "4d7c734b6bfcba2fb3eb2d52a178ea3792fd501d8fd957373a336478d9bb2d18",
+      "after_sha256": "ec3194225159330f902e96f3d60efeaba139b0a97d1745bbc74fda576b17b0a9"
+    },
+    {
+      "path": "backend/services/intakeService.js",
+      "status": "modified",
+      "before_sha256": "0b22ba240366dd9f02426d92a9feae6a5539845c6a3aa345bb171293b819bea3",
+      "after_sha256": "cbb6fd1e5a345a37ee3fe4c05cd272428fab8986e5f0eb2d08e1bb72c6148879"
+    },
+    {
+      "path": "backend/services/whatsappService.js",
+      "status": "modified",
+      "before_sha256": "d3c6cecdd1d2901c687ab263652acfc2af49e5e78bd028a4e604f4d6f0992372",
+      "after_sha256": "851ea53f2296dc4fcc8c58d7fe87abd108593e35e70fe7aeca2aaa15c607d830"
+    },
+    {
+      "path": "backend/services/whatsappWebhook.js",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "934d6973b4e5afedb3c5140999b1fc33cf098102965bef2aa79ab74a7e90ed17"
+    },
+    {
+      "path": "backend/tests/assistant-direct.test.cjs",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "c7591fc1f24fde2aa466410d5ea6c35ba3af3e83197e3f13a567382329d54bbb"
+    },
+    {
+      "path": "backend/tests/assistant.test.cjs",
+      "status": "modified",
+      "before_sha256": "853364f6a07171e375f6a66c11886a1962c7888833112332338f6b2d689e65c9",
+      "after_sha256": "81022814f631d5c4f05cb72d9f52fcd054b8d5c2ad5ddf27340c7023236246f3"
+    },
+    {
+      "path": "backend/tests/domain.test.cjs",
+      "status": "modified",
+      "before_sha256": "ffa1ac7119b28109ab7383e483f74970911607bfd461a94236b5e75e5bcbf9ab",
+      "after_sha256": "bad9c66898019e58882bf2523e9b8a9afca42a916d7f55d35b5acdd2c322275b"
+    },
+    {
+      "path": "docs/AI-WHATSAPP.md",
+      "status": "modified",
+      "before_sha256": "f223da19026ca235b1d787a1d7ed8bbd15ff942a3c2f024c2d1399549438910e",
+      "after_sha256": "c2bf9ec47b37191b124f9ff6f18e12ff16082c54414063cd632f7b192cb48d7d"
+    },
+    {
+      "path": "docs/APPLICANT-PORTAL.md",
+      "status": "modified",
+      "before_sha256": "6daea073578903cbb31465cbbf9df1c4088727cc7177f96cf4f2d986a07c65f1",
+      "after_sha256": "544dc8121272484183caa44a20c42f56929e98bd6c68a2681f3c6b71f9f659b5"
+    },
+    {
+      "path": "docs/AUDIT-AND-CHANGES.md",
+      "status": "modified",
+      "before_sha256": "161c73ec427bb542f44747c92052b5732dad3d4626574b5235ab20efd575c920",
+      "after_sha256": "a6a9803aa539a1d7f2a3483776eef1c6498d19e3fe198eab3e55dc6857134fcd"
+    },
+    {
+      "path": "docs/REQUIREMENTS-AUDIT.md",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "90f541ef21e376364f5a98ddc5ab45e64b5a7b83d5f086021b5a7c266a017843"
+    },
+    {
+      "path": "docs/SETUP-ROMAN-URDU.md",
+      "status": "modified",
+      "before_sha256": "c485c020cea732ade4cef2a2ed7f0d1afbd7220445df2dec847e0113cd99b9b1",
+      "after_sha256": "502092a784f58550e1c3f1dbcb1e81385b6dbd0b14f825b5f21c8d6c5b7855f9"
+    },
+    {
+      "path": "docs/UI-PRESERVATION.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "2d1ba3a855271899cc39520b7ea4fe1f70a9876d584223c8b8937dfcba2e57a4"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "status": "modified",
+      "before_sha256": "bc3a29bccb74b46579865b6d2a307b229ad46a29919462f7c5ebb37eb27f88a0",
+      "after_sha256": "9fa363c0368ec11fa7c7ab5ba8b9788cd13476ed1e71516371435f48a8b7f775"
+    },
+    {
+      "path": "docs/browser-checks-v37.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "89aa4956cd13ce0f970c01a2c206dd9bd4947efaf12f27e95a8544c74248361d"
+    },
+    {
+      "path": "docs/certificate-render-sample-v37.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "c8209e8344ce597d0b4e3726750ad8889c91dde27aa4b6247fe8a9c429372440"
+    },
+    {
+      "path": "docs/employee-card-front-sample-v37.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "e48db23981fb5c8408da09cb42a118253c46288d6e42df472f3e6c389b7e12b3"
+    },
+    {
+      "path": "docs/production-build-v37.txt",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "94b955bf946854699f6628d492236b7c234103bd29291bddc9f029ecf67005a8"
+    },
+    {
+      "path": "docs/registry-check-v37.txt",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "89231c1012407717c3fca1318a5b6bf115fd33336a2f0ffbd424fcc5339d046d"
+    },
+    {
+      "path": "docs/source-check-v37.txt",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "d5e9cf832a79b9ea5ef36baa85bb95ea02c53534031edd79fa9baaff5737f569"
+    },
+    {
+      "path": "docs/syntax-checks-v37.json",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "6aa35ca1a8ad6d8b00c73dff37d286271feb178ea72c4e87be55929b1b27a450"
+    },
+    {
+      "path": "docs/test-results-v37.txt",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "8ec2087f2a8656c868fdb023a6d850f2c0f9450116cb94f685234786a0239317"
+    },
+    {
+      "path": "frontend/app/(public)/page.jsx",
+      "status": "modified",
+      "before_sha256": "be35167f63d526710a38317ca06b96285c2b7d30011acd74e3dfa048e6f876d9",
+      "after_sha256": "1c02faeeb5e256f28b31c7f0259e495f9d7fb621b72d0edec896dc6fe2dfc0a1"
+    },
+    {
+      "path": "frontend/app/layout.jsx",
+      "status": "modified",
+      "before_sha256": "486ad28b157c5b72ba4171d89f6ea564c9b4b6ecd1ed19b5af6e520f0a048db1",
+      "after_sha256": "feb66d7a35a590d8e9e2762a1cba819e689a5e7708d8257775d45b75d97a1838"
+    },
+    {
+      "path": "frontend/package.json",
+      "status": "modified",
+      "before_sha256": "db44fcc01268d2205c50616d51a9b26a6873f717a21b1494903b77f7d89c3213",
+      "after_sha256": "6e473b70e1c33960c864294a71cdda5ec5a610d6fc058455fdc035911bfd1529"
+    },
+    {
+      "path": "frontend/public/brand/apple-touch-icon-v37.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "c8641124dddb6f499e5ad249136669ae05ac795221488a886dcdae06b1ec4fc2"
+    },
+    {
+      "path": "frontend/public/brand/approved-logo-original.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "a72f926950a89bc6e0fba7d0b151b1d7e2734042acbb47cf2ad595a4bdb36226"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-stamp-v37.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "ca0ec6683ddb645639223bb1fb8238fa27bc5365fde1a655ed6325600a23c21a"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-stamp.png",
+      "status": "modified",
+      "before_sha256": "9b0cf030e00acbc5c961c427abbdde6712860571f09fe1f908aa489b535455e6",
+      "after_sha256": "ca0ec6683ddb645639223bb1fb8238fa27bc5365fde1a655ed6325600a23c21a"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-wordmark-light-v36.svg",
+      "status": "modified",
+      "before_sha256": "53446f055bfb9ed949a009dec84a7edb7999a5b3643d457122bcd81bca680752",
+      "after_sha256": "50da82cb065defb4cd2aef981673a664c7ea701f0aa7b68e83bc5dbae723c2dd"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-wordmark-v36.svg",
+      "status": "modified",
+      "before_sha256": "487980cbdf44c6c60b057c9beb9abc0724d1dcfbaabcef3854d6342243374b65",
+      "after_sha256": "50da82cb065defb4cd2aef981673a664c7ea701f0aa7b68e83bc5dbae723c2dd"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-wordmark-v37.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "751dd0a6ee795274a9074d3b3a987f8db152d136f7e31fd4454479963b0b814f"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-wordmark.svg",
+      "status": "modified",
+      "before_sha256": "487980cbdf44c6c60b057c9beb9abc0724d1dcfbaabcef3854d6342243374b65",
+      "after_sha256": "50da82cb065defb4cd2aef981673a664c7ea701f0aa7b68e83bc5dbae723c2dd"
+    },
+    {
+      "path": "frontend/public/brand/favicon-v37.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "65ac8c94dd6bbbfe1d67bed3b16fff9354edd0dfd1b2cb752eba1e9edadf6075"
+    },
+    {
+      "path": "frontend/public/brand/social-card-v37.png",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "559e55fac858647ea83c91e14b6b75e44218c4fd74cd6dbe7eee2d871a78b273"
+    },
+    {
+      "path": "frontend/public/certificate-wordmark.png",
+      "status": "modified",
+      "before_sha256": "259435dca4b4f1b7ef0ed7645a6d7bd440b51c5c8be2b07eb946d0cc36093e49",
+      "after_sha256": "751dd0a6ee795274a9074d3b3a987f8db152d136f7e31fd4454479963b0b814f"
+    },
+    {
+      "path": "frontend/public/coffeecodehub-brand-original.png",
+      "status": "modified",
+      "before_sha256": "a85c87550eb7686c38a9bdf203fa8cb0b4662eb3c21b6a0f2b0f74c5a2cc1edb",
+      "after_sha256": "751dd0a6ee795274a9074d3b3a987f8db152d136f7e31fd4454479963b0b814f"
+    },
+    {
+      "path": "frontend/public/coffeecodehub-logo-new.png",
+      "status": "modified",
+      "before_sha256": "259435dca4b4f1b7ef0ed7645a6d7bd440b51c5c8be2b07eb946d0cc36093e49",
+      "after_sha256": "751dd0a6ee795274a9074d3b3a987f8db152d136f7e31fd4454479963b0b814f"
+    },
+    {
+      "path": "frontend/public/coffeecodehub-logo.png",
+      "status": "modified",
+      "before_sha256": "259435dca4b4f1b7ef0ed7645a6d7bd440b51c5c8be2b07eb946d0cc36093e49",
+      "after_sha256": "751dd0a6ee795274a9074d3b3a987f8db152d136f7e31fd4454479963b0b814f"
+    },
+    {
+      "path": "frontend/public/favicon-brand.png",
+      "status": "modified",
+      "before_sha256": "5d394611763e9dc5b144290ec548b715a0fa5738b70e696c4503566cc20cd1f3",
+      "after_sha256": "65ac8c94dd6bbbfe1d67bed3b16fff9354edd0dfd1b2cb752eba1e9edadf6075"
+    },
+    {
+      "path": "frontend/public/favicon.ico",
+      "status": "modified",
+      "before_sha256": "e96084df3abbcad562648c51fde23b0e60628b45a8b555bb1cf220c43de83426",
+      "after_sha256": "3a266dc08f5109f05faa7ee6a4f694fd11c11b055ffbafa5f62687030ab3e908"
+    },
+    {
+      "path": "frontend/public/favicon.png",
+      "status": "modified",
+      "before_sha256": "5d394611763e9dc5b144290ec548b715a0fa5738b70e696c4503566cc20cd1f3",
+      "after_sha256": "65ac8c94dd6bbbfe1d67bed3b16fff9354edd0dfd1b2cb752eba1e9edadf6075"
+    },
+    {
+      "path": "frontend/scripts/check-project.mjs",
+      "status": "modified",
+      "before_sha256": "3c307fe38e260bc6d8d49786c9cbdfda7d502542773f3ba2332df398b1c41ac0",
+      "after_sha256": "c5d50b934d7eaa6fc29ac28aabc36b65dbcdc749b4a3c989df88ac5ac5a566e0"
+    },
+    {
+      "path": "frontend/src/components/ProjectAssistant.jsx",
+      "status": "modified",
+      "before_sha256": "11a3659d8af5482574493e1f0706e9dbbb9091739debcc610a972b8ada1e7a7e",
+      "after_sha256": "136ce64f2d32dc3bfb7b95f088385359869227f4ac863bbfbfd55a4c8de77568"
+    },
+    {
+      "path": "frontend/src/features/admin/Admin.jsx",
+      "status": "modified",
+      "before_sha256": "bf209331f2387365250b637a3ff6472b405ad619e60d90b2bd15039218ff7e06",
+      "after_sha256": "8400bca303870e3b8d5fa9eec7d326169ab464653ec59b0cd492f5a2782c1434"
+    },
+    {
+      "path": "frontend/src/features/admin/AdminLogin.jsx",
+      "status": "modified",
+      "before_sha256": "801ade5cd6c0c1b517216e9d825e9635e04747ea1c733cd0f233e4b21e40151d",
+      "after_sha256": "b7ed00be16a0d092b9539d6b053747a97cb8591f578b136889648fe37dea1f49"
+    },
+    {
+      "path": "frontend/src/features/admin/AdminWorkspace.jsx",
+      "status": "modified",
+      "before_sha256": "9ed909fd97ead719b8cd11ac357dcaf4f5037d339523a5e30bf6bbd3c4832f4b",
+      "after_sha256": "e28c1aa42d24da60447f142bd095ea3626278b2c0b15d0d1bdf61aa0d86e4e45"
+    },
+    {
+      "path": "frontend/src/features/admin/CertificateManager.jsx",
+      "status": "modified",
+      "before_sha256": "443c30dafe0a2a682d25a1f1e24234a7e669fa9c4c027fa9f3bc0e7077a349cf",
+      "after_sha256": "f8b02b520ed21099bae7ec569f3403cfae5fdc92685cc11f37fc86cb4a700afa"
+    },
+    {
+      "path": "frontend/src/lib/api.js",
+      "status": "modified",
+      "before_sha256": "cb7f0fe861a53d277b6fd3a4e76ddeff4799b5fe2f25aada17c0ddcfa44ab08c",
+      "after_sha256": "0af407c719505836f6b0a8fe8e692d27fbbe464a1ce6d01ed48a2ecde1bf4a41"
+    },
+    {
+      "path": "frontend/src/lib/brand.js",
+      "status": "modified",
+      "before_sha256": "037a74f838f07f3024b15bdb5e6c3be8de5fffc04835de9196fbe5e5a8856ab7",
+      "after_sha256": "781115c3ac5caf97fc41bc757bef0ce3653d8c107afbacc2144542c20580c75f"
+    },
+    {
+      "path": "frontend/src/lib/metadata.js",
+      "status": "modified",
+      "before_sha256": "a1fb44acbacfbb2e9d20f90027f633e53634966adc781f21982ff15bd867c4cd",
+      "after_sha256": "76d332e87dfe645ffcbe8300ef5bd1222a82b535ff75a56f72c259cb29b3082a"
+    },
+    {
+      "path": "frontend/tests/v35.test.mjs",
+      "status": "modified",
+      "before_sha256": "7c247b2dcd2bbced0d7cea3277b927b38552b9959960a50a55a89b6592d9a68c",
+      "after_sha256": "b53fdbb0e83ade4e465b1513f1bb035edf820f0b5d0221cab694df5e0c690238"
+    },
+    {
+      "path": "frontend/tests/v36.test.mjs",
+      "status": "modified",
+      "before_sha256": "22063b7507040a7ba08abc248714ae6b19a0d01aed7dc570c4f044cc61fcac39",
+      "after_sha256": "5a2f65ae5810035aaddf7f23c5b3353e1f512a896066fe922d06c23297a16a0d"
+    },
+    {
+      "path": "frontend/tests/v37.test.mjs",
+      "status": "added",
+      "before_sha256": null,
+      "after_sha256": "ed6d88b9ba25b82812bc5a2f0667a6b5772be16e904f2a1275abf8506999404c"
+    },
+    {
+      "path": "package.json",
+      "status": "modified",
+      "before_sha256": "5cd9f5c51dcc012043ad336dfbfa89f798c90492a57e77ef9d753ec1dff3ea65",
+      "after_sha256": "57ff5ed5e23204c19267d2dcfbb28bc893c51948a043be284f3ed4a6587c30f7"
+    },
+    {
+      "path": "backend/services/whatsappOutbox.js",
+      "status": "deleted",
+      "before_sha256": "e05ad1c5ae516b6db9218ab007a6d5e135e5b9f9cebd311d281c38e1e8e1c931"
+    },
+    {
+      "path": "docs/BROWSER-COMPONENT-CHECKS.json",
+      "status": "deleted",
+      "before_sha256": "214ecd9bd05302a15469ecd65d31e4f8802289ad409107cbf82189f565f6442c"
+    },
+    {
+      "path": "docs/SYNTAX-CHECK.json",
+      "status": "deleted",
+      "before_sha256": "87077397459a85217eed698c1040f08443bf61efe9aa8d8ffe1def8717cb087c"
+    },
+    {
+      "path": "docs/browser-checks.json",
+      "status": "deleted",
+      "before_sha256": "f367e0253d06774eb6422f011eef5d35072119c9effe696235158d0de3ea9be9"
+    },
+    {
+      "path": "docs/build-attempt.txt",
+      "status": "deleted",
+      "before_sha256": "0fd77113bd84c4902f20001112d440a3126f176d2201d618b3c8b1620578130a"
+    },
+    {
+      "path": "docs/production-build-attempt.txt",
+      "status": "deleted",
+      "before_sha256": "7e8b2f5832d2b25a66833a8ebf9940089168758eebf65af440b5847a0dfb0423"
+    },
+    {
+      "path": "docs/registry-check.txt",
+      "status": "deleted",
+      "before_sha256": "401150e30a91b51aafdd57676bc470c433ab572547eac6f5a1545784b937aa17"
+    },
+    {
+      "path": "docs/source-check.txt",
+      "status": "deleted",
+      "before_sha256": "4507ae1e93f52133ddd77aa3c73bd37d12877d6ef16d481dd00d9194534b9555"
+    },
+    {
+      "path": "docs/syntax-checks.json",
+      "status": "deleted",
+      "before_sha256": "d131ec311856a6dc43e79b5147f26d569e5b9422eff3405907a55f8809fc4358"
+    },
+    {
+      "path": "docs/test-results.txt",
+      "status": "deleted",
+      "before_sha256": "1495d21fdbb4f678c7ca4220ad14743610602b04848b247e35b66953ffa7212c"
+    },
+    {
+      "path": "frontend/src/features/admin/AssistantManager.jsx",
+      "status": "deleted",
+      "before_sha256": "ddd56cf2cb56f3451410de85363226ab914f41f49c3e9b3ce5331cd8e63f7474"
+    },
+    {
+      "path": "docs/CHANGED-FILES.json",
+      "status": "modified",
+      "before_sha256": "9d394e44c6378c78c9b06211de27b18c767680540ec76e38776cd84bda1bbf98",
+      "note": "Self-referential output hash intentionally omitted."
+    }
+  ]
+}

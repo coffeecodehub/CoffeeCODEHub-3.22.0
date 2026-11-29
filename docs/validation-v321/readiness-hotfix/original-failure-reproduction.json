@@ -1,0 +1,24 @@
+{
+  "results": [
+    {
+      "cmd": [
+        "node",
+        "backend/scripts/sales-agent-preflight.js",
+        "--target=website"
+      ],
+      "exit": 1,
+      "stdout": "{\"error\":\"Readiness inspection could not complete. No external action was attempted and no raw configuration was printed.\"}",
+      "stderr": ""
+    },
+    {
+      "cmd": [
+        "node",
+        "scripts/sales-agent-preflight.js"
+      ],
+      "exit": 1,
+      "stdout": "{\"error\":\"Readiness inspection could not complete. No external action was attempted and no raw configuration was printed.\"}",
+      "stderr": ""
+    }
+  ],
+  "dependency": "MODULE_NOT_FOUND"
+}

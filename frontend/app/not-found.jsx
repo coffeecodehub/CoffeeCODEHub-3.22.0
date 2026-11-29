@@ -1,0 +1,3 @@
+import Link from 'next/link';
+import BackButton from '../src/components/BackButton';
+export default function NotFound(){return <main className="min-h-screen bg-[#07132f] text-white flex flex-col items-center justify-center text-center px-6"><BackButton light/><img src="/coffeecodehub-logo-new.png" alt="CoffeeCODEHub" className="w-[260px] max-w-full bg-white rounded-xl p-4"/><p className="eyebrow eyebrow-on-dark mt-12"><span className="eyebrow-dot"/> PAGE NOT FOUND</p><h1 className="mt-5 text-6xl md:text-8xl font-black tracking-tight">404</h1><p className="mt-5 text-[#bfcbe7] text-lg">This page has moved or does not exist.</p><Link href="/" className="btn-primary mt-10">Back to homepage →</Link></main>}

@@ -1,0 +1,14 @@
+# Apache/LiteSpeed-only configuration when MP4/WebM files are served directly.
+# Next.js Node.js hosting usually already sends these MIME types and supports Range requests.
+<IfModule mod_mime.c>
+  AddType video/mp4 .mp4
+  AddType video/webm .webm
+  AddType image/jpeg .jpg .jpeg
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.(mp4|webm)$">
+    Header set Accept-Ranges "bytes"
+    Header set Cache-Control "public, max-age=604800"
+    Header set X-Content-Type-Options "nosniff"
+  </FilesMatch>
+</IfModule>

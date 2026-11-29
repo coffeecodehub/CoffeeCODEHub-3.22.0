@@ -1,0 +1,126 @@
+{
+  "suite": "website-http-real-mongo",
+  "checks": [
+    {
+      "name": "Actual API starts against fresh MongoDB with connected health",
+      "pass": true
+    },
+    {
+      "name": "Private sales, support and leads endpoints reject anonymous access",
+      "pass": true
+    },
+    {
+      "name": "Admin login and signed session are valid",
+      "pass": true
+    },
+    {
+      "name": "All six public services and detail pages have actual complete responses",
+      "pass": true
+    },
+    {
+      "name": "Chat creation requires consent and valid contact details",
+      "pass": true
+    },
+    {
+      "name": "Chat contact and consent persist as one admin lead without premature notification",
+      "pass": true
+    },
+    {
+      "name": "Private chat requires its session token and always sends no-store",
+      "pass": true
+    },
+    {
+      "name": "Concurrent visitor retries save exactly one message and one turn",
+      "pass": true
+    },
+    {
+      "name": "Website answer is processed durably and returned by authenticated polling",
+      "pass": true
+    },
+    {
+      "name": "Reusing a visitor key for different text returns conflict",
+      "pass": true
+    },
+    {
+      "name": "Only the first visitor message queues one session email",
+      "pass": true
+    },
+    {
+      "name": "Admin can read the conversation and take over",
+      "pass": true
+    },
+    {
+      "name": "Human mode saves visitor messages without generating an AI answer",
+      "pass": true
+    },
+    {
+      "name": "Concurrent admin reply retries publish one message and one unread increment",
+      "pass": true
+    },
+    {
+      "name": "Return to AI handles the next question and keeps conversation history",
+      "pass": true
+    },
+    {
+      "name": "Meeting request persists for a human without fake calendar confirmation",
+      "pass": true
+    },
+    {
+      "name": "Website AI test answers social input and refuses unsupported certification claims",
+      "pass": true
+    },
+    {
+      "name": "Native URL import deduplicates domains and rejects private-network targets",
+      "pass": true
+    },
+    {
+      "name": "Research remains disabled in the isolated test configuration",
+      "pass": true
+    },
+    {
+      "name": "Evidence-based draft creates, saves and detects stale editing revisions",
+      "pass": true
+    },
+    {
+      "name": "Campaign, contact permission and reviewed first-email preview persist",
+      "pass": true
+    },
+    {
+      "name": "Simulation cannot activate or transmit a real campaign",
+      "pass": true
+    },
+    {
+      "name": "Full sales simulation API completes with zero real deliveries",
+      "pass": true
+    },
+    {
+      "name": "Website training persists the fitted retrieval index in MongoDB",
+      "pass": true
+    },
+    {
+      "name": "Service form saves an admin lead and durable email/WhatsApp jobs",
+      "pass": true
+    },
+    {
+      "name": "Cron recovery runs with delivery transports blocked",
+      "pass": true
+    },
+    {
+      "name": "API restart preserves the session, messages and notification deduplication",
+      "pass": true
+    },
+    {
+      "name": "Simulation readiness checks actual Mongo indexes without needing a Google account",
+      "pass": true
+    },
+    {
+      "name": "Website readiness checks actual database while keeping external verification explicit",
+      "pass": true
+    }
+  ],
+  "passed": true,
+  "realEmailsSent": 0,
+  "realMeetingsBooked": 0,
+  "mongoVersion": "7.0.24",
+  "firstMessageAckMs": 65
+}

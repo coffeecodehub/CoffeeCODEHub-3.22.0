@@ -1,0 +1,843 @@
+{
+  "method": "TypeScript transpile parser; node --check for non-JSX JavaScript. NOT a Next build or type check.",
+  "files": 167,
+  "passed": 167,
+  "failed": 0,
+  "results": [
+    {
+      "path": "backend/config/env.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/config/seed.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/controllers/authController.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/controllers/crudController.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/controllers/leadController.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/controllers/mediaController.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/controllers/reviewController.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/middleware/auth.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/middleware/upload.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/models/Admin.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/models/Blog.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/models/EmailJob.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/models/EmployeeCard.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/models/FormSubmission.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/models/Homepage.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/models/IntakeSession.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/models/Lead.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/models/PortalRecovery.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/models/Project.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/models/QuizTemplate.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/models/Review.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/models/Service.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/models/SiteSettings.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/models/TeamApplication.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/models/TeamMember.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/routes/applicationRoutes.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/routes/assistantRoutes.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/routes/authRoutes.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/routes/blogRoutes.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/routes/certificateRoutes.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/routes/dashboardRoutes.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/routes/employeeCardRoutes.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/routes/formRoutes.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/routes/leadRoutes.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/routes/mediaRoutes.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/routes/portalRecoveryRoutes.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/routes/projectRoutes.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/routes/quizTemplateRoutes.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/routes/reviewRoutes.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/routes/serviceRoutes.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/routes/settingsRoutes.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/routes/teamRoutes.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/routes/whatsappWebhookRoutes.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/scripts/doctor.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/scripts/reset-admin.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/server.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/services/assessmentService.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/services/assistantDelivery.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/services/candidateAccess.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/services/certificatePolicy.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/services/certificateService.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/services/documentAssets.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/services/documentService.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/services/emailOutbox.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/services/emailService.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/services/intakeService.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/services/mediaConfig.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/services/mediaService.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/services/quizTemplateService.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/services/whatsappService.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/services/whatsappWebhook.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/tests/admin-controls.test.cjs",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/tests/assistant-direct.test.cjs",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/tests/assistant.test.cjs",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/tests/domain.test.cjs",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/tests/instant-quiz.test.cjs",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/tests/load-mocked.cjs",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/tests/media-runtime.test.cjs",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/tests/portal-recovery.test.cjs",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/utils/teamSort.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "backend/utils/validation.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/(public)/about/page.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/(public)/blog/[slug]/page.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/(public)/blog/page.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/(public)/contact/page.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/(public)/layout.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/(public)/loading.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/(public)/page.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/(public)/project/[id]/page.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/(public)/projects/[id]/page.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/(public)/projects/page.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/(public)/review/page.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/(public)/services/[slug]/page.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/(public)/services/page.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/(public)/team/page.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/admin/layout.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/admin/page.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/api/revalidate/route.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/application/[id]/page.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/application/layout.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/application/page.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/certificate/[id]/page.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/layout.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/login/admin/layout.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/login/admin/page.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/not-found.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/robots.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/app/sitemap.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/next.config.mjs",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/postcss.config.mjs",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/scripts/check-project.mjs",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/About.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/Blog.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/BlogDetail.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/CertificatePage.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/Contact.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/Footer.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/Home.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/Navbar.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/ProjectDetail.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/Projects.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/Review.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/ServiceDetail.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/Services.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/Team.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/WhatsappButton.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/AboutContent.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/AssistantLauncher.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/BackButton.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/CandidateQuiz.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/CertificateTemplate.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/HeroBackground.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/MediaShowcase.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/NavigationHistory.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/PageBanner.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/ProjectAssistant.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/Reveal.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/ReviewList.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/RouterLink.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/SEO.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/SectionTitle.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/ServiceRequestModal.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/SiteShell.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/SocialLinks.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/TeamJoinRequestModal.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/admin/DocumentUI.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/admin/ImageUpload.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/components/admin/VideoUpload.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/context/SiteProvider.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/context/SiteStateContext.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/context/siteDefaults.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/context/useSite.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/features/admin/AboutMediaManager.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/features/admin/Admin.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/features/admin/AdminLogin.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/features/admin/AdminWorkspace.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/features/admin/BusinessPanel.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/features/admin/CertificateManager.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/features/admin/EmployeeCardManager.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/features/admin/HiringManager.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/features/admin/QuizManager.jsx",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/lib/about-content.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/lib/api.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/lib/brand.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/lib/candidate-storage.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/lib/data.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/lib/media.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/lib/metadata.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/lib/seo.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/lib/server-data.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/lib/service-icons.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/lib/teamSort.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/src/lib/video-links.js",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/tests/architecture.test.mjs",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/tests/v35.test.mjs",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/tests/v36.test.mjs",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "path": "frontend/tests/v37.test.mjs",
+      "pass": true,
+      "errors": []
+    }
+  ]
+}

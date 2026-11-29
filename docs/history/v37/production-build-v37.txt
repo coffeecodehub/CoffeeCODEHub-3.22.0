@@ -1,0 +1,9 @@
+
+> coffeecodehub-fullstack@3.7.0 build
+> npm run build --prefix frontend
+
+
+> coffeecodehub-nextjs-frontend@3.7.0 build
+> next build
+
+sh: 1: next: not found

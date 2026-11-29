@@ -1,0 +1,16 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
+const ui=read('src/features/admin/SalesAutopilot.jsx'),workspace=read('src/features/admin/AISalesManager.jsx'),knowledge=read('src/features/admin/WebsiteAIStudio.jsx'),tabs=read('src/lib/sales-workspace.mjs');
+test('Phase3 auto-sales is registered without hiding research or website AI',()=>{assert.match(tabs,/autopilot/);assert.match(workspace,/SalesAutopilot/);assert.match(workspace,/COMPLETION BUILD/);assert.match(workspace,/WebsiteAIStudio/);});
+test('actual simulation action is wired and labelled fictional, not real sends',()=>{assert.match(ui,/post\('\/simulate'/);assert.match(ui,/Run complete simulation/);assert.match(ui,/fictional messages/);assert.match(ui,/realEmailsSent/);assert.match(ui,/realMeetingsBooked/);});
+test('live activation requires a separate owner approval and explicit phrase',()=>{assert.match(ui,/ENABLE CONTROLLED OUTREACH/);assert.match(ui,/providerPolicyConfirmed/);assert.match(ui,/\/activate/);assert.match(ui,/revision:settings.revision/);});
+test('Google connection uses authenticated API and cookies, not a token input',()=>{assert.match(ui,/credentials:'include'/);assert.match(ui,/accounts.google.com/);assert.match(ui,/\/sales-agent\/google\/connect/);assert.doesNotMatch(ui,/<input[^>]*(?:refreshToken|clientSecret|accessToken)/);});
+test('one global emergency pause is always present',()=>{assert.match(ui,/Pause all automated actions/);assert.match(ui,/post\('\/pause',\{confirm:true\}/);});
+test('eligibility inputs separate permission, verification and timezone',()=>{for(const key of ['permissionEvidence','verificationEvidence','verifyConfirmed','timezone'])assert.match(ui,new RegExp(key));assert.match(ui,/A public email address alone is not sending permission/);});
+test('campaign creation, activation and enrollment actions have real endpoints',()=>{assert.match(ui,/post\('\/campaigns'/);assert.match(ui,/\/campaigns\/\$\{c\._id\}\/state/);assert.match(ui,/\/campaigns\/\$\{enroll.campaignId\}\/enroll/);});
+test('inbox exposes takeover, handback, human reply and uncertain booking reconciliation',()=>{for(const word of ['takeover','/auto','/reply','reconcile-booking'])assert.ok(ui.includes(word));assert.match(ui,/replyRequests.current.get\(id,text\)/);});
+test('mailbox text is plain React text, never executable HTML',()=>{assert.doesNotMatch(ui,/dangerouslySetInnerHTML|eval\s*\(|new Function/);assert.match(ui,/\{m.text\}/);assert.match(ui,/\{e.detail\}/);});
+test('training button calls actual model fitting endpoint with explicit confirmation',()=>{assert.match(knowledge,/\/sales-agent\/website\/train/);assert.match(knowledge,/Train website retrieval model/);assert.match(knowledge,/documentCount/);assert.match(knowledge,/LLM/);});
+test('no auto-clicks, client background sends or credentials in public environment',()=>{assert.doesNotMatch(ui,/setInterval|NEXT_PUBLIC_.*(?:TOKEN|SECRET)|\.click\(\)/);});

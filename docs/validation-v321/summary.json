@@ -1,0 +1,66 @@
+{
+  "version": "3.21.0",
+  "baseVersion": "3.20.0",
+  "verifiedDate": "2026-11-25",
+  "codeChecksPassed": true,
+  "backendTests": {
+    "passed": 662,
+    "failed": 0,
+    "skipped": 0
+  },
+  "frontendTests": {
+    "passed": 188,
+    "failed": 0,
+    "skipped": 0
+  },
+  "realMongoSales": {
+    "passed": 11,
+    "providers": "fictional in-process"
+  },
+  "realMongoHttp": {
+    "passed": 29,
+    "providers": "external transports locked"
+  },
+  "productionBrowser": {
+    "passed": 24,
+    "mockedApiRequests": 0
+  },
+  "focusedBrowser": {
+    "passed": 10,
+    "api": "isolated fixtures"
+  },
+  "productionBuild": "passed",
+  "dependencyAuditReportedVulnerabilities": {
+    "backend": 0,
+    "frontend": 0
+  },
+  "videoIntegrity": {
+    "passed": 17
+  },
+  "protectedFilesUnchanged": 166,
+  "independentHostingerPackages": "passed",
+  "realEmailsSent": 0,
+  "realMeetingsCreated": 0,
+  "liveGoogleVerified": false,
+  "liveNotificationProvidersVerified": false,
+  "hostingerDeployed": false,
+  "notes": [
+    "Repeated and packaged integration checks overlap; do not add their counts as independent coverage.",
+    "The test database is synthetic and local; production account configuration remains required.",
+    "Retrieval fitting is not generative LLM training."
+  ],
+  "allBundledVideosDecoded": {
+    "passed": 34,
+    "failed": 0
+  },
+  "readinessHotfix": {
+    "targetedTestsPassed": 20,
+    "newTests": 8,
+    "rootConfigOnlyForwarding": "passed",
+    "apiFreshInstall": "passed",
+    "apiConfigOnlyChecks": 2,
+    "frontendArchiveUnchanged": true,
+    "fullSuiteRerun": false,
+    "evidence": "readiness-hotfix/"
+  }
+}

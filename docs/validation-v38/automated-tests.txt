@@ -1,0 +1,1228 @@
+
+> coffeecodehub-fullstack@3.8.0 test
+> npm test --prefix backend && npm test --prefix frontend
+
+
+> coffeecodehub-api@3.8.0 test
+> node --test tests/*.test.cjs
+
+TAP version 13
+# Subtest: admin quiz template endpoints are protected by shared authentication
+ok 1 - admin quiz template endpoints are protected by shared authentication
+  ---
+  duration_ms: 1.730211
+  type: 'test'
+  ...
+# Subtest: admin list supplies six defaults and overlays the saved template
+ok 2 - admin list supplies six defaults and overlays the saved template
+  ---
+  duration_ms: 0.886849
+  type: 'test'
+  ...
+# Subtest: first save creates revision 1 with validated content
+ok 3 - first save creates revision 1 with validated content
+  ---
+  duration_ms: 0.807789
+  type: 'test'
+  ...
+# Subtest: concurrent first save returns 409 instead of silently overwriting
+ok 4 - concurrent first save returns 409 instead of silently overwriting
+  ---
+  duration_ms: 0.636521
+  type: 'test'
+  ...
+# Subtest: stale template revision returns 409 and requires reload
+ok 5 - stale template revision returns 409 and requires reload
+  ---
+  duration_ms: 0.644874
+  type: 'test'
+  ...
+# Subtest: invalid quiz content never reaches model create
+ok 6 - invalid quiz content never reaches model create
+  ---
+  duration_ms: 0.561167
+  type: 'test'
+  ...
+# Subtest: correct admin login normalizes email and creates a token
+ok 7 - correct admin login normalizes email and creates a token
+  ---
+  duration_ms: 1.366693
+  type: 'test'
+  ...
+# Subtest: wrong stored password stays 401; no authentication bypass
+ok 8 - wrong stored password stays 401; no authentication bypass
+  ---
+  duration_ms: 0.300453
+  type: 'test'
+  ...
+# Subtest: unknown or disabled admin cannot receive a token
+ok 9 - unknown or disabled admin cannot receive a token
+  ---
+  duration_ms: 0.360244
+  type: 'test'
+  ...
+# Subtest: login validates required fields before a database query
+ok 10 - login validates required fields before a database query
+  ---
+  duration_ms: 1.350699
+  type: 'test'
+  ...
+# Subtest: opening chat welcomes questions without demanding personal information first
+ok 11 - opening chat welcomes questions without demanding personal information first
+  ---
+  duration_ms: 1.222035
+  type: 'test'
+  ...
+# Subtest: FAQ question cannot become a client name without AI
+ok 12 - FAQ question cannot become a client name without AI
+  ---
+  duration_ms: 2.183636
+  type: 'test'
+  ...
+# Subtest: project start asks the first missing question instead of saving the command
+ok 13 - project start asks the first missing question instead of saving the command
+  ---
+  duration_ms: 0.421466
+  type: 'test'
+  ...
+# Subtest: all eleven field replies still complete the real chat path without AI
+ok 14 - all eleven field replies still complete the real chat path without AI
+  ---
+  duration_ms: 2.046358
+  type: 'test'
+  ...
+# Subtest: a services question during email collection neither overwrites the name nor becomes an email
+ok 15 - a services question during email collection neither overwrites the name nor becomes an email
+  ---
+  duration_ms: 0.324599
+  type: 'test'
+  ...
+# Subtest: certificate questions explain return and request workflow without pretending to check private status
+ok 16 - certificate questions explain return and request workflow without pretending to check private status
+  ---
+  duration_ms: 0.139611
+  type: 'test'
+  ...
+# Subtest: pricing questions do not fabricate fixed quotes
+ok 17 - pricing questions do not fabricate fixed quotes
+  ---
+  duration_ms: 0.28504
+  type: 'test'
+  ...
+# Subtest: Roman Urdu FAQ returns Roman Urdu
+ok 18 - Roman Urdu FAQ returns Roman Urdu
+  ---
+  duration_ms: 0.190838
+  type: 'test'
+  ...
+# Subtest: known structured brief is preserved when the user asks more questions after completion
+ok 19 - known structured brief is preserved when the user asks more questions after completion
+  ---
+  duration_ms: 0.280814
+  type: 'test'
+  ...
+# Subtest: question-only AI result cannot write even apparently valid hallucinated contact fields
+ok 20 - question-only AI result cannot write even apparently valid hallucinated contact fields
+  ---
+  duration_ms: 2.242785
+  type: 'test'
+  ...
+# Subtest: mixed AI turn answers a question and extracts only validated details
+ok 21 - mixed AI turn answers a question and extracts only validated details
+  ---
+  duration_ms: 0.414766
+  type: 'test'
+  ...
+# Subtest: AI supports explicit corrections after the review is ready
+ok 22 - AI supports explicit corrections after the review is ready
+  ---
+  duration_ms: 0.300103
+  type: 'test'
+  ...
+# Subtest: AI failure answers FAQs honestly in website mode without swallowing question as field data
+ok 23 - AI failure answers FAQs honestly in website mode without swallowing question as field data
+  ---
+  duration_ms: 0.290268
+  type: 'test'
+  ...
+# Subtest: malformed AI output degrades to a validated guided response
+ok 24 - malformed AI output degrades to a validated guided response
+  ---
+  duration_ms: 0.197168
+  type: 'test'
+  ...
+# Subtest: AI request contains public facts and bounded context, has no tools, no automatic send action, and store:false
+ok 25 - AI request contains public facts and bounded context, has no tools, no automatic send action, and store:false
+  ---
+  duration_ms: 0.593576
+  type: 'test'
+  ...
+# Subtest: oversized chat rejected before provider work
+ok 26 - oversized chat rejected before provider work
+  ---
+  duration_ms: 0.263077
+  type: 'test'
+  ...
+# Subtest: unknown off-topic question is not silently added to inquiry
+ok 27 - unknown off-topic question is not silently added to inquiry
+  ---
+  duration_ms: 0.180612
+  type: 'test'
+  ...
+# Subtest: public knowledge excludes inactive services, credentials and private document settings
+ok 28 - public knowledge excludes inactive services, credentials and private document settings
+  ---
+  duration_ms: 0.253883
+  type: 'test'
+  ...
+# Subtest: custom public service titles inform the FAQ response
+ok 29 - custom public service titles inform the FAQ response
+  ---
+  duration_ms: 0.158119
+  type: 'test'
+  ...
+# Subtest: a URL query string in reference links is not mistaken for a question
+ok 30 - a URL query string in reference links is not mistaken for a question
+  ---
+  duration_ms: 0.134322
+  type: 'test'
+  ...
+# Subtest: additional AI scope preserves previously collected requirements
+ok 31 - additional AI scope preserves previously collected requirements
+  ---
+  duration_ms: 0.405452
+  type: 'test'
+  ...
+# Subtest: explicit scope replacement can replace old requirements
+ok 32 - explicit scope replacement can replace old requirements
+  ---
+  duration_ms: 0.274434
+  type: 'test'
+  ...
+# Subtest: chat creation requires consent, stores only a token hash and marks the direct-delivery session version
+ok 33 - chat creation requires consent, stores only a token hash and marks the direct-delivery session version
+  ---
+  duration_ms: 6.939635
+  type: 'test'
+  ...
+# Subtest: AI requires explicit processing consent in addition to configured keys
+ok 34 - AI requires explicit processing consent in addition to configured keys
+  ---
+  duration_ms: 0.76897
+  type: 'test'
+  ...
+# Subtest: missing, expired, and prior-version access cannot read a private chat
+ok 35 - missing, expired, and prior-version access cannot read a private chat
+  ---
+  duration_ms: 7.975748
+  type: 'test'
+  ...
+# Subtest: final WhatsApp send requires explicit confirmation and valid complete fields
+ok 36 - final WhatsApp send requires explicit confirmation and valid complete fields
+  ---
+  duration_ms: 1.752154
+  type: 'test'
+  ...
+# Subtest: confirmed details are sent during the request, all fields included, without a CRM lead
+ok 37 - confirmed details are sent during the request, all fields included, without a CRM lead
+  ---
+  duration_ms: 1.933358
+  type: 'test'
+  ...
+# Subtest: provider is called only after a durable processing marker
+ok 38 - provider is called only after a durable processing marker
+  ---
+  duration_ms: 0.637893
+  type: 'test'
+  ...
+# Subtest: database save failure prevents an untracked provider send
+ok 39 - database save failure prevents an untracked provider send
+  ---
+  duration_ms: 0.553085
+  type: 'test'
+  ...
+# Subtest: repeated successful submissions return the same receipt without sending again
+ok 40 - repeated successful submissions return the same receipt without sending again
+  ---
+  duration_ms: 0.584352
+  type: 'test'
+  ...
+# Subtest: overlapping requests cannot both acquire the database-backed send lock
+ok 41 - overlapping requests cannot both acquire the database-backed send lock
+  ---
+  duration_ms: 11.003738
+  type: 'test'
+  ...
+# Subtest: missing configuration returns an honest 503 and explicit manual option, never saved-to-admin success
+ok 42 - missing configuration returns an honest 503 and explicit manual option, never saved-to-admin success
+  ---
+  duration_ms: 1.302826
+  type: 'test'
+  ...
+# Subtest: confirmed provider rejection can be retried only explicitly
+ok 43 - confirmed provider rejection can be retried only explicitly
+  ---
+  duration_ms: 0.759376
+  type: 'test'
+  ...
+# Subtest: ambiguous provider timeout never automatically resends, even if retry is requested
+ok 44 - ambiguous provider timeout never automatically resends, even if retry is requested
+  ---
+  duration_ms: 0.810654
+  type: 'test'
+  ...
+# Subtest: interrupted processing becomes unknown after the grace period, not queued
+ok 45 - interrupted processing becomes unknown after the grace period, not queued
+  ---
+  duration_ms: 0.415507
+  type: 'test'
+  ...
+# Subtest: an earlier signed delivered receipt is not overwritten by a later accepted HTTP response
+ok 46 - an earlier signed delivered receipt is not overwritten by a later accepted HTTP response
+  ---
+  duration_ms: 0.455778
+  type: 'test'
+  ...
+# Subtest: direct-delivery API exposes no admin inbox, list, export or privileged retry route
+ok 47 - direct-delivery API exposes no admin inbox, list, export or privileged retry route
+  ---
+  duration_ms: 0.295667
+  type: 'test'
+  ...
+# Subtest: a successful AI extraction with no facts does not store a greeting as a client name
+ok 48 - a successful AI extraction with no facts does not store a greeting as a client name
+  ---
+  duration_ms: 0.733096
+  type: 'test'
+  ...
+# Subtest: signed webhooks reject missing, malformed and altered-body signatures
+ok 49 - signed webhooks reject missing, malformed and altered-body signatures
+  ---
+  duration_ms: 0.574477
+  type: 'test'
+  ...
+# Subtest: out-of-order webhook statuses cannot downgrade delivered or read
+ok 50 - out-of-order webhook statuses cannot downgrade delivered or read
+  ---
+  duration_ms: 0.122555
+  type: 'test'
+  ...
+# Subtest: verified delivery webhook updates metadata only and clears temporary inquiry content
+ok 51 - verified delivery webhook updates metadata only and clears temporary inquiry content
+  ---
+  duration_ms: 0.783864
+  type: 'test'
+  ...
+# Subtest: a confirmed failure retry has a new provider correlation ID, not the old message ID
+ok 52 - a confirmed failure retry has a new provider correlation ID, not the old message ID
+  ---
+  duration_ms: 0.803303
+  type: 'test'
+  ...
+# Subtest: webhook early-event matching is attempt-specific, never based on the reusable public reference
+ok 53 - webhook early-event matching is attempt-specific, never based on the reusable public reference
+  ---
+  duration_ms: 0.149966
+  type: 'test'
+  ...
+# Subtest: inquiry validation whitelists all contact/project fields and normalizes email
+ok 54 - inquiry validation whitelists all contact/project fields and normalizes email
+  ---
+  duration_ms: 3.753956
+  type: 'test'
+  ...
+# Subtest: inquiry validation rejects invalid, missing and excessive data
+ok 55 - inquiry validation rejects invalid, missing and excessive data
+  ---
+  duration_ms: 0.617963
+  type: 'test'
+  ...
+# Subtest: guided flow asks all eleven questions and completes only after the last answer
+ok 56 - guided flow asks all eleven questions and completes only after the last answer
+  ---
+  duration_ms: 1.211399
+  type: 'test'
+  ...
+# Subtest: optional skip is recorded rather than asking forever
+ok 57 - optional skip is recorded rather than asking forever
+  ---
+  duration_ms: 0.201183
+  type: 'test'
+  ...
+# Subtest: invalid answer leaves the current question open
+ok 58 - invalid answer leaves the current question open
+  ---
+  duration_ms: 0.275055
+  type: 'test'
+  ...
+# Subtest: oversized messages are rejected before any AI call
+ok 59 - oversized messages are rejected before any AI call
+  ---
+  duration_ms: 0.315947
+  type: 'test'
+  ...
+# Subtest: structured AI extraction uses current message only, no tools, strict schema and store false
+ok 60 - structured AI extraction uses current message only, no tools, strict schema and store false
+  ---
+  duration_ms: 1.10656
+  type: 'test'
+  ...
+# Subtest: AI outage falls back truthfully to guided mode
+ok 61 - AI outage falls back truthfully to guided mode
+  ---
+  duration_ms: 0.31846
+  type: 'test'
+  ...
+# Subtest: malformed and incomplete AI output cannot fill inquiry fields
+ok 62 - malformed and incomplete AI output cannot fill inquiry fields
+  ---
+  duration_ms: 0.684553
+  type: 'test'
+  ...
+# Subtest: WhatsApp normalizes the supplied Pakistan number and rejects invalid destinations
+ok 63 - WhatsApp normalizes the supplied Pakistan number and rejects invalid destinations
+  ---
+  duration_ms: 0.598353
+  type: 'test'
+  ...
+# Subtest: missing WhatsApp API credentials produce a truthful manual fallback
+ok 64 - missing WhatsApp API credentials produce a truthful manual fallback
+  ---
+  duration_ms: 0.637272
+  type: 'test'
+  ...
+# Subtest: manual WhatsApp message contains every confirmed inquiry field
+ok 65 - manual WhatsApp message contains every confirmed inquiry field
+  ---
+  duration_ms: 0.295657
+  type: 'test'
+  ...
+# Subtest: template uses seven ordered parameters and server-selected recipient
+ok 66 - template uses seven ordered parameters and server-selected recipient
+  ---
+  duration_ms: 0.505783
+  type: 'test'
+  ...
+# Subtest: WhatsApp provider acceptance is not represented as delivered
+ok 67 - WhatsApp provider acceptance is not represented as delivered
+  ---
+  duration_ms: 1.78912
+  type: 'test'
+  ...
+# Subtest: WhatsApp provider rejection excludes provider text and secrets from errors
+ok 68 - WhatsApp provider rejection excludes provider text and secrets from errors
+  ---
+  duration_ms: 0.621378
+  type: 'test'
+  ...
+# Subtest: network errors and success without a message ID remain delivery-unknown
+ok 69 - network errors and success without a message ID remain delivery-unknown
+  ---
+  duration_ms: 0.574226
+  type: 'test'
+  ...
+# Subtest: provider server errors are uncertain and cannot trigger a blind retry
+ok 70 - provider server errors are uncertain and cannot trigger a blind retry
+  ---
+  duration_ms: 0.866417
+  type: 'test'
+  ...
+# Subtest: valid application preserves complete essential profile
+ok 71 - valid application preserves complete essential profile
+  ---
+  duration_ms: 1.259301
+  type: 'test'
+  ...
+# Subtest: valid email formats, including plus addressing, are accepted
+ok 72 - valid email formats, including plus addressing, are accepted
+  ---
+  duration_ms: 0.180603
+  type: 'test'
+  ...
+# Subtest: malformed email is rejected
+ok 73 - malformed email is rejected
+  ---
+  duration_ms: 0.105089
+  type: 'test'
+  ...
+# Subtest: application requires fullName
+ok 74 - application requires fullName
+  ---
+  duration_ms: 0.273293
+  type: 'test'
+  ...
+# Subtest: application requires email
+ok 75 - application requires email
+  ---
+  duration_ms: 0.182065
+  type: 'test'
+  ...
+# Subtest: application requires phone
+ok 76 - application requires phone
+  ---
+  duration_ms: 0.127823
+  type: 'test'
+  ...
+# Subtest: application requires city
+ok 77 - application requires city
+  ---
+  duration_ms: 0.126181
+  type: 'test'
+  ...
+# Subtest: application requires desiredRole
+ok 78 - application requires desiredRole
+  ---
+  duration_ms: 0.076075
+  type: 'test'
+  ...
+# Subtest: application requires experienceLevel
+ok 79 - application requires experienceLevel
+  ---
+  duration_ms: 0.243577
+  type: 'test'
+  ...
+# Subtest: application requires skills
+ok 80 - application requires skills
+  ---
+  duration_ms: 1.278659
+  type: 'test'
+  ...
+# Subtest: application requires education
+ok 81 - application requires education
+  ---
+  duration_ms: 0.171649
+  type: 'test'
+  ...
+# Subtest: application requires availability
+ok 82 - application requires availability
+  ---
+  duration_ms: 0.0659
+  type: 'test'
+  ...
+# Subtest: application requires coverLetter
+ok 83 - application requires coverLetter
+  ---
+  duration_ms: 0.054682
+  type: 'test'
+  ...
+# Subtest: consent is required explicitly
+ok 84 - consent is required explicitly
+  ---
+  duration_ms: 0.125679
+  type: 'test'
+  ...
+# Subtest: URL validation disallows executable or credentialed addresses
+ok 85 - URL validation disallows executable or credentialed addresses
+  ---
+  duration_ms: 0.289547
+  type: 'test'
+  ...
+# Subtest: database ID validation rejects operator objects
+ok 86 - database ID validation rejects operator objects
+  ---
+  duration_ms: 0.130927
+  type: 'test'
+  ...
+# Subtest: error utility preserves HTTP status for both internal call conventions
+ok 87 - error utility preserves HTTP status for both internal call conventions
+  ---
+  duration_ms: 0.277669
+  type: 'test'
+  ...
+# Subtest: role bank: Frontend Developer
+ok 88 - role bank: Frontend Developer
+  ---
+  duration_ms: 1.201814
+  type: 'test'
+  ...
+# Subtest: role bank: UI UX Designer
+ok 89 - role bank: UI UX Designer
+  ---
+  duration_ms: 0.110426
+  type: 'test'
+  ...
+# Subtest: role bank: SEO Specialist
+ok 90 - role bank: SEO Specialist
+  ---
+  duration_ms: 0.125099
+  type: 'test'
+  ...
+# Subtest: role bank: Video Editor
+ok 91 - role bank: Video Editor
+  ---
+  duration_ms: 0.07959
+  type: 'test'
+  ...
+# Subtest: role bank: Project Manager
+ok 92 - role bank: Project Manager
+  ---
+  duration_ms: 0.133431
+  type: 'test'
+  ...
+# Subtest: candidate payload never exposes answer keys
+ok 93 - candidate payload never exposes answer keys
+  ---
+  duration_ms: 0.215866
+  type: 'test'
+  ...
+# Subtest: unanswered, sparse, coerced and out-of-range answers are rejected
+ok 94 - unanswered, sparse, coerced and out-of-range answers are rejected
+  ---
+  duration_ms: 0.223277
+  type: 'test'
+  ...
+# Subtest: incorrect valid choices score zero
+ok 95 - incorrect valid choices score zero
+  ---
+  duration_ms: 0.094022
+  type: 'test'
+  ...
+# Subtest: generated portal tokens are long, hashed and expire
+ok 96 - generated portal tokens are long, hashed and expire
+  ---
+  duration_ms: 0.777243
+  type: 'test'
+  ...
+# Subtest: portal URL is encoded, not string concatenated
+ok 97 - portal URL is encoded, not string concatenated
+  ---
+  duration_ms: 0.211109
+  type: 'test'
+  ...
+# Subtest: issuance requires explicit admin approval, role and reviewed test
+ok 98 - issuance requires explicit admin approval, role and reviewed test
+  ---
+  duration_ms: 0.117317
+  type: 'test'
+  ...
+# Subtest: untrusted image addresses are not document proxies
+ok 99 - untrusted image addresses are not document proxies
+  ---
+  duration_ms: 0.233983
+  type: 'test'
+  ...
+# Subtest: local upload traversal cannot escape the upload folder
+ok 100 - local upload traversal cannot escape the upload folder
+  ---
+  duration_ms: 0.505273
+  type: 'test'
+  ...
+# Subtest: old default logos resolve to the new shared wordmark
+ok 101 - old default logos resolve to the new shared wordmark
+  ---
+  duration_ms: 0.724674
+  type: 'test'
+  ...
+# Subtest: bundled wordmark and stamp are readable by standalone backend
+ok 102 - bundled wordmark and stamp are readable by standalone backend
+  ---
+  duration_ms: 22.205826
+  type: 'test'
+  ...
+# Application and quiz saved; email could not be queued: Queue unavailable
+# Subtest: editable default general has six valid questions
+ok 103 - editable default general has six valid questions
+  ---
+  duration_ms: 2.321454
+  type: 'test'
+  ...
+# Subtest: editable default engineering has six valid questions
+ok 104 - editable default engineering has six valid questions
+  ---
+  duration_ms: 0.274404
+  type: 'test'
+  ...
+# Subtest: editable default design has six valid questions
+ok 105 - editable default design has six valid questions
+  ---
+  duration_ms: 0.151228
+  type: 'test'
+  ...
+# Subtest: editable default marketing has six valid questions
+ok 106 - editable default marketing has six valid questions
+  ---
+  duration_ms: 0.13278
+  type: 'test'
+  ...
+# Subtest: editable default video has six valid questions
+ok 107 - editable default video has six valid questions
+  ---
+  duration_ms: 0.200683
+  type: 'test'
+  ...
+# Subtest: editable default operations has six valid questions
+ok 108 - editable default operations has six valid questions
+  ---
+  duration_ms: 0.953389
+  type: 'test'
+  ...
+# Subtest: unknown roles receive a generic quiz, not developer questions
+ok 109 - unknown roles receive a generic quiz, not developer questions
+  ---
+  duration_ms: 0.475087
+  type: 'test'
+  ...
+# Subtest: role categories correctly include developers, designers, editors and marketers
+ok 110 - role categories correctly include developers, designers, editors and marketers
+  ---
+  duration_ms: 0.332231
+  type: 'test'
+  ...
+# Subtest: template rejects missing questions, duplicate options and invalid answer indices
+ok 111 - template rejects missing questions, duplicate options and invalid answer indices
+  ---
+  duration_ms: 0.816172
+  type: 'test'
+  ...
+# Subtest: editing a template cannot change an existing copied attempt
+ok 112 - editing a template cannot change an existing copied attempt
+  ---
+  duration_ms: 1.313042
+  type: 'test'
+  ...
+# Subtest: candidate projection contains no correct-answer field
+ok 113 - candidate projection contains no correct-answer field
+  ---
+  duration_ms: 0.433694
+  type: 'test'
+  ...
+# Subtest: saved custom template is used at application time
+ok 114 - saved custom template is used at application time
+  ---
+  duration_ms: 0.747618
+  type: 'test'
+  ...
+# Subtest: missing saved template has a built-in usable fallback
+ok 115 - missing saved template has a built-in usable fallback
+  ---
+  duration_ms: 0.440985
+  type: 'test'
+  ...
+# Subtest: application response already includes assigned quiz without waiting for mail
+ok 116 - application response already includes assigned quiz without waiting for mail
+  ---
+  duration_ms: 3.195694
+  type: 'test'
+  ...
+# Subtest: queue failure cannot lose an already saved application or quiz
+ok 117 - queue failure cannot lose an already saved application or quiz
+  ---
+  duration_ms: 1.723702
+  type: 'test'
+  ...
+# Subtest: invalid application is rejected before any database insert
+ok 118 - invalid application is rejected before any database insert
+  ---
+  duration_ms: 0.467265
+  type: 'test'
+  ...
+# Subtest: repeated quiz submission returns a conflict and cannot replace saved scores
+ok 119 - repeated quiz submission returns a conflict and cannot replace saved scores
+  ---
+  duration_ms: 1.66961
+  type: 'test'
+  ...
+# Subtest: invalid private token cannot access applicant portal
+ok 120 - invalid private token cannot access applicant portal
+  ---
+  duration_ms: 0.608028
+  type: 'test'
+  ...
+# Subtest: development uploads work without Cloudinary
+ok 121 - development uploads work without Cloudinary
+  ---
+  duration_ms: 0.230438
+  type: 'test'
+  ...
+# Subtest: placeholder cloud credentials are not treated as a configured account
+ok 122 - placeholder cloud credentials are not treated as a configured account
+  ---
+  duration_ms: 1.001712
+  type: 'test'
+  ...
+# Subtest: production never silently falls back to ephemeral disk
+ok 123 - production never silently falls back to ephemeral disk
+  ---
+  duration_ms: 0.1723
+  type: 'test'
+  ...
+# Subtest: partial cloud credentials are reported as incomplete
+ok 124 - partial cloud credentials are reported as incomplete
+  ---
+  duration_ms: 0.139961
+  type: 'test'
+  ...
+# Subtest: outbox stores authenticated encrypted payloads, not plain access links
+ok 125 - outbox stores authenticated encrypted payloads, not plain access links
+  ---
+  duration_ms: 1.662039
+  type: 'test'
+  ...
+# Subtest: real codec: PNG is converted to WebP and transparency survives
+ok 126 - real codec: PNG is converted to WebP and transparency survives
+  ---
+  duration_ms: 8.874495
+  type: 'test'
+  ...
+# Subtest: real codec: oversized dimensions downscale to the 2400px limit
+ok 127 - real codec: oversized dimensions downscale to the 2400px limit
+  ---
+  duration_ms: 127.611828
+  type: 'test'
+  ...
+# Subtest: real codec: malformed image bytes return actionable 422
+ok 128 - real codec: malformed image bytes return actionable 422
+  ---
+  duration_ms: 1.613926
+  type: 'test'
+  ...
+# Subtest: real codec: image larger than 15MB is rejected before decode
+ok 129 - real codec: image larger than 15MB is rejected before decode
+  ---
+  duration_ms: 0.369417
+  type: 'test'
+  ...
+# Subtest: real filesystem: local image writes, public URL and deletion work
+ok 130 - real filesystem: local image writes, public URL and deletion work
+  ---
+  duration_ms: 9.000154
+  type: 'test'
+  ...
+# Subtest: real filesystem: explicitly enabled production persistent storage works
+ok 131 - real filesystem: explicitly enabled production persistent storage works
+  ---
+  duration_ms: 5.619953
+  type: 'test'
+  ...
+# Subtest: production refuses unconfigured uploads instead of ephemeral fallback
+ok 132 - production refuses unconfigured uploads instead of ephemeral fallback
+  ---
+  duration_ms: 3.506612
+  type: 'test'
+  ...
+# Subtest: cloud provider failure remains a visible 503 in production (provider mocked)
+ok 133 - cloud provider failure remains a visible 503 in production (provider mocked)
+  ---
+  duration_ms: 3.712903
+  type: 'test'
+  ...
+# Subtest: real filesystem: bundled MP4 passes header validation and saves unmodified
+ok 134 - real filesystem: bundled MP4 passes header validation and saves unmodified
+  ---
+  duration_ms: 6.628014
+  type: 'test'
+  ...
+# Subtest: fake video headers and filesystem traversal are rejected
+ok 135 - fake video headers and filesystem traversal are rejected
+  ---
+  duration_ms: 0.682781
+  type: 'test'
+  ...
+# Subtest: recovery requires a valid email before any lookup
+ok 136 - recovery requires a valid email before any lookup
+  ---
+  duration_ms: 2.184167
+  type: 'test'
+  ...
+# Subtest: unconfigured email recovery reports configuration failure, not fake success
+ok 137 - unconfigured email recovery reports configuration failure, not fake success
+  ---
+  duration_ms: 0.427155
+  type: 'test'
+  ...
+# Subtest: known and unknown emails return identical generic responses without IDs or tokens
+ok 138 - known and unknown emails return identical generic responses without IDs or tokens
+  ---
+  duration_ms: 703.078349
+  type: 'test'
+  ...
+# Portal recovery mail could not be queued.
+# Subtest: recent recovery request is rate-limited by normalized email hash
+ok 139 - recent recovery request is rate-limited by normalized email hash
+  ---
+  duration_ms: 701.149371
+  type: 'test'
+  ...
+# Subtest: queue failure removes unusable recovery record but does not enumerate users
+ok 140 - queue failure removes unusable recovery record but does not enumerate users
+  ---
+  duration_ms: 700.872246
+  type: 'test'
+  ...
+# Subtest: malformed, expired and replayed recovery tokens cannot return private access
+ok 141 - malformed, expired and replayed recovery tokens cannot return private access
+  ---
+  duration_ms: 1.262587
+  type: 'test'
+  ...
+# Subtest: redeeming a valid token consumes it atomically and rotates applicant access
+ok 142 - redeeming a valid token consumes it atomically and rotates applicant access
+  ---
+  duration_ms: 0.602069
+  type: 'test'
+  ...
+# Subtest: requesting recovery never rotates existing access before email redemption
+ok 143 - requesting recovery never rotates existing access before email redemption
+  ---
+  duration_ms: 701.651054
+  type: 'test'
+  ...
+# Subtest: recovery outbox encrypts private links instead of storing plain tokens
+ok 144 - recovery outbox encrypts private links instead of storing plain tokens
+  ---
+  duration_ms: 2.749472
+  type: 'test'
+  ...
+# Subtest: outbox checks expiry before sending recovery email and clears completed payload
+ok 145 - outbox checks expiry before sending recovery email and clears completed payload
+  ---
+  duration_ms: 0.949284
+  type: 'test'
+  ...
+1..145
+# tests 145
+# suites 0
+# pass 145
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3027.65559
+
+> coffeecodehub-nextjs-frontend@3.8.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: public SiteShell does not gate the entire page behind settings loading
+ok 1 - public SiteShell does not gate the entire page behind settings loading
+  ---
+  duration_ms: 2.78799
+  type: 'test'
+  ...
+# Subtest: App Router is not shadowed by an accidental legacy pages directory
+ok 2 - App Router is not shadowed by an accidental legacy pages directory
+  ---
+  duration_ms: 0.250919
+  type: 'test'
+  ...
+# Subtest: separate admin document modules are wired to the workspace
+ok 3 - separate admin document modules are wired to the workspace
+  ---
+  duration_ms: 0.705736
+  type: 'test'
+  ...
+# Subtest: public data cache cannot receive private application records
+ok 4 - public data cache cannot receive private application records
+  ---
+  duration_ms: 0.329047
+  type: 'test'
+  ...
+# Subtest: hero badges have an explicit no-motion override
+ok 5 - hero badges have an explicit no-motion override
+  ---
+  duration_ms: 0.281515
+  type: 'test'
+  ...
+# Subtest: reviews render the full supplied collection with blue/white submission CTA
+ok 6 - reviews render the full supplied collection with blue/white submission CTA
+  ---
+  duration_ms: 0.259111
+  type: 'test'
+  ...
+# Subtest: all icon-picker options come from the public shared registry
+ok 7 - all icon-picker options come from the public shared registry
+  ---
+  duration_ms: 0.392142
+  type: 'test'
+  ...
+# Subtest: metadata JSON-LD string encoding neutralizes closing script tags
+ok 8 - metadata JSON-LD string encoding neutralizes closing script tags
+  ---
+  duration_ms: 3.309126
+  type: 'test'
+  ...
+# Subtest: portal API token travels in a header instead of its query string
+ok 9 - portal API token travels in a header instead of its query string
+  ---
+  duration_ms: 0.457691
+  type: 'test'
+  ...
+# Subtest: new logo, hero and small optimized project assets exist
+ok 10 - new logo, hero and small optimized project assets exist
+  ---
+  duration_ms: 0.531864
+  type: 'test'
+  ...
+# Subtest: submission renders the returned quiz immediately inside the joining modal
+ok 11 - submission renders the returned quiz immediately inside the joining modal
+  ---
+  duration_ms: 2.64261
+  type: 'test'
+  ...
+# Subtest: Quiz and About/Media destinations are connected to the admin workspace
+ok 12 - Quiz and About/Media destinations are connected to the admin workspace
+  ---
+  duration_ms: 0.294524
+  type: 'test'
+  ...
+# Subtest: hero video is no longer gated by desktop width, data saver or delayed insertion
+ok 13 - hero video is no longer gated by desktop width, data saver or delayed insertion
+  ---
+  duration_ms: 0.188875
+  type: 'test'
+  ...
+# Subtest: every team group uses the same compact responsive card grid
+ok 14 - every team group uses the same compact responsive card grid
+  ---
+  duration_ms: 0.392563
+  type: 'test'
+  ...
+# Subtest: contact action is blue with explicit white text
+ok 15 - contact action is blue with explicit white text
+  ---
+  duration_ms: 0.243177
+  type: 'test'
+  ...
+# Subtest: navbar uses Start a project, not Get a quote
+ok 16 - navbar uses Start a project, not Get a quote
+  ---
+  duration_ms: 0.382177
+  type: 'test'
+  ...
+# Subtest: About includes story, delivery steps, handover, FAQs and media
+ok 17 - About includes story, delivery steps, handover, FAQs and media
+  ---
+  duration_ms: 0.293783
+  type: 'test'
+  ...
+# Subtest: default About content has substantive editable sections, not empty placeholders
+ok 18 - default About content has substantive editable sections, not empty placeholders
+  ---
+  duration_ms: 3.76163
+  type: 'test'
+  ...
+# Subtest: social profile links never masquerade as embedded video files
+ok 19 - social profile links never masquerade as embedded video files
+  ---
+  duration_ms: 1.131839
+  type: 'test'
+  ...
+# Subtest: embed parser accepts known post shapes and rejects untrusted domains
+ok 20 - embed parser accepts known post shapes and rejects untrusted domains
+  ---
+  duration_ms: 0.621919
+  type: 'test'
+  ...
+# Subtest: private portal supports fragment links and old query links
+ok 21 - private portal supports fragment links and old query links
+  ---
+  duration_ms: 0.271911
+  type: 'test'
+  ...
+# Subtest: image cropper is portaled and allows original upload on decode failure
+ok 22 - image cropper is portaled and allows original upload on decode failure
+  ---
+  duration_ms: 0.15846
+  type: 'test'
+  ...
+# Subtest: video and image uploads use dedicated endpoints
+ok 23 - video and image uploads use dedicated endpoints
+  ---
+  duration_ms: 0.123666
+  type: 'test'
+  ...
+# Subtest: legacy wordmark URL resolves to the approved self-contained asset
+ok 24 - legacy wordmark URL resolves to the approved self-contained asset
+  ---
+  duration_ms: 0.657673
+  type: 'test'
+  ...
+# Subtest: public quiz requests explicitly disable admin authentication
+ok 25 - public quiz requests explicitly disable admin authentication
+  ---
+  duration_ms: 0.142045
+  type: 'test'
+  ...
+# Subtest: application tokens are session-only until explicitly remembered
+ok 26 - application tokens are session-only until explicitly remembered
+  ---
+  duration_ms: 4.670903
+  type: 'test'
+  ...
+# Subtest: explicit remember survives a new tab session; forget removes device access
+ok 27 - explicit remember survives a new tab session; forget removes device access
+  ---
+  duration_ms: 0.801671
+  type: 'test'
+  ...
+# Subtest: rotated private tokens replace remembered tokens without extending their expiry
+ok 28 - rotated private tokens replace remembered tokens without extending their expiry
+  ---
+  duration_ms: 0.523611
+  type: 'test'
+  ...
+# Subtest: malformed and expired storage entries are ignored
+ok 29 - malformed and expired storage entries are ignored
+  ---
+  duration_ms: 1.224188
+  type: 'test'
+  ...
+# Subtest: private access URL uses fragment, not query-string token
+ok 30 - private access URL uses fragment, not query-string token
+  ---
+  duration_ms: 0.627848
+  type: 'test'
+  ...
+# Subtest: application portal has a persistent menu entry and email recovery entry point
+ok 31 - application portal has a persistent menu entry and email recovery entry point
+  ---
+  duration_ms: 0.554708
+  type: 'test'
+  ...
+# Subtest: portal entry still displays recovered links when browser storage is unavailable
+ok 32 - portal entry still displays recovered links when browser storage is unavailable
+  ---
+  duration_ms: 0.31125
+  type: 'test'
+  ...
+# Subtest: social profile cards are removed without replacing them with empty media sections
+ok 33 - social profile cards are removed without replacing them with empty media sections
+  ---
+  duration_ms: 0.310519
+  type: 'test'
+  ...
+# Subtest: team portrait display contains full image and team uploader disables forced crop
+ok 34 - team portrait display contains full image and team uploader disables forced crop
+  ---
+  duration_ms: 1.74821
+  type: 'test'
+  ...
+# Subtest: background video has distinct MP4/WebM fallbacks, gesture retry and no idle-loading gate
+ok 35 - background video has distinct MP4/WebM fallbacks, gesture retry and no idle-loading gate
+  ---
+  duration_ms: 0.60239
+  type: 'test'
+  ...
+# Subtest: hero playback continuously loops with no pause control or scroll-pause gate
+ok 36 - hero playback continuously loops with no pause control or scroll-pause gate
+  ---
+  duration_ms: 0.275997
+  type: 'test'
+  ...
+# Subtest: shared back control covers public banners, standalone portals and admin screens
+ok 37 - shared back control covers public banners, standalone portals and admin screens
+  ---
+  duration_ms: 0.56969
+  type: 'test'
+  ...
+# Subtest: agent is lazy loaded and all sharing requires explicit review consent
+ok 38 - agent is lazy loaded and all sharing requires explicit review consent
+  ---
+  duration_ms: 0.550832
+  type: 'test'
+  ...
+# Subtest: approved raster wordmark is the shared versioned brand without changing logo slot aspect
+ok 39 - approved raster wordmark is the shared versioned brand without changing logo slot aspect
+  ---
+  duration_ms: 1.064407
+  type: 'test'
+  ...
+# Subtest: the approved original logo is retained byte-for-byte
+ok 40 - the approved original logo is retained byte-for-byte
+  ---
+  duration_ms: 1.665665
+  type: 'test'
+  ...
+# Subtest: website and certificate/card renderer share identical approved logo bytes
+ok 41 - website and certificate/card renderer share identical approved logo bytes
+  ---
+  duration_ms: 0.839407
+  type: 'test'
+  ...
+# Subtest: known legacy logos resolve to the approved asset while explicit new uploads remain supported
+ok 42 - known legacy logos resolve to the approved asset while explicit new uploads remain supported
+  ---
+  duration_ms: 3.917334
+  type: 'test'
+  ...
+# Subtest: AI inquiries have no admin manager or navigation destination
+ok 43 - AI inquiries have no admin manager or navigation destination
+  ---
+  duration_ms: 0.395017
+  type: 'test'
+  ...
+# Subtest: assistant distinguishes acceptance, delivery, unknown outcome and explicit failure retry
+ok 44 - assistant distinguishes acceptance, delivery, unknown outcome and explicit failure retry
+  ---
+  duration_ms: 0.360444
+  type: 'test'
+  ...
+# Subtest: API error retains the structured delivery receipt and public failures do not clear admin login
+ok 45 - API error retains the structured delivery receipt and public failures do not clear admin login
+  ---
+  duration_ms: 20.068852
+  type: 'test'
+  ...
+# Subtest: hero copy is in normal flow after the visual rather than absolutely overlaying image text
+ok 46 - hero copy is in normal flow after the visual rather than absolutely overlaying image text
+  ---
+  duration_ms: 1.741179
+  type: 'test'
+  ...
+# Subtest: original generated support portrait is used by the chat header and launcher
+ok 47 - original generated support portrait is used by the chat header and launcher
+  ---
+  duration_ms: 0.326503
+  type: 'test'
+  ...
+# Subtest: chat composer remains available after all fields are collected until confirmation
+ok 48 - chat composer remains available after all fields are collected until confirmation
+  ---
+  duration_ms: 0.168935
+  type: 'test'
+  ...
+# Subtest: empty CMS galleries show three local illustrative videos on both pages
+ok 49 - empty CMS galleries show three local illustrative videos on both pages
+  ---
+  duration_ms: 3.957966
+  type: 'test'
+  ...
+# Subtest: admin can disable defaults and explicitly unpublished/custom videos are respected
+ok 50 - admin can disable defaults and explicitly unpublished/custom videos are respected
+  ---
+  duration_ms: 0.745867
+  type: 'test'
+  ...
+# Subtest: about/media admin exposes edit defaults and disable default controls
+ok 51 - about/media admin exposes edit defaults and disable default controls
+  ---
+  duration_ms: 0.907681
+  type: 'test'
+  ...
+# Subtest: only local illustrative videos auto-play; uploaded content retains ordinary controls
+ok 52 - only local illustrative videos auto-play; uploaded content retains ordinary controls
+  ---
+  duration_ms: 0.214644
+  type: 'test'
+  ...
+# Subtest: service decorations are pointer-transparent and reduced-motion safe
+ok 53 - service decorations are pointer-transparent and reduced-motion safe
+  ---
+  duration_ms: 0.257479
+  type: 'test'
+  ...
+# Subtest: asking another question preserves unsaved review edits and resets sharing consent
+ok 54 - asking another question preserves unsaved review edits and resets sharing consent
+  ---
+  duration_ms: 0.548238
+  type: 'test'
+  ...
+1..54
+# tests 54
+# suites 0
+# pass 54
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 159.440433

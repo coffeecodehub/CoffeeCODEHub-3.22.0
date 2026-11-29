@@ -1,0 +1,2 @@
+const fs=require('node:fs');const Module=require('node:module');const path=require('node:path');
+module.exports=function loadMocked(relative,mocks){const filename=path.resolve(__dirname,'..',relative);const mod=new Module(filename,module);mod.filename=filename;mod.paths=Module._nodeModulePaths(path.dirname(filename));const normal=mod.require.bind(mod);mod.require=name=>Object.prototype.hasOwnProperty.call(mocks,name)?mocks[name]:normal(name);mod._compile(fs.readFileSync(filename,'utf8'),filename);return mod.exports;};

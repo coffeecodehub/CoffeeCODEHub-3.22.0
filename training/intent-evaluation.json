@@ -1,0 +1,418 @@
+{
+  "method": "Stratified 24% hold-out on authored synthetic examples, seed 21 (no real-user data).",
+  "warning": "This is an intent router only. Synthetic heldout scores may overestimate real-world accuracy. It is not a fine-tuned LLM and does not guarantee answers or language coverage.",
+  "samples": 251,
+  "training": 190,
+  "testing": 61,
+  "holdout_accuracy": 0.6885,
+  "holdout_macro_f1": 0.6823,
+  "classification_report": {
+    "certificate": {
+      "precision": 0.6666666666666666,
+      "recall": 0.8,
+      "f1-score": 0.7272727272727273,
+      "support": 5.0
+    },
+    "contact": {
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1-score": 0.8,
+      "support": 5.0
+    },
+    "design": {
+      "precision": 0.75,
+      "recall": 0.6,
+      "f1-score": 0.6666666666666666,
+      "support": 5.0
+    },
+    "general": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1-score": 0.8888888888888888,
+      "support": 5.0
+    },
+    "human": {
+      "precision": 0.6,
+      "recall": 0.6,
+      "f1-score": 0.6,
+      "support": 5.0
+    },
+    "marketing": {
+      "precision": 1.0,
+      "recall": 0.4,
+      "f1-score": 0.5714285714285714,
+      "support": 5.0
+    },
+    "mobile": {
+      "precision": 0.4,
+      "recall": 0.4,
+      "f1-score": 0.4,
+      "support": 5.0
+    },
+    "pricing": {
+      "precision": 0.6666666666666666,
+      "recall": 0.4,
+      "f1-score": 0.5,
+      "support": 5.0
+    },
+    "seo": {
+      "precision": 0.6666666666666666,
+      "recall": 0.8,
+      "f1-score": 0.7272727272727273,
+      "support": 5.0
+    },
+    "software": {
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1-score": 0.8,
+      "support": 5.0
+    },
+    "video": {
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1-score": 0.8,
+      "support": 5.0
+    },
+    "website": {
+      "precision": 0.5454545454545454,
+      "recall": 1.0,
+      "f1-score": 0.7058823529411765,
+      "support": 6.0
+    },
+    "accuracy": 0.6885245901639344,
+    "macro avg": {
+      "precision": 0.7246212121212121,
+      "recall": 0.6833333333333332,
+      "f1-score": 0.6822843278725631,
+      "support": 61.0
+    },
+    "weighted avg": {
+      "precision": 0.7216840536512668,
+      "recall": 0.6885245901639344,
+      "f1-score": 0.6826711807425405,
+      "support": 61.0
+    }
+  },
+  "classes": [
+    "certificate",
+    "contact",
+    "design",
+    "general",
+    "human",
+    "marketing",
+    "mobile",
+    "pricing",
+    "seo",
+    "software",
+    "video",
+    "website"
+  ],
+  "features": 3000,
+  "test_examples": [
+    {
+      "text": "Run a lead campaign",
+      "label": "marketing",
+      "prediction": "marketing"
+    },
+    {
+      "text": "I want a new company website",
+      "label": "website",
+      "prediction": "website"
+    },
+    {
+      "text": "السلام علیکم",
+      "label": "general",
+      "prediction": "general"
+    },
+    {
+      "text": "I need an iOS mobile application",
+      "label": "mobile",
+      "prediction": "mobile"
+    },
+    {
+      "text": "Create a brand video",
+      "label": "video",
+      "prediction": "video"
+    },
+    {
+      "text": "Mujhe team mein apply karna hai",
+      "label": "certificate",
+      "prediction": "certificate"
+    },
+    {
+      "text": "My certificate download is not working",
+      "label": "certificate",
+      "prediction": "certificate"
+    },
+    {
+      "text": "Need video ads strategy",
+      "label": "marketing",
+      "prediction": "video"
+    },
+    {
+      "text": "Transfer my chat to a staff member",
+      "label": "human",
+      "prediction": "human"
+    },
+    {
+      "text": "Please give a quotation",
+      "label": "pricing",
+      "prediction": "mobile"
+    },
+    {
+      "text": "How much planning is needed for a mobile app?",
+      "label": "mobile",
+      "prediction": "mobile"
+    },
+    {
+      "text": "Meri app update karni hai",
+      "label": "mobile",
+      "prediction": "certificate"
+    },
+    {
+      "text": "Kitna budget lagega?",
+      "label": "pricing",
+      "prediction": "pricing"
+    },
+    {
+      "text": "Hello",
+      "label": "general",
+      "prediction": "general"
+    },
+    {
+      "text": "Need Instagram Reels editing",
+      "label": "video",
+      "prediction": "video"
+    },
+    {
+      "text": "Can you design a new dashboard interface?",
+      "label": "design",
+      "prediction": "design"
+    },
+    {
+      "text": "اینڈرائیڈ ایپ چاہیے",
+      "label": "mobile",
+      "prediction": "human"
+    },
+    {
+      "text": "Assalam o alaikum",
+      "label": "general",
+      "prediction": "general"
+    },
+    {
+      "text": "Can you make a sleek app design?",
+      "label": "design",
+      "prediction": "design"
+    },
+    {
+      "text": "How do I send a project brief?",
+      "label": "contact",
+      "prediction": "certificate"
+    },
+    {
+      "text": "Can you guarantee first Google ranking?",
+      "label": "seo",
+      "prediction": "seo"
+    },
+    {
+      "text": "Can I email your team?",
+      "label": "contact",
+      "prediction": "contact"
+    },
+    {
+      "text": "Google pe rank kesay karen?",
+      "label": "seo",
+      "prediction": "seo"
+    },
+    {
+      "text": "What are your support contacts?",
+      "label": "contact",
+      "prediction": "contact"
+    },
+    {
+      "text": "Can you promote my store?",
+      "label": "marketing",
+      "prediction": "website"
+    },
+    {
+      "text": "سرٹیفکیٹ کیسے ملے گا؟",
+      "label": "certificate",
+      "prediction": "seo"
+    },
+    {
+      "text": "ویڈیو ایڈیٹنگ کرنی ہے",
+      "label": "video",
+      "prediction": "website"
+    },
+    {
+      "text": "Need an inventory management system",
+      "label": "software",
+      "prediction": "software"
+    },
+    {
+      "text": "ڈیزائن اور فگما کی سہولت ہے؟",
+      "label": "design",
+      "prediction": "contact"
+    },
+    {
+      "text": "I need a restaurant mobile app",
+      "label": "mobile",
+      "prediction": "design"
+    },
+    {
+      "text": "Do you offer a discount?",
+      "label": "pricing",
+      "prediction": "mobile"
+    },
+    {
+      "text": "Can you create responsive designs?",
+      "label": "design",
+      "prediction": "website"
+    },
+    {
+      "text": "Need Facebook and Instagram campaigns",
+      "label": "marketing",
+      "prediction": "marketing"
+    },
+    {
+      "text": "Human support please",
+      "label": "human",
+      "prediction": "mobile"
+    },
+    {
+      "text": "Do you have a WhatsApp number?",
+      "label": "contact",
+      "prediction": "contact"
+    },
+    {
+      "text": "Business automation ka project hai",
+      "label": "software",
+      "prediction": "software"
+    },
+    {
+      "text": "Need a CRM for my company",
+      "label": "software",
+      "prediction": "website"
+    },
+    {
+      "text": "Talk to human support",
+      "label": "human",
+      "prediction": "human"
+    },
+    {
+      "text": "سوشل میڈیا مارکیٹنگ چاہیے",
+      "label": "marketing",
+      "prediction": "human"
+    },
+    {
+      "text": "What technologies do you use for web development?",
+      "label": "website",
+      "prediction": "website"
+    },
+    {
+      "text": "Meri website redesign krni hai",
+      "label": "website",
+      "prediction": "website"
+    },
+    {
+      "text": "I want to speak to a human agent",
+      "label": "human",
+      "prediction": "human"
+    },
+    {
+      "text": "How do I download my joining certificate?",
+      "label": "certificate",
+      "prediction": "certificate"
+    },
+    {
+      "text": "Search console errors fix karna",
+      "label": "seo",
+      "prediction": "seo"
+    },
+    {
+      "text": "Please share your price list",
+      "label": "pricing",
+      "prediction": "pricing"
+    },
+    {
+      "text": "Need a fast website with a CMS",
+      "label": "website",
+      "prediction": "website"
+    },
+    {
+      "text": "Mujhe online website chahiye",
+      "label": "website",
+      "prediction": "website"
+    },
+    {
+      "text": "Website development services please",
+      "label": "website",
+      "prediction": "website"
+    },
+    {
+      "text": "UI design ka kam krwana hai",
+      "label": "design",
+      "prediction": "design"
+    },
+    {
+      "text": "Cost and timeline details",
+      "label": "pricing",
+      "prediction": "seo"
+    },
+    {
+      "text": "Need a reservation management backend",
+      "label": "software",
+      "prediction": "software"
+    },
+    {
+      "text": "Promo clip me effects laganay hain",
+      "label": "video",
+      "prediction": "video"
+    },
+    {
+      "text": "Meri site par traffic search se nahi aa raha",
+      "label": "seo",
+      "prediction": "seo"
+    },
+    {
+      "text": "Mujhe help chahiye",
+      "label": "general",
+      "prediction": "pricing"
+    },
+    {
+      "text": "Do you build backlinks?",
+      "label": "seo",
+      "prediction": "software"
+    },
+    {
+      "text": "Can you edit TikTok clips?",
+      "label": "video",
+      "prediction": "video"
+    },
+    {
+      "text": "How are you?",
+      "label": "general",
+      "prediction": "general"
+    },
+    {
+      "text": "How to check my application status?",
+      "label": "certificate",
+      "prediction": "certificate"
+    },
+    {
+      "text": "Software development ki service chahiye",
+      "label": "software",
+      "prediction": "software"
+    },
+    {
+      "text": "کسی انسان سے بات کرنی ہے",
+      "label": "human",
+      "prediction": "website"
+    },
+    {
+      "text": "Apka contact number kya hai?",
+      "label": "contact",
+      "prediction": "contact"
+    }
+  ]
+}

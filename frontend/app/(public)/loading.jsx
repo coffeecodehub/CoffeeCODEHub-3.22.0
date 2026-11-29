@@ -1,0 +1,1 @@
+export default function Loading(){return <div className="min-h-screen pt-40 bg-[#f7f9fe]"><div className="mx-auto max-w-7xl px-6 space-y-5"><div className="skeleton h-5 w-44 rounded-full"/><div className="skeleton h-16 max-w-2xl rounded-2xl"/><div className="skeleton h-16 max-w-3xl rounded-2xl"/></div></div>}

@@ -1,0 +1,382 @@
+{
+  "suite": "production-next-express-real-mongo-browser",
+  "checks": [
+    {
+      "name": "Desktop Home renders from production Next",
+      "pass": true,
+      "ms": 289,
+      "detail": {
+        "route": "/",
+        "heading": "We build digital products that move businesses forward."
+      }
+    },
+    {
+      "name": "Desktop About renders from production Next",
+      "pass": true,
+      "ms": 222,
+      "detail": {
+        "route": "/about",
+        "heading": "A creative technology partner. From first idea to everyday use."
+      }
+    },
+    {
+      "name": "Desktop Services renders from production Next",
+      "pass": true,
+      "ms": 120,
+      "detail": {
+        "route": "/services",
+        "heading": "Digital solutions, done beautifully."
+      }
+    },
+    {
+      "name": "Desktop Projects renders from production Next",
+      "pass": true,
+      "ms": 109,
+      "detail": {
+        "route": "/projects",
+        "heading": "Ideas made tangible."
+      }
+    },
+    {
+      "name": "Desktop Team renders from production Next",
+      "pass": true,
+      "ms": 95,
+      "detail": {
+        "route": "/team",
+        "heading": "Good work is a team effort."
+      }
+    },
+    {
+      "name": "Desktop Blog renders from production Next",
+      "pass": true,
+      "ms": 112,
+      "detail": {
+        "route": "/blog",
+        "heading": "Ideas worth sharing."
+      }
+    },
+    {
+      "name": "Desktop Contact renders from production Next",
+      "pass": true,
+      "ms": 127,
+      "detail": {
+        "route": "/contact",
+        "heading": "Tell us what you\u2019re building."
+      }
+    },
+    {
+      "name": "Desktop Reviews renders from production Next",
+      "pass": true,
+      "ms": 91,
+      "detail": {
+        "route": "/review",
+        "heading": "Share your CoffeeCODEHub experience."
+      }
+    },
+    {
+      "name": "All six service detail pages render the real catalog",
+      "pass": true,
+      "ms": 760,
+      "detail": [
+        {
+          "slug": "web-development",
+          "heading": "Website Development"
+        },
+        {
+          "slug": "mobile-app-development",
+          "heading": "App Development"
+        },
+        {
+          "slug": "digital-marketing",
+          "heading": "Social Media Marketing"
+        },
+        {
+          "slug": "ui-ux-design",
+          "heading": "UI/UX Design"
+        },
+        {
+          "slug": "video-editing",
+          "heading": "Video Editing"
+        },
+        {
+          "slug": "seo-geo",
+          "heading": "SEO / GEO"
+        }
+      ]
+    },
+    {
+      "name": "Public mobile routes fit a 390px viewport without horizontal overflow",
+      "pass": true,
+      "ms": 1767,
+      "detail": [
+        {
+          "route": "/",
+          "viewport": 390,
+          "content": 390
+        },
+        {
+          "route": "/about",
+          "viewport": 390,
+          "content": 390
+        },
+        {
+          "route": "/services",
+          "viewport": 390,
+          "content": 390
+        },
+        {
+          "route": "/contact",
+          "viewport": 390,
+          "content": 390
+        },
+        {
+          "route": "/services/web-development",
+          "viewport": 390,
+          "content": 390
+        },
+        {
+          "route": "/services/mobile-app-development",
+          "viewport": 390,
+          "content": 390
+        },
+        {
+          "route": "/services/digital-marketing",
+          "viewport": 390,
+          "content": 390
+        },
+        {
+          "route": "/services/ui-ux-design",
+          "viewport": 390,
+          "content": 390
+        },
+        {
+          "route": "/services/video-editing",
+          "viewport": 390,
+          "content": 390
+        },
+        {
+          "route": "/services/seo-geo",
+          "viewport": 390,
+          "content": 390
+        }
+      ]
+    },
+    {
+      "name": "Six local service videos support 200/206 and muted inline loops without controls",
+      "pass": true,
+      "ms": 1298,
+      "detail": [
+        {
+          "url": "http://127.0.0.1:3000/assets/videos/studio-v318/web.mp4",
+          "muted": true,
+          "loop": true,
+          "controls": false,
+          "inline": true,
+          "autoplay": true,
+          "readyState": 1
+        },
+        {
+          "url": "http://127.0.0.1:3000/assets/videos/studio-v318/app.mp4",
+          "muted": true,
+          "loop": true,
+          "controls": false,
+          "inline": true,
+          "autoplay": true,
+          "readyState": 4
+        },
+        {
+          "url": "http://127.0.0.1:3000/assets/videos/studio-v318/social.mp4",
+          "muted": true,
+          "loop": true,
+          "controls": false,
+          "inline": true,
+          "autoplay": true,
+          "readyState": 4
+        },
+        {
+          "url": "http://127.0.0.1:3000/assets/videos/studio-v318/design.mp4",
+          "muted": true,
+          "loop": true,
+          "controls": false,
+          "inline": true,
+          "autoplay": true,
+          "readyState": 4
+        },
+        {
+          "url": "http://127.0.0.1:3000/assets/videos/studio-v318/video.mp4",
+          "muted": true,
+          "loop": true,
+          "controls": false,
+          "inline": true,
+          "autoplay": true,
+          "readyState": 4
+        },
+        {
+          "url": "http://127.0.0.1:3000/assets/videos/studio-v318/search.mp4",
+          "muted": true,
+          "loop": true,
+          "controls": false,
+          "inline": true,
+          "autoplay": true,
+          "readyState": 4
+        }
+      ]
+    },
+    {
+      "name": "Admin signs in through the real UI and transport is locked",
+      "pass": true,
+      "ms": 1890,
+      "detail": {
+        "uiLogin": true,
+        "simulationMode": true,
+        "liveTransportAllowed": false
+      }
+    },
+    {
+      "name": "All eleven native sales tabs remain functional without Sellbird",
+      "pass": true,
+      "ms": 1540,
+      "detail": [
+        "Overview",
+        "Auto sales",
+        "Research",
+        "Companies",
+        "Prospects",
+        "Draft review",
+        "Conversations",
+        "Sender state",
+        "Website AI",
+        "Sellbird connection",
+        "Setup checks"
+      ]
+    },
+    {
+      "name": "Website AI sync reads approved sources through the admin UI",
+      "pass": true,
+      "ms": 128,
+      "detail": {
+        "documents": 114,
+        "warnings": [
+          "Using the same public About fallback shown on the website. Review and save your approved company content in About & Media to replace it; no company facts were invented."
+        ]
+      }
+    },
+    {
+      "name": "Website AI training fits and displays the actual retrieval model",
+      "pass": true,
+      "ms": 174,
+      "detail": {
+        "algorithm": "TF-IDF cosine retrieval",
+        "documentCount": 114,
+        "vocabularySize": 926,
+        "metrics": {
+          "kind": "in-corpus-title-retrieval-self-check",
+          "examples": 114,
+          "top5Hits": 107,
+          "top5Rate": 0.9386,
+          "independentEvaluation": false,
+          "note": "Titles from the fitting corpus are queries; duplicate titles may match other chunks. This is a wiring check, not general answer accuracy."
+        }
+      }
+    },
+    {
+      "name": "Website AI displays a grounded answer with its supporting sources",
+      "pass": true,
+      "ms": 701,
+      "detail": {
+        "mode": "website-extract",
+        "sourceCount": 1
+      }
+    },
+    {
+      "name": "Admin runs the complete real sales simulation with zero live deliveries",
+      "pass": true,
+      "ms": 195,
+      "detail": {
+        "steps": 6,
+        "realEmailsSent": 0,
+        "realMeetingsBooked": 0
+      }
+    },
+    {
+      "name": "Public chat requires consent and persists submitted contact details",
+      "pass": true,
+      "ms": 990,
+      "detail": {
+        "consentRequired": true,
+        "sessionCreated": true
+      }
+    },
+    {
+      "name": "Visitor message receives a durable website answer in the live chat",
+      "pass": true,
+      "ms": 237,
+      "detail": {
+        "mode": "website-extract",
+        "answerVisibleMs": 237
+      }
+    },
+    {
+      "name": "Reload restores the same private conversation and full chat history",
+      "pass": true,
+      "ms": 574,
+      "detail": {
+        "sameSession": true,
+        "visitorAndAssistantHistoryRestored": true
+      }
+    },
+    {
+      "name": "Visitor requests a human and the admin opens the actual saved chat",
+      "pass": true,
+      "ms": 685,
+      "detail": {
+        "humanActive": true,
+        "visibleInAdminInbox": true
+      }
+    },
+    {
+      "name": "Admin sends one human reply through the UI and the visitor receives it",
+      "pass": true,
+      "ms": 1152,
+      "detail": {
+        "replyStored": true,
+        "visitorReceived": true,
+        "idempotentRequest": true
+      }
+    },
+    {
+      "name": "Admin hands back to AI and the next visitor question is answered",
+      "pass": true,
+      "ms": 445,
+      "detail": {
+        "humanActive": false,
+        "mode": "website-extract"
+      }
+    },
+    {
+      "name": "Production browser journeys complete without uncaught JavaScript or server errors",
+      "pass": true,
+      "ms": 0,
+      "detail": {
+        "uncaughtJavaScriptErrors": 0,
+        "application5xx": 0
+      }
+    }
+  ],
+  "passed": true,
+  "mockedApiRequests": 0,
+  "realEmailsSent": 0,
+  "realMeetingsBooked": 0,
+  "screenshots": [
+    "/workspace/scratch/0c24150bef8e/qa/home-mobile-390.png",
+    "/workspace/scratch/0c24150bef8e/qa/services-desktop.png",
+    "/workspace/scratch/0c24150bef8e/qa/website-ai-studio.png",
+    "/workspace/scratch/0c24150bef8e/qa/visitor-human-handoff.png"
+  ],
+  "pageErrors": [],
+  "serverErrors": [],
+  "browserVersion": "158.0.8127.0",
+  "passedCount": 24,
+  "failedCount": 0,
+  "elapsedSeconds": 14.38
+}

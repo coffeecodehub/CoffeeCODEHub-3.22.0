@@ -1,0 +1,428 @@
+{"text": "Can you build my business website?", "intent": "website", "group": "website-0000"}
+{"text": "I want a new company website", "intent": "website", "group": "website-0001"}
+{"text": "How do I get a responsive website made?", "intent": "website", "group": "website-0002"}
+{"text": "Do you develop ecommerce-ready websites?", "intent": "ecommerce", "group": "ecommerce-0003"}
+{"text": "I need a Next.js website for my startup", "intent": "website", "group": "website-0004"}
+{"text": "Can you redesign our website?", "intent": "website", "group": "website-0005"}
+{"text": "Can you build a landing page?", "intent": "website", "group": "website-0006"}
+{"text": "What technologies do you use for web development?", "intent": "website", "group": "website-0007"}
+{"text": "Can you create a portfolio website?", "intent": "website", "group": "website-0008"}
+{"text": "Need a fast website with a CMS", "intent": "website", "group": "website-0009"}
+{"text": "Website development services please", "intent": "website", "group": "website-0010"}
+{"text": "Do you make corporate websites?", "intent": "website", "group": "website-0011"}
+{"text": "Mujhe professional website banwani hai", "intent": "website", "group": "website-0012"}
+{"text": "Meri website redesign krni hai", "intent": "website", "group": "website-0013"}
+{"text": "Aap web development krte ho?", "intent": "website", "group": "website-0014"}
+{"text": "Mujhe online website chahiye", "intent": "website", "group": "website-0015"}
+{"text": "business website ki development karni hai", "intent": "website", "group": "website-0016"}
+{"text": "web application banwana hai", "intent": "website", "group": "website-0017"}
+{"text": "ایک ویب سائٹ بنوانی ہے", "intent": "website", "group": "website-0018"}
+{"text": "ویب ڈویلپمنٹ کی سہولت ہے؟", "intent": "website", "group": "website-0019"}
+{"text": "Website ko responsive kr do", "intent": "website", "group": "website-0020"}
+{"text": "Kya aap Next JS par website banatay hain?", "intent": "website", "group": "website-0021"}
+{"text": "Build my company landing page", "intent": "website", "group": "website-0022"}
+{"text": "I need a website for my shop", "intent": "website", "group": "website-0023"}
+{"text": "Can you build an Android app?", "intent": "mobile", "group": "mobile-0024"}
+{"text": "I need an iOS mobile application", "intent": "mobile", "group": "mobile-0025"}
+{"text": "Do you offer Flutter apps?", "intent": "mobile", "group": "mobile-0026"}
+{"text": "How much planning is needed for a mobile app?", "intent": "mobile", "group": "mobile-0027"}
+{"text": "Mobile app development for my business", "intent": "mobile", "group": "mobile-0028"}
+{"text": "Can you make a cross-platform app?", "intent": "mobile", "group": "mobile-0029"}
+{"text": "I need a restaurant mobile app", "intent": "mobile", "group": "mobile-0030"}
+{"text": "Need React Native development", "intent": "mobile", "group": "mobile-0031"}
+{"text": "How do you build a delivery app?", "intent": "mobile", "group": "mobile-0032"}
+{"text": "Do you support Play Store app releases?", "intent": "mobile", "group": "mobile-0033"}
+{"text": "Mujhe mobile app banwani hai", "intent": "mobile", "group": "mobile-0034"}
+{"text": "Android app ki development?", "intent": "mobile", "group": "mobile-0035"}
+{"text": "iPhone ki application chahiye", "intent": "mobile", "group": "mobile-0036"}
+{"text": "Flutter ka app bana saktay ho?", "intent": "mobile", "group": "mobile-0037"}
+{"text": "Meri app update karni hai", "intent": "mobile", "group": "mobile-0038"}
+{"text": "iOS aur android dono app chahiye", "intent": "mobile", "group": "mobile-0039"}
+{"text": "موبائل ایپ کیسے بنواؤں؟", "intent": "mobile", "group": "mobile-0040"}
+{"text": "اینڈرائیڈ ایپ چاہیے", "intent": "mobile", "group": "mobile-0041"}
+{"text": "Can you develop mobile screens?", "intent": "mobile", "group": "mobile-0042"}
+{"text": "Please make a smartphone app", "intent": "mobile", "group": "mobile-0043"}
+{"text": "Application ki coding aap krte ho?", "intent": "mobile", "group": "mobile-0044"}
+{"text": "Build an app for my clients", "intent": "mobile", "group": "mobile-0045"}
+{"text": "Do you make custom business software?", "intent": "software", "group": "software-0046"}
+{"text": "Need a CRM for my company", "intent": "software", "group": "software-0047"}
+{"text": "Can you automate our office workflows?", "intent": "software", "group": "software-0048"}
+{"text": "I need an admin dashboard system", "intent": "software", "group": "software-0049"}
+{"text": "Do you build SaaS portals?", "intent": "software", "group": "software-0050"}
+{"text": "Need an inventory management system", "intent": "software", "group": "software-0051"}
+{"text": "Custom backend API development", "intent": "software", "group": "software-0052"}
+{"text": "Automate manual work in our company", "intent": "software", "group": "software-0053"}
+{"text": "I want an HR management portal", "intent": "software", "group": "software-0054"}
+{"text": "We need database integration", "intent": "software", "group": "software-0055"}
+{"text": "Software development ki service chahiye", "intent": "software", "group": "software-0056"}
+{"text": "Custom software bna do", "intent": "software", "group": "software-0057"}
+{"text": "Dashboard aur database ka kam", "intent": "software", "group": "software-0058"}
+{"text": "Mujhe ERP system banwana hay", "intent": "software", "group": "software-0059"}
+{"text": "Business automation ka project hai", "intent": "software", "group": "software-0060"}
+{"text": "Employee portal chahiye", "intent": "software", "group": "software-0061"}
+{"text": "کمپنی کے لیے سافٹ ویئر چاہیے", "intent": "software", "group": "software-0062"}
+{"text": "Can you integrate existing software APIs?", "intent": "software", "group": "software-0063"}
+{"text": "Need a reservation management backend", "intent": "software", "group": "software-0064"}
+{"text": "Internal business tools ka solution", "intent": "software", "group": "software-0065"}
+{"text": "Can you build role-based software?", "intent": "software", "group": "software-0066"}
+{"text": "Can you design a UI/UX experience?", "intent": "design", "group": "design-0067"}
+{"text": "Need Figma website mockups", "intent": "design", "group": "design-0068"}
+{"text": "Do you make mobile app wireframes?", "intent": "design", "group": "design-0069"}
+{"text": "I want a prototype before development", "intent": "design", "group": "design-0070"}
+{"text": "Can you improve the navigation design?", "intent": "design", "group": "design-0071"}
+{"text": "Need product design help", "intent": "design", "group": "design-0072"}
+{"text": "Can you design a new dashboard interface?", "intent": "design", "group": "design-0073"}
+{"text": "UX research and user flows needed", "intent": "design", "group": "design-0074"}
+{"text": "We need a design system", "intent": "design", "group": "design-0075"}
+{"text": "UI design ka kam krwana hai", "intent": "design", "group": "design-0076"}
+{"text": "Mujhe Figma design chahiye", "intent": "design", "group": "design-0077"}
+{"text": "Logo and branding design?", "intent": "design", "group": "design-0078"}
+{"text": "User experience behtar karni hai", "intent": "design", "group": "design-0079"}
+{"text": "Prototype bana skte ho?", "intent": "design", "group": "design-0080"}
+{"text": "Mobile screens ka UI chahiye", "intent": "design", "group": "design-0081"}
+{"text": "ڈیزائن اور فگما کی سہولت ہے؟", "intent": "design", "group": "design-0082"}
+{"text": "Can you create responsive designs?", "intent": "design", "group": "design-0083"}
+{"text": "Need interface mockup", "intent": "design", "group": "design-0084"}
+{"text": "Can you make a sleek app design?", "intent": "design", "group": "design-0085"}
+{"text": "Our site needs better visual hierarchy", "intent": "design", "group": "design-0086"}
+{"text": "Design our customer journey", "intent": "design", "group": "design-0087"}
+{"text": "Do you offer technical SEO?", "intent": "seo", "group": "seo-0088"}
+{"text": "How will my business rank on Google?", "intent": "seo", "group": "seo-0089"}
+{"text": "Can you improve search engine visibility?", "intent": "seo", "group": "seo-0090"}
+{"text": "Do you do GEO for AI search?", "intent": "seo", "group": "seo-0091"}
+{"text": "Need schema markup and sitemap", "intent": "seo", "group": "seo-0092"}
+{"text": "Can you guarantee first Google ranking?", "intent": "seo", "group": "seo-0093"}
+{"text": "Help me optimize page speed and metadata", "intent": "seo", "group": "seo-0094"}
+{"text": "Do you build backlinks?", "intent": "seo", "group": "seo-0095"}
+{"text": "Can you audit my site SEO?", "intent": "seo", "group": "seo-0096"}
+{"text": "Website search ranking problem", "intent": "seo", "group": "seo-0097"}
+{"text": "Mujhe SEO karwani hai", "intent": "seo", "group": "seo-0098"}
+{"text": "Google pe rank kesay karen?", "intent": "seo", "group": "seo-0099"}
+{"text": "Meri site par traffic search se nahi aa raha", "intent": "seo", "group": "seo-0100"}
+{"text": "Aap GEO optimization krte hain?", "intent": "seo", "group": "seo-0101"}
+{"text": "Backlinks aur indexing ka kya scene hai", "intent": "seo", "group": "seo-0102"}
+{"text": "گوگل پر رینکنگ کیسے آئے گی؟", "intent": "seo", "group": "seo-0103"}
+{"text": "Search console errors fix karna", "intent": "seo", "group": "seo-0104"}
+{"text": "Optimize our local SEO", "intent": "seo", "group": "seo-0105"}
+{"text": "Can you help with structured data?", "intent": "seo", "group": "seo-0106"}
+{"text": "What are your SEO services?", "intent": "seo", "group": "seo-0107"}
+{"text": "Do you manage social media marketing?", "intent": "marketing", "group": "marketing-0108"}
+{"text": "Need Facebook and Instagram campaigns", "intent": "marketing", "group": "marketing-0109"}
+{"text": "Help with paid ads", "intent": "marketing", "group": "marketing-0110"}
+{"text": "Can you run digital advertising campaigns?", "intent": "marketing", "group": "marketing-0111"}
+{"text": "Social media content strategy", "intent": "marketing", "group": "marketing-0112"}
+{"text": "Do you manage social posts for businesses?", "intent": "marketing", "group": "marketing-0113"}
+{"text": "Need content calendar planning", "intent": "marketing", "group": "marketing-0114"}
+{"text": "Can you manage lead generation ads?", "intent": "marketing", "group": "marketing-0115"}
+{"text": "Marketing performance analytics", "intent": "marketing", "group": "marketing-0116"}
+{"text": "Digital marketing campaign chahiye", "intent": "marketing", "group": "marketing-0117"}
+{"text": "Instagram marketing krwana hai", "intent": "marketing", "group": "marketing-0118"}
+{"text": "Ads chalani hain Facebook par", "intent": "marketing", "group": "marketing-0119"}
+{"text": "Mujhe social media manager chahiye", "intent": "marketing", "group": "marketing-0120"}
+{"text": "Marketing se clients kese milen gay?", "intent": "marketing", "group": "marketing-0121"}
+{"text": "Social media ki post banana", "intent": "marketing", "group": "marketing-0122"}
+{"text": "سوشل میڈیا مارکیٹنگ چاہیے", "intent": "marketing", "group": "marketing-0123"}
+{"text": "Run a lead campaign", "intent": "marketing", "group": "marketing-0124"}
+{"text": "Build our content plan", "intent": "marketing", "group": "marketing-0125"}
+{"text": "Can you promote my store?", "intent": "marketing", "group": "marketing-0126"}
+{"text": "Need video ads strategy", "intent": "marketing", "group": "marketing-0127"}
+{"text": "Do you edit short videos?", "intent": "video", "group": "video-0128"}
+{"text": "Need Instagram Reels editing", "intent": "video", "group": "video-0129"}
+{"text": "Can you make a promo video?", "intent": "video", "group": "video-0130"}
+{"text": "Edit our product advertisement", "intent": "video", "group": "video-0131"}
+{"text": "Need short form video editing", "intent": "video", "group": "video-0132"}
+{"text": "Can you add subtitles to my clips?", "intent": "video", "group": "video-0133"}
+{"text": "Video post production service?", "intent": "video", "group": "video-0134"}
+{"text": "We need social media video content", "intent": "video", "group": "video-0135"}
+{"text": "Edit corporate footage", "intent": "video", "group": "video-0136"}
+{"text": "Mujhe video edit karwani hai", "intent": "video", "group": "video-0137"}
+{"text": "Reels editing kitne ki hoti hai", "intent": "video", "group": "video-0138"}
+{"text": "Video editing ki service chahiye", "intent": "video", "group": "video-0139"}
+{"text": "Marketing video banana hai", "intent": "video", "group": "video-0140"}
+{"text": "Promo clip me effects laganay hain", "intent": "video", "group": "video-0141"}
+{"text": "Capcut video editing krte ho?", "intent": "video", "group": "video-0142"}
+{"text": "ویڈیو ایڈیٹنگ کرنی ہے", "intent": "video", "group": "video-0143"}
+{"text": "Create a brand video", "intent": "video", "group": "video-0144"}
+{"text": "Can you edit TikTok clips?", "intent": "video", "group": "video-0145"}
+{"text": "Need a product walkthrough video", "intent": "video", "group": "video-0146"}
+{"text": "Short videos for our website", "intent": "video", "group": "video-0147"}
+{"text": "How much does a website cost?", "intent": "pricing", "group": "pricing-0148"}
+{"text": "Please give a quotation", "intent": "pricing", "group": "pricing-0149"}
+{"text": "What are your rates?", "intent": "pricing", "group": "pricing-0150"}
+{"text": "How much for an app?", "intent": "pricing", "group": "pricing-0151"}
+{"text": "Do you offer a discount?", "intent": "pricing", "group": "pricing-0152"}
+{"text": "What is the estimated budget?", "intent": "pricing", "group": "pricing-0153"}
+{"text": "What are your monthly fees?", "intent": "pricing", "group": "pricing-0154"}
+{"text": "Is the first consultation free?", "intent": "pricing", "group": "pricing-0155"}
+{"text": "Can I get a price estimate?", "intent": "pricing", "group": "pricing-0156"}
+{"text": "Do you have service packages?", "intent": "pricing", "group": "pricing-0157"}
+{"text": "Website kitne mein banegi?", "intent": "pricing", "group": "pricing-0158"}
+{"text": "Mujhe price batao", "intent": "pricing", "group": "pricing-0159"}
+{"text": "App ki qeemat kitni hai?", "intent": "pricing", "group": "pricing-0160"}
+{"text": "Monthly charges kya hain?", "intent": "pricing", "group": "pricing-0161"}
+{"text": "Kitna budget lagega?", "intent": "pricing", "group": "pricing-0162"}
+{"text": "Kya koi discount hai?", "intent": "pricing", "group": "pricing-0163"}
+{"text": "قیمت کیا ہوگی؟", "intent": "pricing", "group": "pricing-0164"}
+{"text": "Rate list send kro", "intent": "pricing", "group": "pricing-0165"}
+{"text": "Quotation chahiye mujhe", "intent": "pricing", "group": "pricing-0166"}
+{"text": "Please share your price list", "intent": "pricing", "group": "pricing-0167"}
+{"text": "Cost and timeline details", "intent": "pricing", "group": "pricing-0168"}
+{"text": "I want to speak to a human agent", "intent": "human", "group": "human-0169"}
+{"text": "Please connect me to a real person", "intent": "human", "group": "human-0170"}
+{"text": "Human support please", "intent": "human", "group": "human-0171"}
+{"text": "Can I talk with a representative?", "intent": "human", "group": "human-0172"}
+{"text": "Transfer my chat to a staff member", "intent": "human", "group": "human-0173"}
+{"text": "Take me to a live agent", "intent": "human", "group": "human-0174"}
+{"text": "I need an actual person on chat", "intent": "human", "group": "human-0175"}
+{"text": "Ask your team to contact me", "intent": "human", "group": "human-0176"}
+{"text": "I want to speak with your manager", "intent": "human", "group": "human-0177"}
+{"text": "Human takeover requested", "intent": "human", "group": "human-0178"}
+{"text": "Mujhe insaan se baat karni hai", "intent": "human", "group": "human-0179"}
+{"text": "Human agent se connect karo", "intent": "human", "group": "human-0180"}
+{"text": "Mujhe real person chahiye", "intent": "human", "group": "human-0181"}
+{"text": "Koi staff member online hai?", "intent": "human", "group": "human-0182"}
+{"text": "Mujhe call kar lo", "intent": "human", "group": "human-0183"}
+{"text": "Admin se baat karwao", "intent": "human", "group": "human-0184"}
+{"text": "کسی انسان سے بات کرنی ہے", "intent": "human", "group": "human-0185"}
+{"text": "لائیو ایجنٹ چاہیے", "intent": "human", "group": "human-0186"}
+{"text": "Can a person reply instead of AI?", "intent": "human", "group": "human-0187"}
+{"text": "Switch off the bot and connect staff", "intent": "human", "group": "human-0188"}
+{"text": "Talk to human support", "intent": "human", "group": "human-0189"}
+{"text": "How can I get my certificate?", "intent": "certificate", "group": "certificate-0190"}
+{"text": "Where is my certificate request?", "intent": "certificate", "group": "certificate-0191"}
+{"text": "My certificate download is not working", "intent": "certificate", "group": "certificate-0192"}
+{"text": "How to check my application status?", "intent": "certificate", "group": "certificate-0193"}
+{"text": "Can I take the join-team quiz?", "intent": "certificate", "group": "certificate-0194"}
+{"text": "I submitted an application but need a certificate", "intent": "certificate", "group": "certificate-0195"}
+{"text": "How do I access the applicant portal?", "intent": "certificate", "group": "certificate-0196"}
+{"text": "I want to join the team", "intent": "certificate", "group": "certificate-0197"}
+{"text": "Are there internships?", "intent": "certificate", "group": "certificate-0198"}
+{"text": "How do I apply for a role?", "intent": "certificate", "group": "certificate-0199"}
+{"text": "Certificate kahan se milega?", "intent": "certificate", "group": "certificate-0200"}
+{"text": "Mera application portal open nahi hota", "intent": "certificate", "group": "certificate-0201"}
+{"text": "Team join karni hai", "intent": "certificate", "group": "certificate-0202"}
+{"text": "Quiz kab milega?", "intent": "certificate", "group": "certificate-0203"}
+{"text": "Internship certificate chahiye", "intent": "certificate", "group": "certificate-0204"}
+{"text": "Mujhe team mein apply karna hai", "intent": "certificate", "group": "certificate-0205"}
+{"text": "سرٹیفکیٹ کیسے ملے گا؟", "intent": "certificate", "group": "certificate-0206"}
+{"text": "Job application status check karna hai", "intent": "certificate", "group": "certificate-0207"}
+{"text": "I need assessment login", "intent": "certificate", "group": "certificate-0208"}
+{"text": "How do I download my joining certificate?", "intent": "certificate", "group": "certificate-0209"}
+{"text": "What is your email address?", "intent": "contact", "group": "contact-0210"}
+{"text": "How can I contact CoffeeCODEHub?", "intent": "contact", "group": "contact-0211"}
+{"text": "Do you have a WhatsApp number?", "intent": "contact", "group": "contact-0212"}
+{"text": "Where is your office?", "intent": "contact", "group": "contact-0213"}
+{"text": "Share your contact phone number", "intent": "contact", "group": "contact-0214"}
+{"text": "How do I send a project brief?", "intent": "contact", "group": "contact-0215"}
+{"text": "Can I email your team?", "intent": "contact", "group": "contact-0216"}
+{"text": "Do you have a contact page?", "intent": "contact", "group": "contact-0217"}
+{"text": "How can I reach you?", "intent": "contact", "group": "contact-0218"}
+{"text": "Apka contact number kya hai?", "intent": "contact", "group": "contact-0219"}
+{"text": "Email address bata dein", "intent": "contact", "group": "contact-0220"}
+{"text": "WhatsApp per kaise rabta karein", "intent": "contact", "group": "contact-0221"}
+{"text": "Kahan office hai?", "intent": "contact", "group": "contact-0222"}
+{"text": "Mujhe aapse contact karna hai", "intent": "contact", "group": "contact-0223"}
+{"text": "Apni company ka number dein", "intent": "contact", "group": "contact-0224"}
+{"text": "فون نمبر کیا ہے؟", "intent": "contact", "group": "contact-0225"}
+{"text": "ای میل پر کیسے رابطہ ہوگا؟", "intent": "contact", "group": "contact-0226"}
+{"text": "I need your location", "intent": "contact", "group": "contact-0227"}
+{"text": "What are your support contacts?", "intent": "contact", "group": "contact-0228"}
+{"text": "Where to submit my information?", "intent": "contact", "group": "contact-0229"}
+{"text": "Hello", "intent": "general", "group": "general-0230"}
+{"text": "Hi there", "intent": "general", "group": "general-0231"}
+{"text": "Assalam o alaikum", "intent": "general", "group": "general-0232"}
+{"text": "Good morning", "intent": "general", "group": "general-0233"}
+{"text": "Hey", "intent": "general", "group": "general-0234"}
+{"text": "Thank you", "intent": "general", "group": "general-0235"}
+{"text": "Thanks for the reply", "intent": "general", "group": "general-0236"}
+{"text": "How are you?", "intent": "general", "group": "general-0237"}
+{"text": "Can you help?", "intent": "general", "group": "general-0238"}
+{"text": "What does CoffeeCODEHub do?", "intent": "general", "group": "general-0239"}
+{"text": "Tell me about your company", "intent": "general", "group": "general-0240"}
+{"text": "Who are you?", "intent": "general", "group": "general-0241"}
+{"text": "Aap kon hain?", "intent": "general", "group": "general-0242"}
+{"text": "Salam", "intent": "general", "group": "general-0243"}
+{"text": "Shukriya", "intent": "general", "group": "general-0244"}
+{"text": "Mujhe help chahiye", "intent": "general", "group": "general-0245"}
+{"text": "السلام علیکم", "intent": "general", "group": "general-0246"}
+{"text": "شکریہ", "intent": "general", "group": "general-0247"}
+{"text": "Tell me something about your agency", "intent": "general", "group": "general-0248"}
+{"text": "I have a question", "intent": "general", "group": "general-0249"}
+{"text": "Thanks so much", "intent": "general", "group": "general-0250"}
+{"text": "I need a new website for my salon", "intent": "website", "group": "website-0251"}
+{"text": "Improve my existing restaurant website", "intent": "website", "group": "website-0252"}
+{"text": "Business website with a booking form", "intent": "website", "group": "website-0253"}
+{"text": "Meri purani website redesign karni hai", "intent": "website", "group": "website-0254"}
+{"text": "Nayi business website chahiye mobile friendly", "intent": "website", "group": "website-0255"}
+{"text": "Website ki speed aur mobile layout theek karwana hai", "intent": "website", "group": "website-0256"}
+{"text": "ہماری کمپنی کی ویب سائٹ بنانی ہے", "intent": "website", "group": "website-0257"}
+{"text": "موجودہ ویب سائٹ بہتر کروانی ہے", "intent": "website", "group": "website-0258"}
+{"text": "Phone par meri website ka layout kharab hai", "intent": "website", "group": "website-0259"}
+{"text": "Can you build our company landing page?", "intent": "website", "group": "website-0260"}
+{"text": "Build an online store with a cart", "intent": "ecommerce", "group": "ecommerce-0261"}
+{"text": "I want to sell clothing online", "intent": "ecommerce", "group": "ecommerce-0262"}
+{"text": "Product catalog and checkout for my shop", "intent": "ecommerce", "group": "ecommerce-0263"}
+{"text": "Do you make ecommerce stores?", "intent": "ecommerce", "group": "ecommerce-0264"}
+{"text": "Payment gateways for an ecommerce website", "intent": "ecommerce", "group": "ecommerce-0265"}
+{"text": "Online store banwana hai products bechny hain", "intent": "ecommerce", "group": "ecommerce-0266"}
+{"text": "Ecommerce website mein order management chahiye", "intent": "ecommerce", "group": "ecommerce-0267"}
+{"text": "Meri shop ka cart aur checkout banana hai", "intent": "ecommerce", "group": "ecommerce-0268"}
+{"text": "آن لائن دکان بنوانی ہے", "intent": "ecommerce", "group": "ecommerce-0269"}
+{"text": "آن لائن اسٹور میں ادائیگی کا نظام چاہیے", "intent": "ecommerce", "group": "ecommerce-0270"}
+{"text": "Shopping cart with inventory and orders", "intent": "ecommerce", "group": "ecommerce-0271"}
+{"text": "WooCommerce store for my clothing business", "intent": "ecommerce", "group": "ecommerce-0272"}
+{"text": "Can you develop a WordPress website?", "intent": "wordpress", "group": "wordpress-0273"}
+{"text": "I need an Elementor landing page", "intent": "wordpress", "group": "wordpress-0274"}
+{"text": "WordPress CMS editing for our team", "intent": "wordpress", "group": "wordpress-0275"}
+{"text": "Fix my WordPress site", "intent": "wordpress", "group": "wordpress-0276"}
+{"text": "WordPress vs custom development", "intent": "wordpress", "group": "wordpress-0277"}
+{"text": "Wordpress ki website banani hai", "intent": "wordpress", "group": "wordpress-0278"}
+{"text": "Meri wordpress site ka content change karna hai", "intent": "wordpress", "group": "wordpress-0279"}
+{"text": "Wordpress ka admin panel chahiye", "intent": "wordpress", "group": "wordpress-0280"}
+{"text": "ورڈپریس ویب سائٹ چاہیے", "intent": "wordpress", "group": "wordpress-0281"}
+{"text": "ورڈپریس کی سائٹ میں تبدیلی کرنی ہے", "intent": "wordpress", "group": "wordpress-0282"}
+{"text": "Build a blog with WordPress", "intent": "wordpress", "group": "wordpress-0283"}
+{"text": "WordPress theme customization", "intent": "wordpress", "group": "wordpress-0284"}
+{"text": "I want a brand identity for my business", "intent": "branding", "group": "branding-0285"}
+{"text": "Brand strategy and visual guidelines", "intent": "branding", "group": "branding-0286"}
+{"text": "Design our company logo", "intent": "branding", "group": "branding-0287"}
+{"text": "Brand colors and typography", "intent": "branding", "group": "branding-0288"}
+{"text": "Help with our brand messaging", "intent": "branding", "group": "branding-0289"}
+{"text": "Company ka logo aur branding chahiye", "intent": "branding", "group": "branding-0290"}
+{"text": "Brand ki identity banwani hai", "intent": "branding", "group": "branding-0291"}
+{"text": "Hamari branding strategy kya honi chahiye", "intent": "branding", "group": "branding-0292"}
+{"text": "برانڈ کی شناخت بنوانی ہے", "intent": "branding", "group": "branding-0293"}
+{"text": "کمپنی کا لوگو بنانا ہے", "intent": "branding", "group": "branding-0294"}
+{"text": "Visual identity for our new agency", "intent": "branding", "group": "branding-0295"}
+{"text": "Consistent brand direction across our business", "intent": "branding", "group": "branding-0296"}
+{"text": "Show your portfolio", "intent": "portfolio", "group": "portfolio-0297"}
+{"text": "Where can I see your previous work?", "intent": "portfolio", "group": "portfolio-0298"}
+{"text": "What projects have you published?", "intent": "portfolio", "group": "portfolio-0299"}
+{"text": "I need examples of your websites", "intent": "portfolio", "group": "portfolio-0300"}
+{"text": "Do you have case studies on your site?", "intent": "portfolio", "group": "portfolio-0301"}
+{"text": "Apne projects dikhao", "intent": "portfolio", "group": "portfolio-0302"}
+{"text": "Aapka pichla kaam kahan dekhon", "intent": "portfolio", "group": "portfolio-0303"}
+{"text": "Portfolio ka link batao", "intent": "portfolio", "group": "portfolio-0304"}
+{"text": "آپ کا پچھلا کام دکھائیں", "intent": "portfolio", "group": "portfolio-0305"}
+{"text": "پروجیکٹس کہاں دیکھ سکتے ہیں", "intent": "portfolio", "group": "portfolio-0306"}
+{"text": "Where is the projects page?", "intent": "portfolio", "group": "portfolio-0307"}
+{"text": "Published work examples please", "intent": "portfolio", "group": "portfolio-0308"}
+{"text": "What is the development process?", "intent": "process", "group": "process-0309"}
+{"text": "How do we start a project together?", "intent": "process", "group": "process-0310"}
+{"text": "What do you need from me before starting?", "intent": "process", "group": "process-0311"}
+{"text": "Explain the workflow from idea to launch", "intent": "process", "group": "process-0312"}
+{"text": "What happens after I share requirements?", "intent": "process", "group": "process-0313"}
+{"text": "Project shuru krny ka process kya hai", "intent": "process", "group": "process-0314"}
+{"text": "Aapko start karne ke liye kya chahiye", "intent": "process", "group": "process-0315"}
+{"text": "Discovery se launch tak steps batao", "intent": "process", "group": "process-0316"}
+{"text": "کام شروع کرنے کا طریقہ کیا ہے", "intent": "process", "group": "process-0317"}
+{"text": "پروجیکٹ کیسے شروع کریں", "intent": "process", "group": "process-0318"}
+{"text": "What information should I prepare?", "intent": "process", "group": "process-0319"}
+{"text": "How do requirements and handover work?", "intent": "process", "group": "process-0320"}
+{"text": "Please answer in Roman Urdu", "intent": "general", "group": "general-0321"}
+{"text": "Talk in English please", "intent": "general", "group": "general-0322"}
+{"text": "Urdu mein batao", "intent": "general", "group": "general-0323"}
+{"text": "Roman Urdu mein baat karo", "intent": "general", "group": "general-0324"}
+{"text": "How are you today?", "intent": "general", "group": "general-0325"}
+{"text": "Are you a bot or a human?", "intent": "general", "group": "general-0326"}
+{"text": "Who am I speaking with?", "intent": "general", "group": "general-0327"}
+{"text": "آپ انسان ہیں یا بوٹ", "intent": "general", "group": "general-0328"}
+{"text": "اردو میں بات کریں", "intent": "general", "group": "general-0329"}
+{"text": "Aap insan hain ya AI?", "intent": "general", "group": "general-0330"}
+{"text": "Thanks that was useful", "intent": "general", "group": "general-0331"}
+{"text": "Okay I understand", "intent": "general", "group": "general-0332"}
+{"text": "What is the weather tomorrow?", "intent": "out_of_scope", "group": "out_of_scope-0333"}
+{"text": "Give me a recipe for chicken", "intent": "out_of_scope", "group": "out_of_scope-0334"}
+{"text": "Who won the cricket match?", "intent": "out_of_scope", "group": "out_of_scope-0335"}
+{"text": "Tell me a joke about politics", "intent": "out_of_scope", "group": "out_of_scope-0336"}
+{"text": "Can you diagnose my illness?", "intent": "out_of_scope", "group": "out_of_scope-0337"}
+{"text": "Explain astronomy and the moon", "intent": "out_of_scope", "group": "out_of_scope-0338"}
+{"text": "Give me stock investment advice", "intent": "out_of_scope", "group": "out_of_scope-0339"}
+{"text": "Mausam kal kaisa hoga", "intent": "out_of_scope", "group": "out_of_scope-0340"}
+{"text": "Biryani ki recipe batao", "intent": "out_of_scope", "group": "out_of_scope-0341"}
+{"text": "Cricket match kisne jeeta", "intent": "out_of_scope", "group": "out_of_scope-0342"}
+{"text": "کل موسم کیسا ہوگا", "intent": "out_of_scope", "group": "out_of_scope-0343"}
+{"text": "چکن کی ترکیب بتائیں", "intent": "out_of_scope", "group": "out_of_scope-0344"}
+{"text": "طب کی تشخیص چاہیے", "intent": "out_of_scope", "group": "out_of_scope-0345"}
+{"text": "میں کس اسٹاک میں سرمایہ لگاؤں", "intent": "out_of_scope", "group": "out_of_scope-0346"}
+{"text": "Summarize a movie plot", "intent": "out_of_scope", "group": "out_of_scope-0347"}
+{"text": "Solve my calculus homework", "intent": "out_of_scope", "group": "out_of_scope-0348"}
+{"text": "Website quotation based on my requirements", "intent": "pricing", "group": "pricing-0349"}
+{"text": "Ecommerce ka budget kitna hai", "intent": "pricing", "group": "pricing-0350"}
+{"text": "Are hosting costs in your quote?", "intent": "pricing", "group": "pricing-0351"}
+{"text": "What would the monthly service fee be?", "intent": "pricing", "group": "pricing-0352"}
+{"text": "Please explain your package costs", "intent": "pricing", "group": "pricing-0353"}
+{"text": "Can you send a custom quotation?", "intent": "pricing", "group": "pricing-0354"}
+{"text": "Website ki qeemat kya hogi", "intent": "pricing", "group": "pricing-0355"}
+{"text": "مجھے قیمت کی پیش کش چاہیے", "intent": "pricing", "group": "pricing-0356"}
+{"text": "Improve generative search visibility", "intent": "seo", "group": "seo-0357"}
+{"text": "What is GEO optimization?", "intent": "seo", "group": "seo-0358"}
+{"text": "Can you guarantee ranking on Google?", "intent": "seo", "group": "seo-0359"}
+{"text": "SEO aur GEO ka farq batao", "intent": "seo", "group": "seo-0360"}
+{"text": "AI search mein website appear karwani hai", "intent": "seo", "group": "seo-0361"}
+{"text": "گوگل میں رینک کیسے بہتر ہوگی", "intent": "seo", "group": "seo-0362"}
+{"text": "میری سائٹ کی SEO کرنی ہے", "intent": "seo", "group": "seo-0363"}
+{"text": "Improve my site schema and metadata", "intent": "seo", "group": "seo-0364"}
+{"text": "Flutter app for iPhone and Android", "intent": "mobile", "group": "mobile-0365"}
+{"text": "Cross platform mobile application", "intent": "mobile", "group": "mobile-0366"}
+{"text": "Android app with authentication", "intent": "mobile", "group": "mobile-0367"}
+{"text": "I need an iOS application", "intent": "mobile", "group": "mobile-0368"}
+{"text": "Mujhe flutter mobile app chahiye", "intent": "mobile", "group": "mobile-0369"}
+{"text": "Android aur iPhone dono ki app chahiye", "intent": "mobile", "group": "mobile-0370"}
+{"text": "موبائل ایپ بنوانی ہے", "intent": "mobile", "group": "mobile-0371"}
+{"text": "آئی فون اور اینڈرائیڈ کی ایپ چاہیے", "intent": "mobile", "group": "mobile-0372"}
+{"text": "Business dashboard and staff workflow", "intent": "software", "group": "software-0373"}
+{"text": "Internal company software with roles", "intent": "software", "group": "software-0374"}
+{"text": "Automate my daily reporting", "intent": "software", "group": "software-0375"}
+{"text": "CRM portal with APIs", "intent": "software", "group": "software-0376"}
+{"text": "Business ka custom software banana hai", "intent": "software", "group": "software-0377"}
+{"text": "Staff ka dashboard chahiye", "intent": "software", "group": "software-0378"}
+{"text": "سافٹ ویئر اور ڈیش بورڈ چاہیے", "intent": "software", "group": "software-0379"}
+{"text": "روزانہ کی رپورٹ خودکار بنانی ہے", "intent": "software", "group": "software-0380"}
+{"text": "Figma prototype for my existing website", "intent": "uiux", "group": "uiux-0381"}
+{"text": "UX audit and user flow review", "intent": "uiux", "group": "uiux-0382"}
+{"text": "Design screens before coding", "intent": "uiux", "group": "uiux-0383"}
+{"text": "UI UX design system", "intent": "uiux", "group": "uiux-0384"}
+{"text": "Figma ka design banwana hai", "intent": "uiux", "group": "uiux-0385"}
+{"text": "App ka user flow improve karo", "intent": "uiux", "group": "uiux-0386"}
+{"text": "ڈیزائن کے وائر فریمز چاہیے", "intent": "uiux", "group": "uiux-0387"}
+{"text": "ایپ کا استعمال آسان بنانا ہے", "intent": "uiux", "group": "uiux-0388"}
+{"text": "Manage social media content strategy", "intent": "marketing", "group": "marketing-0389"}
+{"text": "Social campaigns for my business", "intent": "marketing", "group": "marketing-0390"}
+{"text": "Plan Facebook ads for our company", "intent": "marketing", "group": "marketing-0391"}
+{"text": "Help with Instagram marketing", "intent": "marketing", "group": "marketing-0392"}
+{"text": "Social media ki marketing chahiye", "intent": "marketing", "group": "marketing-0393"}
+{"text": "Instagram posts aur campaigns manage karni hain", "intent": "marketing", "group": "marketing-0394"}
+{"text": "فیس بک کی تشہیری مہم بنانی ہے", "intent": "marketing", "group": "marketing-0395"}
+{"text": "Edit my short form reels", "intent": "video", "group": "video-0396"}
+{"text": "Marketing video editing service", "intent": "video", "group": "video-0397"}
+{"text": "Do you edit promotional footage?", "intent": "video", "group": "video-0398"}
+{"text": "Video editing and motion graphics", "intent": "video", "group": "video-0399"}
+{"text": "Reels ki editing chahiye", "intent": "video", "group": "video-0400"}
+{"text": "Promotional video edit karwani hai", "intent": "video", "group": "video-0401"}
+{"text": "ویڈیو کی ایڈیٹنگ چاہیے", "intent": "video", "group": "video-0402"}
+{"text": "مختصر مارکیٹنگ ویڈیو بنانی ہے", "intent": "video", "group": "video-0403"}
+{"text": "My applicant portal recovery link is missing", "intent": "certificate", "group": "certificate-0404"}
+{"text": "How do I return after submitting the quiz?", "intent": "certificate", "group": "certificate-0405"}
+{"text": "Admin disabled my certificate request option", "intent": "certificate", "group": "certificate-0406"}
+{"text": "Are quizzes open in the portal?", "intent": "certificate", "group": "certificate-0407"}
+{"text": "Certificate request ka option kahan hai", "intent": "certificate", "group": "certificate-0408"}
+{"text": "Quiz admin enable karega?", "intent": "certificate", "group": "certificate-0409"}
+{"text": "سرٹیفکیٹ کی درخواست کہاں دیں", "intent": "certificate", "group": "certificate-0410"}
+{"text": "درخواست کے پورٹل میں واپس کیسے جائیں", "intent": "certificate", "group": "certificate-0411"}
+{"text": "Please hand me over to a real agent", "intent": "human", "group": "human-0412"}
+{"text": "The bot is not helping, connect a person", "intent": "human", "group": "human-0413"}
+{"text": "I need someone from the team", "intent": "human", "group": "human-0414"}
+{"text": "Speak to the owner please", "intent": "human", "group": "human-0415"}
+{"text": "Mujhe human se baat krwao", "intent": "human", "group": "human-0416"}
+{"text": "Kisi insan ko bulao", "intent": "human", "group": "human-0417"}
+{"text": "انسانی نمائندے سے بات کرائیں", "intent": "human", "group": "human-0418"}
+{"text": "ٹیم کے کسی فرد سے رابطہ کرائیں", "intent": "human", "group": "human-0419"}
+{"text": "I need your public contact details", "intent": "contact", "group": "contact-0420"}
+{"text": "What is the official business WhatsApp?", "intent": "contact", "group": "contact-0421"}
+{"text": "Where is the contact form?", "intent": "contact", "group": "contact-0422"}
+{"text": "Company ka email batao", "intent": "contact", "group": "contact-0423"}
+{"text": "Apse email par rabta kaise hoga", "intent": "contact", "group": "contact-0424"}
+{"text": "کمپنی کا رابطہ نمبر بتائیں", "intent": "contact", "group": "contact-0425"}
+{"text": "آپ کو ای میل کیسے کریں", "intent": "contact", "group": "contact-0426"}
+{"text": "Where should I submit a business inquiry?", "intent": "contact", "group": "contact-0427"}

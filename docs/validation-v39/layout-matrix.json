@@ -1,0 +1,1379 @@
+[
+  {
+    "width": 1762,
+    "height": 832,
+    "scrollWidth": 1762,
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1762,
+      "height": 83,
+      "top": 0,
+      "right": 1762,
+      "bottom": 83,
+      "left": 0
+    },
+    "hero": {
+      "x": 0,
+      "y": 83,
+      "width": 1762,
+      "height": 749,
+      "top": 83,
+      "right": 1762,
+      "bottom": 832,
+      "left": 0
+    },
+    "title": {
+      "x": 273,
+      "y": 276.84375,
+      "width": 635.796875,
+      "height": 201.046875,
+      "top": 276.84375,
+      "right": 908.796875,
+      "bottom": 477.890625,
+      "left": 273
+    },
+    "toolbar": {
+      "x": 273,
+      "y": 214.046875,
+      "width": 635.796875,
+      "height": 42,
+      "top": 214.046875,
+      "right": 908.796875,
+      "bottom": 256.046875,
+      "left": 273
+    },
+    "actions": {
+      "x": 273,
+      "y": 611.484375,
+      "width": 635.796875,
+      "height": 49,
+      "top": 611.484375,
+      "right": 908.796875,
+      "bottom": 660.484375,
+      "left": 273
+    },
+    "promises": {
+      "x": 273,
+      "y": 682.9375,
+      "width": 635.796875,
+      "height": 18,
+      "top": 682.9375,
+      "right": 908.796875,
+      "bottom": 700.9375,
+      "left": 273
+    },
+    "stage": {
+      "x": 969,
+      "y": 183.203125,
+      "width": 520,
+      "height": 548.578125,
+      "top": 183.203125,
+      "right": 1489,
+      "bottom": 731.78125,
+      "left": 969
+    },
+    "launcher": {
+      "x": 1680,
+      "y": 750,
+      "width": 64,
+      "height": 64,
+      "top": 750,
+      "right": 1744,
+      "bottom": 814,
+      "left": 1680
+    },
+    "page": "home",
+    "errors": [],
+    "viewportFits": true,
+    "contentContained": true
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "scrollWidth": 1366,
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1366,
+      "height": 83,
+      "top": 0,
+      "right": 1366,
+      "bottom": 83,
+      "left": 0
+    },
+    "hero": {
+      "x": 0,
+      "y": 83,
+      "width": 1366,
+      "height": 685,
+      "top": 83,
+      "right": 1366,
+      "bottom": 768,
+      "left": 0
+    },
+    "title": {
+      "x": 75,
+      "y": 264.15625,
+      "width": 642.5,
+      "height": 180.234375,
+      "top": 264.15625,
+      "right": 717.5,
+      "bottom": 444.390625,
+      "left": 75
+    },
+    "toolbar": {
+      "x": 75,
+      "y": 202.96875,
+      "width": 642.5,
+      "height": 42,
+      "top": 202.96875,
+      "right": 717.5,
+      "bottom": 244.96875,
+      "left": 75
+    },
+    "actions": {
+      "x": 75,
+      "y": 560.28125,
+      "width": 642.5,
+      "height": 49,
+      "top": 560.28125,
+      "right": 717.5,
+      "bottom": 609.28125,
+      "left": 75
+    },
+    "promises": {
+      "x": 75,
+      "y": 630.015625,
+      "width": 642.5,
+      "height": 18,
+      "top": 630.015625,
+      "right": 717.5,
+      "bottom": 648.015625,
+      "left": 75
+    },
+    "stage": {
+      "x": 771,
+      "y": 160.703125,
+      "width": 520,
+      "height": 529.59375,
+      "top": 160.703125,
+      "right": 1291,
+      "bottom": 690.296875,
+      "left": 771
+    },
+    "launcher": {
+      "x": 1284,
+      "y": 686,
+      "width": 64,
+      "height": 64,
+      "top": 686,
+      "right": 1348,
+      "bottom": 750,
+      "left": 1284
+    },
+    "page": "home",
+    "errors": [],
+    "viewportFits": true,
+    "contentContained": true
+  },
+  {
+    "width": 1280,
+    "height": 720,
+    "scrollWidth": 1280,
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "height": 83,
+      "top": 0,
+      "right": 1280,
+      "bottom": 83,
+      "left": 0
+    },
+    "hero": {
+      "x": 0,
+      "y": 83,
+      "width": 1280,
+      "height": 637,
+      "top": 83,
+      "right": 1280,
+      "bottom": 720,
+      "left": 0
+    },
+    "title": {
+      "x": 32,
+      "y": 247.15625,
+      "width": 644.15625,
+      "height": 168.9375,
+      "top": 247.15625,
+      "right": 676.15625,
+      "bottom": 416.09375,
+      "left": 32
+    },
+    "toolbar": {
+      "x": 32,
+      "y": 187.15625,
+      "width": 644.15625,
+      "height": 42,
+      "top": 187.15625,
+      "right": 676.15625,
+      "bottom": 229.15625,
+      "left": 32
+    },
+    "actions": {
+      "x": 32,
+      "y": 529.390625,
+      "width": 644.15625,
+      "height": 49,
+      "top": 529.390625,
+      "right": 676.15625,
+      "bottom": 578.390625,
+      "left": 32
+    },
+    "promises": {
+      "x": 32,
+      "y": 597.828125,
+      "width": 644.15625,
+      "height": 18,
+      "top": 597.828125,
+      "right": 676.15625,
+      "bottom": 615.828125,
+      "left": 32
+    },
+    "stage": {
+      "x": 728,
+      "y": 144.765625,
+      "width": 520,
+      "height": 513.453125,
+      "top": 144.765625,
+      "right": 1248,
+      "bottom": 658.21875,
+      "left": 728
+    },
+    "launcher": {
+      "x": 1198,
+      "y": 638,
+      "width": 64,
+      "height": 64,
+      "top": 638,
+      "right": 1262,
+      "bottom": 702,
+      "left": 1198
+    },
+    "page": "home",
+    "errors": [],
+    "viewportFits": true,
+    "contentContained": true
+  },
+  {
+    "width": 1536,
+    "height": 864,
+    "scrollWidth": 1536,
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1536,
+      "height": 83,
+      "top": 0,
+      "right": 1536,
+      "bottom": 83,
+      "left": 0
+    },
+    "hero": {
+      "x": 0,
+      "y": 83,
+      "width": 1536,
+      "height": 781,
+      "top": 83,
+      "right": 1536,
+      "bottom": 864,
+      "left": 0
+    },
+    "title": {
+      "x": 160,
+      "y": 293.671875,
+      "width": 639.234375,
+      "height": 202.6875,
+      "top": 293.671875,
+      "right": 799.234375,
+      "bottom": 496.359375,
+      "left": 160
+    },
+    "toolbar": {
+      "x": 160,
+      "y": 230.078125,
+      "width": 639.234375,
+      "height": 42,
+      "top": 230.078125,
+      "right": 799.234375,
+      "bottom": 272.078125,
+      "left": 160
+    },
+    "actions": {
+      "x": 160,
+      "y": 626.578125,
+      "width": 639.234375,
+      "height": 49,
+      "top": 626.578125,
+      "right": 799.234375,
+      "bottom": 675.578125,
+      "left": 160
+    },
+    "promises": {
+      "x": 160,
+      "y": 698.890625,
+      "width": 639.234375,
+      "height": 18,
+      "top": 698.890625,
+      "right": 799.234375,
+      "bottom": 716.890625,
+      "left": 160
+    },
+    "stage": {
+      "x": 856,
+      "y": 195.046875,
+      "width": 520,
+      "height": 556.890625,
+      "top": 195.046875,
+      "right": 1376,
+      "bottom": 751.9375,
+      "left": 856
+    },
+    "launcher": {
+      "x": 1454,
+      "y": 782,
+      "width": 64,
+      "height": 64,
+      "top": 782,
+      "right": 1518,
+      "bottom": 846,
+      "left": 1454
+    },
+    "page": "home",
+    "errors": [],
+    "viewportFits": true,
+    "contentContained": true
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "scrollWidth": 1920,
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1920,
+      "height": 83,
+      "top": 0,
+      "right": 1920,
+      "bottom": 83,
+      "left": 0
+    },
+    "hero": {
+      "x": 0,
+      "y": 83,
+      "width": 1920,
+      "height": 997,
+      "top": 83,
+      "right": 1920,
+      "bottom": 1080,
+      "left": 0
+    },
+    "title": {
+      "x": 352,
+      "y": 340.203125,
+      "width": 635.796875,
+      "height": 312,
+      "top": 340.203125,
+      "right": 987.796875,
+      "bottom": 652.203125,
+      "left": 352
+    },
+    "toolbar": {
+      "x": 352,
+      "y": 271.203125,
+      "width": 635.796875,
+      "height": 42,
+      "top": 271.203125,
+      "right": 987.796875,
+      "bottom": 313.203125,
+      "left": 352
+    },
+    "actions": {
+      "x": 352,
+      "y": 796.796875,
+      "width": 635.796875,
+      "height": 49,
+      "top": 796.796875,
+      "right": 987.796875,
+      "bottom": 845.796875,
+      "left": 352
+    },
+    "promises": {
+      "x": 352,
+      "y": 873.796875,
+      "width": 635.796875,
+      "height": 18,
+      "top": 873.796875,
+      "right": 987.796875,
+      "bottom": 891.796875,
+      "left": 352
+    },
+    "stage": {
+      "x": 1048,
+      "y": 274.96875,
+      "width": 520,
+      "height": 613.0625,
+      "top": 274.96875,
+      "right": 1568,
+      "bottom": 888.03125,
+      "left": 1048
+    },
+    "launcher": {
+      "x": 1838,
+      "y": 998,
+      "width": 64,
+      "height": 64,
+      "top": 998,
+      "right": 1902,
+      "bottom": 1062,
+      "left": 1838
+    },
+    "page": "home",
+    "errors": [],
+    "viewportFits": true,
+    "contentContained": true
+  },
+  {
+    "width": 1024,
+    "height": 768,
+    "scrollWidth": 1024,
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1024,
+      "height": 83,
+      "top": 0,
+      "right": 1024,
+      "bottom": 83,
+      "left": 0
+    },
+    "hero": {
+      "x": 0,
+      "y": 83,
+      "width": 1024,
+      "height": 685,
+      "top": 83,
+      "right": 1024,
+      "bottom": 768,
+      "left": 0
+    },
+    "title": {
+      "x": 32,
+      "y": 286.703125,
+      "width": 508.28125,
+      "height": 135.140625,
+      "top": 286.703125,
+      "right": 540.28125,
+      "bottom": 421.84375,
+      "left": 32
+    },
+    "toolbar": {
+      "x": 32,
+      "y": 225.515625,
+      "width": 508.28125,
+      "height": 42,
+      "top": 225.515625,
+      "right": 540.28125,
+      "bottom": 267.515625,
+      "left": 32
+    },
+    "actions": {
+      "x": 32,
+      "y": 537.734375,
+      "width": 508.28125,
+      "height": 49,
+      "top": 537.734375,
+      "right": 540.28125,
+      "bottom": 586.734375,
+      "left": 32
+    },
+    "promises": {
+      "x": 32,
+      "y": 607.46875,
+      "width": 508.28125,
+      "height": 18,
+      "top": 607.46875,
+      "right": 540.28125,
+      "bottom": 625.46875,
+      "left": 32
+    },
+    "stage": {
+      "x": 576.109375,
+      "y": 167.0625,
+      "width": 415.890625,
+      "height": 516.875,
+      "top": 167.0625,
+      "right": 992,
+      "bottom": 683.9375,
+      "left": 576.109375
+    },
+    "launcher": {
+      "x": 942,
+      "y": 686,
+      "width": 64,
+      "height": 64,
+      "top": 686,
+      "right": 1006,
+      "bottom": 750,
+      "left": 942
+    },
+    "page": "home",
+    "errors": [],
+    "viewportFits": true,
+    "contentContained": true
+  },
+  {
+    "width": 820,
+    "height": 1180,
+    "scrollWidth": 820,
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 820,
+      "height": 83,
+      "top": 0,
+      "right": 820,
+      "bottom": 83,
+      "left": 0
+    },
+    "hero": {
+      "x": 0,
+      "y": 83,
+      "width": 820,
+      "height": 1097,
+      "top": 83,
+      "right": 820,
+      "bottom": 1180,
+      "left": 0
+    },
+    "title": {
+      "x": 20,
+      "y": 512.296875,
+      "width": 780,
+      "height": 107.78125,
+      "top": 512.296875,
+      "right": 800,
+      "bottom": 620.078125,
+      "left": 20
+    },
+    "toolbar": {
+      "x": 20,
+      "y": 442.296875,
+      "width": 780,
+      "height": 42,
+      "top": 442.296875,
+      "right": 800,
+      "bottom": 484.296875,
+      "left": 20
+    },
+    "actions": {
+      "x": 20,
+      "y": 725.703125,
+      "width": 780,
+      "height": 49,
+      "top": 725.703125,
+      "right": 800,
+      "bottom": 774.703125,
+      "left": 20
+    },
+    "promises": {
+      "x": 20,
+      "y": 802.703125,
+      "width": 780,
+      "height": 18,
+      "top": 802.703125,
+      "right": 800,
+      "bottom": 820.703125,
+      "left": 20
+    },
+    "stage": null,
+    "launcher": {
+      "x": 738,
+      "y": 1098,
+      "width": 64,
+      "height": 64,
+      "top": 1098,
+      "right": 802,
+      "bottom": 1162,
+      "left": 738
+    },
+    "page": "home",
+    "errors": [],
+    "viewportFits": true,
+    "contentContained": true
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 390,
+      "height": 83,
+      "top": 0,
+      "right": 390,
+      "bottom": 83,
+      "left": 0
+    },
+    "hero": {
+      "x": 0,
+      "y": 83,
+      "width": 390,
+      "height": 761,
+      "top": 83,
+      "right": 390,
+      "bottom": 844,
+      "left": 0
+    },
+    "title": {
+      "x": 20,
+      "y": 316.546875,
+      "width": 350,
+      "height": 113.671875,
+      "top": 316.546875,
+      "right": 370,
+      "bottom": 430.21875,
+      "left": 20
+    },
+    "toolbar": {
+      "x": 20,
+      "y": 261.40625,
+      "width": 350,
+      "height": 35.140625,
+      "top": 261.40625,
+      "right": 370,
+      "bottom": 296.546875,
+      "left": 20
+    },
+    "actions": {
+      "x": 20,
+      "y": 560.59375,
+      "width": 350,
+      "height": 44,
+      "top": 560.59375,
+      "right": 370,
+      "bottom": 604.59375,
+      "left": 20
+    },
+    "promises": {
+      "x": 20,
+      "y": 624.59375,
+      "width": 350,
+      "height": 41,
+      "top": 624.59375,
+      "right": 370,
+      "bottom": 665.59375,
+      "left": 20
+    },
+    "stage": null,
+    "launcher": {
+      "x": 318,
+      "y": 772,
+      "width": 58,
+      "height": 58,
+      "top": 772,
+      "right": 376,
+      "bottom": 830,
+      "left": 318
+    },
+    "page": "home",
+    "errors": [],
+    "viewportFits": true,
+    "contentContained": true
+  },
+  {
+    "width": 375,
+    "height": 812,
+    "scrollWidth": 375,
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 375,
+      "height": 83,
+      "top": 0,
+      "right": 375,
+      "bottom": 83,
+      "left": 0
+    },
+    "hero": {
+      "x": 0,
+      "y": 83,
+      "width": 375,
+      "height": 729,
+      "top": 83,
+      "right": 375,
+      "bottom": 812,
+      "left": 0
+    },
+    "title": {
+      "x": 20,
+      "y": 302.71875,
+      "width": 335,
+      "height": 109.3125,
+      "top": 302.71875,
+      "right": 355,
+      "bottom": 412.03125,
+      "left": 20
+    },
+    "toolbar": {
+      "x": 20,
+      "y": 247.578125,
+      "width": 335,
+      "height": 35.140625,
+      "top": 247.578125,
+      "right": 355,
+      "bottom": 282.71875,
+      "left": 20
+    },
+    "actions": {
+      "x": 20,
+      "y": 542.40625,
+      "width": 335,
+      "height": 44,
+      "top": 542.40625,
+      "right": 355,
+      "bottom": 586.40625,
+      "left": 20
+    },
+    "promises": {
+      "x": 20,
+      "y": 606.40625,
+      "width": 335,
+      "height": 41,
+      "top": 606.40625,
+      "right": 355,
+      "bottom": 647.40625,
+      "left": 20
+    },
+    "stage": null,
+    "launcher": {
+      "x": 303,
+      "y": 740,
+      "width": 58,
+      "height": 58,
+      "top": 740,
+      "right": 361,
+      "bottom": 798,
+      "left": 303
+    },
+    "page": "home",
+    "errors": [],
+    "viewportFits": true,
+    "contentContained": true
+  },
+  {
+    "width": 360,
+    "height": 640,
+    "scrollWidth": 360,
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 83,
+      "top": 0,
+      "right": 360,
+      "bottom": 83,
+      "left": 0
+    },
+    "hero": {
+      "x": 0,
+      "y": 83,
+      "width": 360,
+      "height": 557,
+      "top": 83,
+      "right": 360,
+      "bottom": 640,
+      "left": 0
+    },
+    "title": {
+      "x": 20,
+      "y": 218.90625,
+      "width": 320,
+      "height": 104.953125,
+      "top": 218.90625,
+      "right": 340,
+      "bottom": 323.859375,
+      "left": 20
+    },
+    "toolbar": {
+      "x": 20,
+      "y": 163.765625,
+      "width": 320,
+      "height": 35.140625,
+      "top": 163.765625,
+      "right": 340,
+      "bottom": 198.90625,
+      "left": 20
+    },
+    "actions": {
+      "x": 20,
+      "y": 454.234375,
+      "width": 320,
+      "height": 44,
+      "top": 454.234375,
+      "right": 340,
+      "bottom": 498.234375,
+      "left": 20
+    },
+    "promises": {
+      "x": 20,
+      "y": 518.234375,
+      "width": 320,
+      "height": 41,
+      "top": 518.234375,
+      "right": 340,
+      "bottom": 559.234375,
+      "left": 20
+    },
+    "stage": null,
+    "launcher": {
+      "x": 288,
+      "y": 568,
+      "width": 58,
+      "height": 58,
+      "top": 568,
+      "right": 346,
+      "bottom": 626,
+      "left": 288
+    },
+    "page": "home",
+    "errors": [],
+    "viewportFits": true,
+    "contentContained": true
+  },
+  {
+    "width": 320,
+    "height": 568,
+    "scrollWidth": 320,
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 83,
+      "top": 0,
+      "right": 320,
+      "bottom": 83,
+      "left": 0
+    },
+    "hero": {
+      "x": 0,
+      "y": 83,
+      "width": 320,
+      "height": 509.390625,
+      "top": 83,
+      "right": 320,
+      "bottom": 592.390625,
+      "left": 0
+    },
+    "title": {
+      "x": 20,
+      "y": 160.140625,
+      "width": 280,
+      "height": 138.1875,
+      "top": 160.140625,
+      "right": 300,
+      "bottom": 298.328125,
+      "left": 20
+    },
+    "toolbar": {
+      "x": 20,
+      "y": 105,
+      "width": 280,
+      "height": 35.140625,
+      "top": 105,
+      "right": 300,
+      "bottom": 140.140625,
+      "left": 20
+    },
+    "actions": {
+      "x": 20,
+      "y": 451.796875,
+      "width": 280,
+      "height": 57.59375,
+      "top": 451.796875,
+      "right": 300,
+      "bottom": 509.390625,
+      "left": 20
+    },
+    "promises": {
+      "x": 20,
+      "y": 529.390625,
+      "width": 280,
+      "height": 41,
+      "top": 529.390625,
+      "right": 300,
+      "bottom": 570.390625,
+      "left": 20
+    },
+    "stage": null,
+    "launcher": {
+      "x": 248,
+      "y": 496,
+      "width": 58,
+      "height": 58,
+      "top": 496,
+      "right": 306,
+      "bottom": 554,
+      "left": 248
+    },
+    "page": "home",
+    "errors": [],
+    "viewportFits": false,
+    "contentContained": true
+  },
+  {
+    "width": 844,
+    "height": 390,
+    "scrollWidth": 844,
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 844,
+      "height": 83,
+      "top": 0,
+      "right": 844,
+      "bottom": 83,
+      "left": 0
+    },
+    "hero": {
+      "x": 0,
+      "y": 83,
+      "width": 844,
+      "height": 338.625,
+      "top": 83,
+      "right": 844,
+      "bottom": 421.625,
+      "left": 0
+    },
+    "title": {
+      "x": 20,
+      "y": 159,
+      "width": 780,
+      "height": 78,
+      "top": 159,
+      "right": 800,
+      "bottom": 237,
+      "left": 20
+    },
+    "toolbar": {
+      "x": 20,
+      "y": 99,
+      "width": 780,
+      "height": 42,
+      "top": 99,
+      "right": 800,
+      "bottom": 141,
+      "left": 20
+    },
+    "actions": {
+      "x": 20,
+      "y": 320.625,
+      "width": 780,
+      "height": 49,
+      "top": 320.625,
+      "right": 800,
+      "bottom": 369.625,
+      "left": 20
+    },
+    "promises": {
+      "x": 20,
+      "y": 387.625,
+      "width": 780,
+      "height": 18,
+      "top": 387.625,
+      "right": 800,
+      "bottom": 405.625,
+      "left": 20
+    },
+    "stage": null,
+    "launcher": {
+      "x": 762,
+      "y": 308,
+      "width": 64,
+      "height": 64,
+      "top": 308,
+      "right": 826,
+      "bottom": 372,
+      "left": 762
+    },
+    "page": "home",
+    "errors": [],
+    "viewportFits": false,
+    "contentContained": true
+  },
+  {
+    "width": 1366,
+    "height": 600,
+    "scrollWidth": 1366,
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 1366,
+      "height": 83,
+      "top": 0,
+      "right": 1366,
+      "bottom": 83,
+      "left": 0
+    },
+    "hero": {
+      "x": 0,
+      "y": 83,
+      "width": 1366,
+      "height": 517,
+      "top": 83,
+      "right": 1366,
+      "bottom": 600,
+      "left": 0
+    },
+    "title": {
+      "x": 75,
+      "y": 247.8125,
+      "width": 642.5,
+      "height": 86.46875,
+      "top": 247.8125,
+      "right": 717.5,
+      "bottom": 334.28125,
+      "left": 75
+    },
+    "toolbar": {
+      "x": 75,
+      "y": 187.8125,
+      "width": 642.5,
+      "height": 42,
+      "top": 187.8125,
+      "right": 717.5,
+      "bottom": 229.8125,
+      "left": 75
+    },
+    "actions": {
+      "x": 75,
+      "y": 411.65625,
+      "width": 642.5,
+      "height": 49,
+      "top": 411.65625,
+      "right": 717.5,
+      "bottom": 460.65625,
+      "left": 75
+    },
+    "promises": {
+      "x": 75,
+      "y": 478.65625,
+      "width": 642.5,
+      "height": 16.5,
+      "top": 478.65625,
+      "right": 717.5,
+      "bottom": 495.15625,
+      "left": 75
+    },
+    "stage": {
+      "x": 771,
+      "y": 110.53125,
+      "width": 520,
+      "height": 461.921875,
+      "top": 110.53125,
+      "right": 1291,
+      "bottom": 572.453125,
+      "left": 771
+    },
+    "launcher": {
+      "x": 1284,
+      "y": 518,
+      "width": 64,
+      "height": 64,
+      "top": 518,
+      "right": 1348,
+      "bottom": 582,
+      "left": 1284
+    },
+    "page": "home",
+    "errors": [],
+    "viewportFits": true,
+    "contentContained": true
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "scrollWidth": 1366,
+    "bannerGap": {
+      "horizontal": 18,
+      "vertical": -30.90625
+    },
+    "videoCount": 8,
+    "mediaSources": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "page": "services",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "bannerGap": {
+      "horizontal": 16,
+      "vertical": -30.90625
+    },
+    "videoCount": 8,
+    "mediaSources": [
+      "https://videos.pexels.com/video-files/1350205/1350205-hd_1920_1080_30fps.mp4",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "page": "services",
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "scrollWidth": 1366,
+    "bannerGap": {
+      "horizontal": 18,
+      "vertical": -30.90625
+    },
+    "videoCount": 0,
+    "mediaSources": [],
+    "page": "about",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "bannerGap": {
+      "horizontal": 16,
+      "vertical": -30.90625
+    },
+    "videoCount": 0,
+    "mediaSources": [],
+    "page": "about",
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "scrollWidth": 1366,
+    "bannerGap": {
+      "horizontal": 18,
+      "vertical": -30.90625
+    },
+    "videoCount": 0,
+    "mediaSources": [],
+    "page": "projects",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "bannerGap": {
+      "horizontal": 16,
+      "vertical": -30.90625
+    },
+    "videoCount": 0,
+    "mediaSources": [],
+    "page": "projects",
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "scrollWidth": 1366,
+    "bannerGap": {
+      "horizontal": 18,
+      "vertical": -30.90625
+    },
+    "videoCount": 0,
+    "mediaSources": [],
+    "page": "team",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "bannerGap": {
+      "horizontal": 16,
+      "vertical": -30.90625
+    },
+    "videoCount": 0,
+    "mediaSources": [],
+    "page": "team",
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "scrollWidth": 1366,
+    "bannerGap": null,
+    "videoCount": 0,
+    "mediaSources": [],
+    "page": "review",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "bannerGap": null,
+    "videoCount": 0,
+    "mediaSources": [],
+    "page": "review",
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "scrollWidth": 1366,
+    "bannerGap": null,
+    "videoCount": 0,
+    "mediaSources": [],
+    "page": "contact",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "bannerGap": null,
+    "videoCount": 0,
+    "mediaSources": [],
+    "page": "contact",
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "scrollWidth": 1366,
+    "bannerGap": {
+      "horizontal": 18,
+      "vertical": -30.90625
+    },
+    "videoCount": 0,
+    "mediaSources": [],
+    "page": "blog",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "bannerGap": {
+      "horizontal": 16,
+      "vertical": -30.90625
+    },
+    "videoCount": 0,
+    "mediaSources": [],
+    "page": "blog",
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "scrollWidth": 1366,
+    "bannerGap": null,
+    "videoCount": 0,
+    "mediaSources": [],
+    "page": "service-detail",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "bannerGap": null,
+    "videoCount": 0,
+    "mediaSources": [],
+    "page": "service-detail",
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "scrollWidth": 1366,
+    "bannerGap": null,
+    "videoCount": 0,
+    "mediaSources": [],
+    "page": "project-detail",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "bannerGap": null,
+    "videoCount": 0,
+    "mediaSources": [],
+    "page": "project-detail",
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "scrollWidth": 1366,
+    "bannerGap": null,
+    "videoCount": 0,
+    "mediaSources": [],
+    "page": "blog-detail",
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "bannerGap": null,
+    "videoCount": 0,
+    "mediaSources": [],
+    "page": "blog-detail",
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "scrollWidth": 1366,
+    "hero": {
+      "x": 0,
+      "y": 83,
+      "width": 1366,
+      "height": 783.8125,
+      "top": 83,
+      "right": 1366,
+      "bottom": 866.8125,
+      "left": 0
+    },
+    "actions": {
+      "x": 75,
+      "y": 759.890625,
+      "width": 642.5,
+      "height": 49,
+      "top": 759.890625,
+      "right": 717.5,
+      "bottom": 808.890625,
+      "left": 75
+    },
+    "page": "home-long-custom-copy",
+    "errors": []
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "previousApiSha256": "f9dc9009ca7eefc0ac954e14b9ef1aa2fccc8bf9e0561b184ee92c60be44ca4d",
+  "currentApiSha256": "59d35031a452299abd7064f0e8160570825a2121732b743bec0c664f605a4416",
+  "bytes": 9436745,
+  "onlyArchiveRuntimeChanges": [
+    "backend/scripts/sales-agent-preflight.js",
+    "backend/services/deploymentReadiness.js"
+  ],
+  "frontendArchiveUnchanged": true
+}

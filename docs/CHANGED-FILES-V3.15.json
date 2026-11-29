@@ -1,0 +1,172 @@
+{
+  "baseline_zip": "CoffeeCODEHub-V3.14-AI-Reliability-Service-Videos(1).zip",
+  "version": "3.15.0",
+  "frontend_unchanged_files": 206,
+  "changed": [
+    {
+      "path": ".gitignore",
+      "before": "f3939b46169a2eac540b00870e41d623e8491345235c9b97b907d3ff0858b155",
+      "after": "0ca51e45316a591230e9e57501a2aac401f59e264da9b90be8a833e7a9c7934c"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "before": "a6c01adb5be128326fb2dba34437aebb3a4b6c2c2003e97c9a3f3fb337681488",
+      "after": "15cd2ea1e861658fa493708eeab224867c6e7a566edd4f5dc0e97ad9b18605b0"
+    },
+    {
+      "path": "README.md",
+      "before": "470fcb7df997b25715646c848a5a3e6ae9971f730fbcec62234be58b8e682fd4",
+      "after": "1a1c5074900ef0bce6c064db7bc3c1c04cef53db387e057535972a46fe105ba5"
+    },
+    {
+      "path": "backend/.env.example",
+      "before": "8ab1f053967346bb3a690a88a1938c7ae6d0faf8ab192fbcb46a9d76cec35078",
+      "after": "82200575cf92a816def15b870d29a587b275bcc215b4d9c08bf7fb8639996263"
+    },
+    {
+      "path": "backend/package-lock.json",
+      "before": "871a6d25ae6cdc022565256aaf84c66902a0225513af8f2b0f278f48628b79ed",
+      "after": "2c47bc49a6f13aebeb43ab7d2f77f9e858b6396a48e138ef4d493dcba067ad4a"
+    },
+    {
+      "path": "backend/package.json",
+      "before": "98ec431deb846df5fa6ae18b537dfd16949b14e5c37d61c40164a427a7fd70b1",
+      "after": "365522cfb237205c72e29a77c484213756250514b48b8e9b1c17a9a4c73af5fe"
+    },
+    {
+      "path": "backend/routes/supportRoutes.js",
+      "before": "6613264342c5204133efc4e6b93a2a2e2e64d25407fd030c49c3d6aca815c3a7",
+      "after": "63e7a4f3d27a1bfc5b11e0d272a70a9d78d199376d0d1968d2d342b751872663"
+    },
+    {
+      "path": "backend/scripts/ai-doctor.js",
+      "before": "64eea2a36ded13dfa96df9ecb068c9403d9a925fc6b1787491aa63becc5c24b4",
+      "after": "f36f693f0e42207464f7c1bd49a1584b2df50d5b243f3267b12908bb4edbb933"
+    },
+    {
+      "path": "backend/scripts/build-knowledge.js",
+      "before": "54ffb98fdea4cfc3a8e23bd86eafe7555dc5b0d0a38cbabe5b3a266f50f2ad42",
+      "after": "3cb3589428028ea1441b935c90c46d7dac8c7733e329f4e4c4485fca5ac78ab3"
+    },
+    {
+      "path": "backend/services/claudeSupport.js",
+      "before": "3ea45f5a490900ef959bc8f0c7eab9c67fcbce14678eb501df56bb715fe2da29",
+      "after": "95ef6e9e01e1680de77f2f6ad338b6204fd5c9e6167df1c3ba429ac6724820df"
+    },
+    {
+      "path": "backend/services/supportKnowledge.js",
+      "before": "969c4ffac21fa3fde03aa20ba3cf257a55c5f4f4d1e79e099faa2a9751bd1f98",
+      "after": "865236bc91ffc96034c38d3c68c53d10670a00b9c795566a02865a053ec7b0ed"
+    },
+    {
+      "path": "backend/services/supportModel.js",
+      "before": "ed7193eeb89388320aec69b8f014f49428de282ac03aeaf00df807ab5246cfbd",
+      "after": "85d2240266aa37b2e69a9dc367b81985b89f5597a99d2c20638c4d23d3a62b52"
+    },
+    {
+      "path": "backend/services/supportReplyQueue.js",
+      "before": "f35c17753cfcf1dae2fbec3330484e04d5d27e015f723b59961465593a0228a9",
+      "after": "66b1c4ccb30f8ffde9b8060a9a1c741bf3a1efb4ff40ca9dab69cfa53123aa95"
+    },
+    {
+      "path": "knowledge/website.json",
+      "before": "7cd4ac4afcaaac17589266994fd95bf8f00151ee90ef0d12684f493c4311ce97",
+      "after": "b4fbde59ca19558a024ff02174eb0e0091607fb925bd86c83a2ae0403a852a9c"
+    },
+    {
+      "path": "package.json",
+      "before": "37bc950be01c9909eb28f6e9222a233eb98eef532967ea17dbac0c8076cf49b3",
+      "after": "5836531f8c90588c7c9182391b4ca8c57d2448a9b1a3be1c1c0a06901073273b"
+    }
+  ],
+  "added": [
+    {
+      "path": "training/finetune_llm.py",
+      "sha256": "c302c688be9377f30f70ec8b27040e2ae8b487752d0b51d07d63ea0f132ac094"
+    },
+    {
+      "path": "training/train_dialogue_intent.py",
+      "sha256": "121b9b0398939f2c0249fa9d58e2971fb6217a53bc3d24b7ea9bc926eddfce32"
+    },
+    {
+      "path": "training/dialogue-intent-evaluation.json",
+      "sha256": "0126886afa24563f49377001e6b071bfe88176ba4d998789b8dcf7395e2bf426"
+    },
+    {
+      "path": "knowledge/conversation-guide.json",
+      "sha256": "8a9105aca9809ecfaa15538786d2ee2b227f82705b0e826d048e03f1fa90e5a3"
+    },
+    {
+      "path": "docs/V3.15-AI-REPORT.md",
+      "sha256": "b78033fa34963cb59b6f724d2b9876ea0d92cc3c969813c4084a0763a7e8f6b4"
+    },
+    {
+      "path": "docs/UI-PRESERVATION-V3.15.json",
+      "sha256": "d0865191a33502d25fb85e32bc5ca411fc092105f57805ef9e501242fe2a955a"
+    },
+    {
+      "path": "docs/validation-v315/syntax-check.json",
+      "sha256": "f2358d9f3f79df69be545761c5b366c15fd741c0c6b2f14add753c242dd0c46c"
+    },
+    {
+      "path": "docs/validation-v315/final-tests.log",
+      "sha256": "6941ea54d0f596272d3b9e693019b8e553e42efb464d2a947457b3dafabea8b5"
+    },
+    {
+      "path": "docs/validation-v315/llm-training-prerequisites.log",
+      "sha256": "d19a2a84929658c010f34c667d8d5c91fac29f91c1cea8c07a0b8bc3a9674215"
+    },
+    {
+      "path": "docs/validation-v315/offline-conversations.log",
+      "sha256": "c5a7d36bc510acffd2ba3069166bcbde9ee2fc95e50d21c0bb6102b2495cad45"
+    },
+    {
+      "path": "docs/validation-v315/project-check.log",
+      "sha256": "f83784549d4eff1dc7a7687edfca4218ee922e360ff7a111d7a45ea05f88c0f7"
+    },
+    {
+      "path": "docs/validation-v315/next-build.log",
+      "sha256": "e8144eb13ed67823a55ae8a73a3b0891c30489d15f12ae1de3b2db573d7993f7"
+    },
+    {
+      "path": "docs/validation-v315/training.log",
+      "sha256": "a327529802e6cede22b2a865cb19bc8ed0b1738b7ba6c9b7e0266faca6119e5c"
+    },
+    {
+      "path": "backend/models-ai/coffeecodehub-dialogue-intent-v2.json",
+      "sha256": "64aeb16722e459f62fb7ba94534471fd27ab4ab989617afc904a94ca169eabd4"
+    },
+    {
+      "path": "backend/scripts/ai-conversation-test.js",
+      "sha256": "b4dab41e1ef858e3f4e3c40791d05c49f1aff7cc915c5d3fcdb60410f4b9ee34"
+    },
+    {
+      "path": "backend/tests/v315-conversation.test.cjs",
+      "sha256": "200b0238b3ef936caec3fc40d0ea2e9d0274c4f9eb78a3883e219568e872dc97"
+    },
+    {
+      "path": "backend/services/supportDialogue.js",
+      "sha256": "057132a8c6d31652587697a303e48ea6e60fac721f88b6eae7ae02f20eee2c84"
+    },
+    {
+      "path": "backend/services/dialogueIntent.js",
+      "sha256": "cc15366e06a490c5ed8916afa9cbf057ebf6f073def1d03fc3e36f8e7ec70514"
+    },
+    {
+      "path": "backend/services/supportHistory.js",
+      "sha256": "57f5e2367a67c16c97623dbe983ebb0eb9e452816c5af405cda099499dca8b3a"
+    },
+    {
+      "path": "training/data/dialogue-split.json",
+      "sha256": "677f6c6123d57c6351f68b1fe09b23353d88f9f79891d24c9992612377e15eed"
+    },
+    {
+      "path": "training/data/conversation_examples.jsonl",
+      "sha256": "719aa85e7465f39edd646655462fadef13dfd42e3be321f84638dfccad635584"
+    },
+    {
+      "path": "training/data/dialogue_intents.jsonl",
+      "sha256": "befea800ed5170fc2a81df3bed9c92624150f20529e7e93a07800b6051e82c6f"
+    }
+  ]
+}

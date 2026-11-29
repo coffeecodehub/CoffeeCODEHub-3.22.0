@@ -1,0 +1,34 @@
+{
+  "tests": [
+    {
+      "test": "Actual LoopVideo plays a supplied local binary, muted and looping without controls",
+      "pass": true,
+      "observed": {
+        "muted": true,
+        "loop": true,
+        "controls": false,
+        "paused": false,
+        "readyState": 4,
+        "time": 0.451817
+      }
+    },
+    {
+      "test": "Native loop restarts at end of local fixture",
+      "pass": true,
+      "duration": 35.033333
+    },
+    {
+      "test": "Reduced motion pauses video without repeated forcing",
+      "pass": true
+    },
+    {
+      "test": "Restoring normal motion resumes playback",
+      "pass": true
+    },
+    {
+      "test": "Simulated source error shows explicit retry, not a rejected fake preview",
+      "pass": true
+    }
+  ],
+  "scope": "Offline supplied-video fixture only. These tests do not verify remote Pexels video bytes or live CDN playback."
+}

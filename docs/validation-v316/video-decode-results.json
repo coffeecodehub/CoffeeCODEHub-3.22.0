@@ -1,0 +1,167 @@
+[
+  {
+    "asset": "web",
+    "bytes": 40719,
+    "duration": "8.000000",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 960,
+        "height": 540,
+        "pix_fmt": "yuv420p"
+      }
+    ],
+    "distinctSampleFrames": 3
+  },
+  {
+    "asset": "software",
+    "bytes": 30752,
+    "duration": "8.000000",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 960,
+        "height": 540,
+        "pix_fmt": "yuv420p"
+      }
+    ],
+    "distinctSampleFrames": 3
+  },
+  {
+    "asset": "mobile",
+    "bytes": 38089,
+    "duration": "8.000000",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 960,
+        "height": 540,
+        "pix_fmt": "yuv420p"
+      }
+    ],
+    "distinctSampleFrames": 3
+  },
+  {
+    "asset": "design",
+    "bytes": 35631,
+    "duration": "8.000000",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 960,
+        "height": 540,
+        "pix_fmt": "yuv420p"
+      }
+    ],
+    "distinctSampleFrames": 3
+  },
+  {
+    "asset": "wordpress",
+    "bytes": 35562,
+    "duration": "8.000000",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 960,
+        "height": 540,
+        "pix_fmt": "yuv420p"
+      }
+    ],
+    "distinctSampleFrames": 3
+  },
+  {
+    "asset": "commerce",
+    "bytes": 27464,
+    "duration": "8.000000",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 960,
+        "height": 540,
+        "pix_fmt": "yuv420p"
+      }
+    ],
+    "distinctSampleFrames": 3
+  },
+  {
+    "asset": "marketing",
+    "bytes": 26835,
+    "duration": "8.000000",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 960,
+        "height": 540,
+        "pix_fmt": "yuv420p"
+      }
+    ],
+    "distinctSampleFrames": 3
+  },
+  {
+    "asset": "branding",
+    "bytes": 36554,
+    "duration": "8.000000",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 960,
+        "height": 540,
+        "pix_fmt": "yuv420p"
+      }
+    ],
+    "distinctSampleFrames": 3
+  },
+  {
+    "asset": "teamwork",
+    "bytes": 36688,
+    "duration": "8.000000",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 960,
+        "height": 540,
+        "pix_fmt": "yuv420p"
+      }
+    ],
+    "distinctSampleFrames": 3
+  },
+  {
+    "asset": "seo",
+    "bytes": 27379,
+    "duration": "8.000000",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 960,
+        "height": 540,
+        "pix_fmt": "yuv420p"
+      }
+    ],
+    "distinctSampleFrames": 3
+  },
+  {
+    "asset": "video",
+    "bytes": 51065,
+    "duration": "8.000000",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 960,
+        "height": 540,
+        "pix_fmt": "yuv420p"
+      }
+    ],
+    "distinctSampleFrames": 3
+  }
+]

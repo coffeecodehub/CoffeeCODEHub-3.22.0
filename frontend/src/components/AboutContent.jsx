@@ -1,0 +1,10 @@
+import Reveal from './Reveal';
+export default function AboutContent({about={}}){
+ const items=[
+  ['OUR PURPOSE','Practical solutions. Clear business value.',about.mission || 'We help businesses turn a real need into a useful digital experience. Our work connects product thinking, design and development so your website, application or internal tool supports the people who depend on it.'],
+  ['WHAT WE BUILD','From the first page to the full platform.',about.delivery || 'Our services span responsive websites, custom software, mobile applications, e-commerce and UI/UX design. Branding, content and digital marketing can support the same journey, keeping your customer experience consistent across touchpoints.'],
+  ['WORKING TOGETHER','A clear process, not a black box.',about.collaboration || 'We start by defining goals, scope, responsibilities and practical milestones. Reviews and feedback are part of the work, not an afterthought. You understand what is being built, what needs your input and what happens next.'],
+  ['BEYOND LAUNCH','A handover you can work with.',about.support || 'Delivery includes the agreed source files, access details and guidance needed to operate your solution. Maintenance and further improvements are scoped with you, so support expectations remain clear as your requirements evolve.'],
+ ];
+ return <section className="py-16 lg:py-20 bg-[#f7f9fe]"><div className="mx-auto max-w-7xl px-5 lg:px-8"><p className="eyebrow"><span className="eyebrow-dot"/> BUILT AROUND YOUR BUSINESS</p><h2 className="section-heading mt-5 max-w-3xl">A partner from the first idea <span className="gradient-text-ink">to the next step.</span></h2><div className="mt-12 grid md:grid-cols-2 gap-6">{items.map(([label,title,text])=><Reveal key={label}><article className="rounded-3xl border border-[#e5eaf7] p-8 bg-white"><p className="text-xs font-bold tracking-[.17em] text-blue-700">{label}</p><h3 className="mt-5 text-2xl font-black">{title}</h3><p className="mt-4 text-slate-600 leading-8">{text}</p></article></Reveal>)}</div></div></section>;
+}

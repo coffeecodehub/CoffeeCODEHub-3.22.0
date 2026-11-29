@@ -1,0 +1,692 @@
+{
+  "sklearn_version": "1.8.0",
+  "dataset_sha256": "befea800ed5170fc2a81df3bed9c92624150f20529e7e93a07800b6051e82c6f",
+  "model_sha256": "64aeb16722e459f62fb7ba94534471fd27ab4ab989617afc904a94ca169eabd4",
+  "method": "Single fixed stratified 25% holdout, seed 315. Exported model fitted on TRAIN split only; no refit on heldout data.",
+  "limitations": "Synthetic same-domain examples, NOT real visitor accuracy, not LLM evaluation, no claim of fluent or factual generation. Related paraphrases across splits can inflate this estimate.",
+  "total_examples": 428,
+  "training_examples": 321,
+  "heldout_examples": 107,
+  "classes": [
+    "branding",
+    "certificate",
+    "contact",
+    "ecommerce",
+    "general",
+    "human",
+    "marketing",
+    "mobile",
+    "out_of_scope",
+    "portfolio",
+    "pricing",
+    "process",
+    "seo",
+    "software",
+    "uiux",
+    "video",
+    "website",
+    "wordpress"
+  ],
+  "holdout_accuracy": 0.6915887850467289,
+  "holdout_macro_f1": 0.6802853192559075,
+  "per_class": {
+    "branding": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6666666666666666,
+      "support": 3.0
+    },
+    "certificate": {
+      "precision": 0.8571428571428571,
+      "recall": 0.8571428571428571,
+      "f1-score": 0.8571428571428571,
+      "support": 7.0
+    },
+    "contact": {
+      "precision": 0.5,
+      "recall": 0.42857142857142855,
+      "f1-score": 0.46153846153846156,
+      "support": 7.0
+    },
+    "ecommerce": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "general": {
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1-score": 0.4,
+      "support": 8.0
+    },
+    "human": {
+      "precision": 0.8571428571428571,
+      "recall": 0.8571428571428571,
+      "f1-score": 0.8571428571428571,
+      "support": 7.0
+    },
+    "marketing": {
+      "precision": 0.7,
+      "recall": 1.0,
+      "f1-score": 0.8235294117647058,
+      "support": 7.0
+    },
+    "mobile": {
+      "precision": 0.8571428571428571,
+      "recall": 0.75,
+      "f1-score": 0.8,
+      "support": 8.0
+    },
+    "out_of_scope": {
+      "precision": 0.3333333333333333,
+      "recall": 0.25,
+      "f1-score": 0.2857142857142857,
+      "support": 4.0
+    },
+    "portfolio": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.6666666666666666,
+      "support": 3.0
+    },
+    "pricing": {
+      "precision": 0.5,
+      "recall": 0.42857142857142855,
+      "f1-score": 0.46153846153846156,
+      "support": 7.0
+    },
+    "process": {
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.5,
+      "support": 3.0
+    },
+    "seo": {
+      "precision": 0.8,
+      "recall": 0.5714285714285714,
+      "f1-score": 0.6666666666666666,
+      "support": 7.0
+    },
+    "software": {
+      "precision": 0.7777777777777778,
+      "recall": 1.0,
+      "f1-score": 0.875,
+      "support": 7.0
+    },
+    "uiux": {
+      "precision": 0.7777777777777778,
+      "recall": 0.875,
+      "f1-score": 0.8235294117647058,
+      "support": 8.0
+    },
+    "video": {
+      "precision": 1.0,
+      "recall": 0.7142857142857143,
+      "f1-score": 0.8333333333333334,
+      "support": 7.0
+    },
+    "website": {
+      "precision": 0.6,
+      "recall": 0.75,
+      "f1-score": 0.6666666666666666,
+      "support": 8.0
+    },
+    "wordpress": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 3.0
+    },
+    "accuracy": 0.6915887850467289,
+    "macro avg": {
+      "precision": 0.7348324514991181,
+      "recall": 0.6656746031746031,
+      "f1-score": 0.6802853192559075,
+      "support": 107.0
+    },
+    "weighted avg": {
+      "precision": 0.717979528259902,
+      "recall": 0.6915887850467289,
+      "f1-score": 0.6898660758336405,
+      "support": 107.0
+    }
+  },
+  "predictions": [
+    {
+      "text": "I want to speak with your manager",
+      "expected": "human",
+      "predicted": "human"
+    },
+    {
+      "text": "Cricket match kisne jeeta",
+      "expected": "out_of_scope",
+      "predicted": "out_of_scope"
+    },
+    {
+      "text": "What information should I prepare?",
+      "expected": "process",
+      "predicted": "contact"
+    },
+    {
+      "text": "Staff ka dashboard chahiye",
+      "expected": "software",
+      "predicted": "software"
+    },
+    {
+      "text": "السلام علیکم",
+      "expected": "general",
+      "predicted": "portfolio"
+    },
+    {
+      "text": "Meri website redesign krni hai",
+      "expected": "website",
+      "predicted": "website"
+    },
+    {
+      "text": "فون نمبر کیا ہے؟",
+      "expected": "contact",
+      "predicted": "pricing"
+    },
+    {
+      "text": "Run a lead campaign",
+      "expected": "marketing",
+      "predicted": "marketing"
+    },
+    {
+      "text": "I need a restaurant mobile app",
+      "expected": "mobile",
+      "predicted": "mobile"
+    },
+    {
+      "text": "UX audit and user flow review",
+      "expected": "uiux",
+      "predicted": "uiux"
+    },
+    {
+      "text": "What are your monthly fees?",
+      "expected": "pricing",
+      "predicted": "pricing"
+    },
+    {
+      "text": "ڈیزائن اور فگما کی سہولت ہے؟",
+      "expected": "uiux",
+      "predicted": "uiux"
+    },
+    {
+      "text": "ٹیم کے کسی فرد سے رابطہ کرائیں",
+      "expected": "human",
+      "predicted": "contact"
+    },
+    {
+      "text": "Dashboard aur database ka kam",
+      "expected": "software",
+      "predicted": "software"
+    },
+    {
+      "text": "Marketing se clients kese milen gay?",
+      "expected": "marketing",
+      "predicted": "marketing"
+    },
+    {
+      "text": "Are there internships?",
+      "expected": "certificate",
+      "predicted": "general"
+    },
+    {
+      "text": "How do you build a delivery app?",
+      "expected": "mobile",
+      "predicted": "mobile"
+    },
+    {
+      "text": "Build an online store with a cart",
+      "expected": "ecommerce",
+      "predicted": "ecommerce"
+    },
+    {
+      "text": "Social media ki post banana",
+      "expected": "marketing",
+      "predicted": "marketing"
+    },
+    {
+      "text": "Aapka pichla kaam kahan dekhon",
+      "expected": "portfolio",
+      "predicted": "certificate"
+    },
+    {
+      "text": "Human takeover requested",
+      "expected": "human",
+      "predicted": "human"
+    },
+    {
+      "text": "Mujhe flutter mobile app chahiye",
+      "expected": "mobile",
+      "predicted": "mobile"
+    },
+    {
+      "text": "I want to sell clothing online",
+      "expected": "ecommerce",
+      "predicted": "general"
+    },
+    {
+      "text": "Can you develop mobile screens?",
+      "expected": "mobile",
+      "predicted": "uiux"
+    },
+    {
+      "text": "Figma ka design banwana hai",
+      "expected": "uiux",
+      "predicted": "uiux"
+    },
+    {
+      "text": "Promo clip me effects laganay hain",
+      "expected": "video",
+      "predicted": "video"
+    },
+    {
+      "text": "I want a new company website",
+      "expected": "website",
+      "predicted": "website"
+    },
+    {
+      "text": "ویب ڈویلپمنٹ کی سہولت ہے؟",
+      "expected": "website",
+      "predicted": "out_of_scope"
+    },
+    {
+      "text": "Brand ki identity banwani hai",
+      "expected": "branding",
+      "predicted": "branding"
+    },
+    {
+      "text": "Can you design a new dashboard interface?",
+      "expected": "uiux",
+      "predicted": "uiux"
+    },
+    {
+      "text": "برانڈ کی شناخت بنوانی ہے",
+      "expected": "branding",
+      "predicted": "mobile"
+    },
+    {
+      "text": "طب کی تشخیص چاہیے",
+      "expected": "out_of_scope",
+      "predicted": "marketing"
+    },
+    {
+      "text": "گوگل پر رینکنگ کیسے آئے گی؟",
+      "expected": "seo",
+      "predicted": "seo"
+    },
+    {
+      "text": "Show your portfolio",
+      "expected": "portfolio",
+      "predicted": "portfolio"
+    },
+    {
+      "text": "Explain the workflow from idea to launch",
+      "expected": "process",
+      "predicted": "out_of_scope"
+    },
+    {
+      "text": "Figma prototype for my existing website",
+      "expected": "uiux",
+      "predicted": "website"
+    },
+    {
+      "text": "What is your email address?",
+      "expected": "contact",
+      "predicted": "contact"
+    },
+    {
+      "text": "What is GEO optimization?",
+      "expected": "seo",
+      "predicted": "seo"
+    },
+    {
+      "text": "Design our customer journey",
+      "expected": "uiux",
+      "predicted": "uiux"
+    },
+    {
+      "text": "سافٹ ویئر اور ڈیش بورڈ چاہیے",
+      "expected": "software",
+      "predicted": "software"
+    },
+    {
+      "text": "Need React Native development",
+      "expected": "mobile",
+      "predicted": "software"
+    },
+    {
+      "text": "Mujhe social media manager chahiye",
+      "expected": "marketing",
+      "predicted": "marketing"
+    },
+    {
+      "text": "Is the first consultation free?",
+      "expected": "pricing",
+      "predicted": "pricing"
+    },
+    {
+      "text": "What are your rates?",
+      "expected": "pricing",
+      "predicted": "general"
+    },
+    {
+      "text": "ایک ویب سائٹ بنوانی ہے",
+      "expected": "website",
+      "predicted": "website"
+    },
+    {
+      "text": "Can you build our company landing page?",
+      "expected": "website",
+      "predicted": "website"
+    },
+    {
+      "text": "Automate my daily reporting",
+      "expected": "software",
+      "predicted": "software"
+    },
+    {
+      "text": "AI search mein website appear karwani hai",
+      "expected": "seo",
+      "predicted": "seo"
+    },
+    {
+      "text": "Consistent brand direction across our business",
+      "expected": "branding",
+      "predicted": "branding"
+    },
+    {
+      "text": "Mujhe video edit karwani hai",
+      "expected": "video",
+      "predicted": "video"
+    },
+    {
+      "text": "Wordpress ka admin panel chahiye",
+      "expected": "wordpress",
+      "predicted": "wordpress"
+    },
+    {
+      "text": "How can I get my certificate?",
+      "expected": "certificate",
+      "predicted": "certificate"
+    },
+    {
+      "text": "Create a brand video",
+      "expected": "video",
+      "predicted": "branding"
+    },
+    {
+      "text": "How to check my application status?",
+      "expected": "certificate",
+      "predicted": "certificate"
+    },
+    {
+      "text": "Tell me a joke about politics",
+      "expected": "out_of_scope",
+      "predicted": "general"
+    },
+    {
+      "text": "Apne projects dikhao",
+      "expected": "portfolio",
+      "predicted": "portfolio"
+    },
+    {
+      "text": "Please share your price list",
+      "expected": "pricing",
+      "predicted": "pricing"
+    },
+    {
+      "text": "Who am I speaking with?",
+      "expected": "general",
+      "predicted": "human"
+    },
+    {
+      "text": "Reels editing kitne ki hoti hai",
+      "expected": "video",
+      "predicted": "video"
+    },
+    {
+      "text": "Payment gateways for an ecommerce website",
+      "expected": "ecommerce",
+      "predicted": "ecommerce"
+    },
+    {
+      "text": "I need an actual person on chat",
+      "expected": "human",
+      "predicted": "human"
+    },
+    {
+      "text": "Admin disabled my certificate request option",
+      "expected": "certificate",
+      "predicted": "certificate"
+    },
+    {
+      "text": "Need a product walkthrough video",
+      "expected": "video",
+      "predicted": "video"
+    },
+    {
+      "text": "How can I reach you?",
+      "expected": "contact",
+      "predicted": "general"
+    },
+    {
+      "text": "Marketing video banana hai",
+      "expected": "video",
+      "predicted": "marketing"
+    },
+    {
+      "text": "Mujhe team mein apply karna hai",
+      "expected": "certificate",
+      "predicted": "certificate"
+    },
+    {
+      "text": "Mujhe mobile app banwani hai",
+      "expected": "mobile",
+      "predicted": "mobile"
+    },
+    {
+      "text": "Human agent se connect karo",
+      "expected": "human",
+      "predicted": "human"
+    },
+    {
+      "text": "iPhone ki application chahiye",
+      "expected": "mobile",
+      "predicted": "mobile"
+    },
+    {
+      "text": "آپ کو ای میل کیسے کریں",
+      "expected": "contact",
+      "predicted": "general"
+    },
+    {
+      "text": "Hey",
+      "expected": "general",
+      "predicted": "general"
+    },
+    {
+      "text": "Do you make custom business software?",
+      "expected": "software",
+      "predicted": "software"
+    },
+    {
+      "text": "Mujhe professional website banwani hai",
+      "expected": "website",
+      "predicted": "website"
+    },
+    {
+      "text": "My applicant portal recovery link is missing",
+      "expected": "certificate",
+      "predicted": "certificate"
+    },
+    {
+      "text": "Meri purani website redesign karni hai",
+      "expected": "website",
+      "predicted": "website"
+    },
+    {
+      "text": "WordPress vs custom development",
+      "expected": "wordpress",
+      "predicted": "wordpress"
+    },
+    {
+      "text": "I have a question",
+      "expected": "general",
+      "predicted": "pricing"
+    },
+    {
+      "text": "Can you make a sleek app design?",
+      "expected": "uiux",
+      "predicted": "uiux"
+    },
+    {
+      "text": "ہماری کمپنی کی ویب سائٹ بنانی ہے",
+      "expected": "website",
+      "predicted": "software"
+    },
+    {
+      "text": "I need an Elementor landing page",
+      "expected": "wordpress",
+      "predicted": "website"
+    },
+    {
+      "text": "Website kitne mein banegi?",
+      "expected": "pricing",
+      "predicted": "website"
+    },
+    {
+      "text": "Koi staff member online hai?",
+      "expected": "human",
+      "predicted": "human"
+    },
+    {
+      "text": "Thanks so much",
+      "expected": "general",
+      "predicted": "general"
+    },
+    {
+      "text": "App ka user flow improve karo",
+      "expected": "uiux",
+      "predicted": "uiux"
+    },
+    {
+      "text": "Need Facebook and Instagram campaigns",
+      "expected": "marketing",
+      "predicted": "marketing"
+    },
+    {
+      "text": "Share your contact phone number",
+      "expected": "contact",
+      "predicted": "contact"
+    },
+    {
+      "text": "Website ki qeemat kya hogi",
+      "expected": "pricing",
+      "predicted": "website"
+    },
+    {
+      "text": "Marketing performance analytics",
+      "expected": "marketing",
+      "predicted": "marketing"
+    },
+    {
+      "text": "Meri site par traffic search se nahi aa raha",
+      "expected": "seo",
+      "predicted": "seo"
+    },
+    {
+      "text": "Apni company ka number dein",
+      "expected": "contact",
+      "predicted": "contact"
+    },
+    {
+      "text": "Edit my short form reels",
+      "expected": "video",
+      "predicted": "video"
+    },
+    {
+      "text": "Need schema markup and sitemap",
+      "expected": "seo",
+      "predicted": "uiux"
+    },
+    {
+      "text": "Social campaigns for my business",
+      "expected": "marketing",
+      "predicted": "marketing"
+    },
+    {
+      "text": "How do I access the applicant portal?",
+      "expected": "certificate",
+      "predicted": "certificate"
+    },
+    {
+      "text": "What are your SEO services?",
+      "expected": "seo",
+      "predicted": "general"
+    },
+    {
+      "text": "Can you help with structured data?",
+      "expected": "seo",
+      "predicted": "marketing"
+    },
+    {
+      "text": "Kahan office hai?",
+      "expected": "contact",
+      "predicted": "pricing"
+    },
+    {
+      "text": "Android app with authentication",
+      "expected": "mobile",
+      "predicted": "mobile"
+    },
+    {
+      "text": "How are you today?",
+      "expected": "general",
+      "predicted": "general"
+    },
+    {
+      "text": "میں کس اسٹاک میں سرمایہ لگاؤں",
+      "expected": "out_of_scope",
+      "predicted": "general"
+    },
+    {
+      "text": "I want to speak to a human agent",
+      "expected": "human",
+      "predicted": "human"
+    },
+    {
+      "text": "Do you offer a discount?",
+      "expected": "pricing",
+      "predicted": "seo"
+    },
+    {
+      "text": "Need an inventory management system",
+      "expected": "software",
+      "predicted": "software"
+    },
+    {
+      "text": "Business automation ka project hai",
+      "expected": "software",
+      "predicted": "software"
+    },
+    {
+      "text": "Salam",
+      "expected": "general",
+      "predicted": "general"
+    },
+    {
+      "text": "What does CoffeeCODEHub do?",
+      "expected": "general",
+      "predicted": "contact"
+    },
+    {
+      "text": "Aapko start karne ke liye kya chahiye",
+      "expected": "process",
+      "predicted": "process"
+    }
+  ]
+}

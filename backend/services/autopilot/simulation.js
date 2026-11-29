@@ -1,0 +1,28 @@
+'use strict';
+const {createEngine}=require('./engine'),{models,model}=require('./memoryFixture'),p=require('./policy');
+async function fixture(){
+ let clock=new Date('2026-11-11T10:00:00Z');const db=models(),Company=model({},['websiteKey']),sent=[],mail=[],events=new Map();
+ const env={CCH_AUTOPILOT_MODE:'live',CCH_AUTOPILOT_ALLOW_SEND:'true',CCH_DISABLE_OUTBOUND_NOTIFICATIONS:'false',CCH_AUTOPILOT_ENCRYPTION_KEY:'11'.repeat(32),CCH_PUBLIC_API_URL:'https://api.fixture.test',CCH_RESEARCH_ENABLED:'false'};
+ const settings={...p.DEFAULTS,paused:false,policyConfirmed:true,postalAddress:'SIMULATION ONLY - no real address',teamTimezone:'UTC',workingStart:9,workingEnd:18,minGapMinutes:2,autoBook:true};await db.Settings.create(settings);await db.Account.create({key:'google',email:'sender@fixture.test'});
+ const company=await Company.create({websiteKey:'fictional.fixture.test',website:'https://fictional.fixture.test/',name:'Fictional Business (SIMULATION)',status:'researched',research:{checkedPages:[{url:'https://fictional.fixture.test/'}],observations:[{id:'fixture-observation',kind:'contact',text:'A contact page was found.',sourceUrl:'https://fictional.fixture.test/contact'}]}});
+ const contact=await db.Contact.create({company:company._id,email:'recipient@fixture.test',timezone:'Europe/London',permission:{basis:'opt-in',evidence:'SIMULATED recipient consent; not real.',confirmedAt:clock},verification:{status:'confirmed',evidence:'SIMULATED contact ownership; not real.',checkedAt:clock}});
+ const campaign=await db.Campaign.create({name:'Isolated simulation',status:'active',serviceSlug:'web-development',policyRevision:1,createdBy:'fixture'});
+ const thread=await db.Thread.create({company:company._id,contact:contact._id,campaign:campaign._id});
+ const provider={async load(){return {email:'sender@fixture.test'};},async thread(){return [...mail];},async bounces(){return [];},async send(v){const id='mail'+(sent.length+1);sent.push({...v,id});mail.push({id,threadId:'fixturethread',from:'sender@fixture.test',subject:v.subject,text:v.body,messageId:v.messageId,internalDate:+clock,headers:{},labels:['SENT']});return {id,threadId:'fixturethread'};},async reconcile(id){const m=sent.find(m=>m.messageId===id);return m?{id:m.id,threadId:'fixturethread'}:null;},async busy(){return [...events.values()].map(e=>({start:e.start.dateTime,end:e.end.dateTime}));},async getEvent(_,id){return events.get(id)||null;},async book({id,slot,recipient,thread}){const record={id,status:'confirmed',start:{dateTime:slot.start},end:{dateTime:slot.end},attendees:[{email:recipient}],extendedProperties:{private:{cchThread:String(thread)}},htmlLink:'https://calendar.google.com/calendar/event?eid=SIMULATION',hangoutLink:'https://meet.google.com/simulation-only'};events.set(id,record);return record;}};
+ const engine=createEngine({models:db,Company,provider,env,now:()=>clock,services:async()=>[{title:'Website Development',slug:'web-development',shortDescription:'Custom business website development.'}],draft:(c,s)=>({subject:'Question about your online customer journey',body:'Hello,\n\nThe checked website includes a contact route. CoffeeCODEHub provides '+s.title+'. Which part of your customer journey would you most like to improve?',evidenceIds:['fixture-observation'],generationMode:'simulation-evidence-template'}),answer:async q=>({text:'CoffeeCODEHub offers custom website development. An exact project quotation requires the team to confirm the requirements.',intent:'services',sources:[{id:'simulation-approved-source'}],mode:'simulation-approved-knowledge'})});
+ function inbound(text,extra={}){clock=new Date(+clock+180000);const m={id:'incoming'+(mail.length+1),threadId:'fixturethread',from:contact.email,subject:'Re: Question about your online customer journey',text,headers:{},internalDate:+clock,messageId:`<in${mail.length}@fixture.test>`,...extra};mail.push(m);return m;}
+ function advance(ms=180000){clock=new Date(+clock+ms);}
+ return {db,Company,env,provider,engine,company,contact,campaign,thread,sent,mail,events,inbound,advance,now:()=>clock};
+}
+async function runSimulation(){
+ const f=await fixture(),steps=[];
+ async function step(name,operation){await operation();const thread=await f.db.Thread.findById(f.thread._id).lean();steps.push({name,capturedEmails:f.sent.length,calendarEvents:f.events.size,stage:thread.stage,mode:thread.mode,latestText:f.sent.at(-1)?.body?.split('\n—\n')[0]||'',note:'In-memory fixtures only; no real email, discovery, Google account or calendar used.'});}
+ await step('1. Eligible prospect receives a personalised outreach message',()=>f.engine.tick());
+ await step('2. Client asks a service question; agent replies from approved knowledge',async()=>{f.inbound('Do you build business websites?');await f.engine.tick();});
+ await step('3. Client asks for a meeting; availability-checked choices are offered',async()=>{f.inbound('Can we schedule a meeting?');await f.engine.tick();});
+ await step('4. Client confirms BOOK A; one calendar event is created',async()=>{f.inbound('BOOK A');await f.engine.tick();});
+ await step('5. Repeated worker cycle does not duplicate the booking',async()=>{f.advance();await f.engine.tick();});
+ await step('6. Client opts out; sending stops',async()=>{f.inbound('STOP emailing me');await f.engine.tick();});
+ return {mode:'ISOLATED SIMULATION',externalRequests:0,realEmailsSent:0,realMeetingsBooked:0,steps,passed:f.sent.length===4&&f.events.size===1&&f.db.Thread.rows[0].mode==='stopped',disclaimer:'This proves the tested code path using simulated providers, not a successful live Gmail/Calendar integration.'};
+}
+module.exports={fixture,runSimulation};

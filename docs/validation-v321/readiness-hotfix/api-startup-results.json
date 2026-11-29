@@ -1,0 +1,22 @@
+{
+  "freshExtractNpmCi": "passed",
+  "checks": [
+    {
+      "command": "npm run deploy:check -- --config-only",
+      "exitCode": 0,
+      "configurationReady": true,
+      "databaseVerified": false,
+      "readyForSelectedTarget": false,
+      "externalMessagesSent": 0
+    },
+    {
+      "command": "npm run sales:check -- --config-only",
+      "exitCode": 0,
+      "configurationReady": true,
+      "databaseVerified": false,
+      "readyForSelectedTarget": false,
+      "externalMessagesSent": 0
+    }
+  ],
+  "providersContacted": false
+}

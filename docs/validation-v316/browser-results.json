@@ -1,0 +1,141 @@
+[
+  {
+    "name": "1440px: autoplay under OS reduced-motion",
+    "passed": true,
+    "details": {
+      "paused": false,
+      "time": 0.536719,
+      "muted": true,
+      "loop": true,
+      "controls": false,
+      "inline": true,
+      "aria": "true"
+    }
+  },
+  {
+    "name": "1440px: no Play/source overlay or controls",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "1440px: no horizontal overflow",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "native MP4 looping",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "offscreen video pauses",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "newly visible editing video starts",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "return to viewport resumes",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "React StrictMode source change plays",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "visibility handler pauses hidden page",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "visibility handler resumes page",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "missing video shows poster without Play/source UI",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "unmount/remount releases pending playback",
+    "passed": true,
+    "details": []
+  },
+  {
+    "name": "1440px: no React runtime exceptions",
+    "passed": true,
+    "details": []
+  },
+  {
+    "name": "768px: autoplay under OS reduced-motion",
+    "passed": true,
+    "details": {
+      "paused": false,
+      "time": 0.524725,
+      "muted": true,
+      "loop": true,
+      "controls": false,
+      "inline": true,
+      "aria": "true"
+    }
+  },
+  {
+    "name": "768px: no Play/source overlay or controls",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "768px: no horizontal overflow",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "768px: no React runtime exceptions",
+    "passed": true,
+    "details": []
+  },
+  {
+    "name": "390px: autoplay under OS reduced-motion",
+    "passed": true,
+    "details": {
+      "paused": false,
+      "time": 0.532564,
+      "muted": true,
+      "loop": true,
+      "controls": false,
+      "inline": true,
+      "aria": "true"
+    }
+  },
+  {
+    "name": "390px: no Play/source overlay or controls",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "390px: no horizontal overflow",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "390px: no React runtime exceptions",
+    "passed": true,
+    "details": []
+  },
+  {
+    "name": "autoplay rejection does not expose Play UI",
+    "passed": true,
+    "details": null
+  },
+  {
+    "name": "first interaction recovers rejected play",
+    "passed": true,
+    "details": null
+  }
+]

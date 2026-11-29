@@ -1,0 +1,10 @@
+const r=require('express').Router();
+const auth=require('../middleware/auth');
+const upload=require('../middleware/upload');
+const multer=require('multer');
+const c=require('../controllers/mediaController');
+const video=multer({storage:multer.memoryStorage(),limits:{fileSize:50*1024*1024,files:1,fields:5},fileFilter:(req,file,cb)=>cb(null,/^(video\/(mp4|webm)|application\/octet-stream)$/.test(file.mimetype)||/\.(mp4|webm)$/i.test(file.originalname))});
+r.get('/status',auth,c.status);
+r.post('/',auth,upload.single('file'),c.upload);
+r.post('/video',auth,video.single('file'),c.video);
+module.exports=r;

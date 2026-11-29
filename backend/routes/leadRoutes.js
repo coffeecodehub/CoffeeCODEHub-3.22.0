@@ -1,0 +1,10 @@
+const r=require('express').Router(),c=require('../controllers/leadController'),auth=require('../middleware/auth');
+const rateLimit=require('express-rate-limit');
+const createLimit=rateLimit({windowMs:60*60*1000,max:10,standardHeaders:true,legacyHeaders:false,message:{success:false,message:'Too many project requests. Please try again later.'}});
+r.post('/',createLimit,c.create);
+r.get('/export',auth,c.exportExcel);
+r.get('/',auth,c.list);
+r.get('/:id',auth,c.get);
+r.put('/:id',auth,c.update);
+r.delete('/:id',auth,c.remove);
+module.exports=r;

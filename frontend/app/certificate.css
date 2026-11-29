@@ -1,0 +1,33 @@
+/* Reference-faithful coffeeCODEhub Certificate of Appreciation. */
+.cch-cert-document {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  aspect-ratio: 893 / 657;
+  overflow: hidden;
+  container-type: inline-size;
+  background: #fff;
+  color: #09183c;
+  box-shadow: 0 20px 65px rgba(9, 25, 65, .14);
+}
+.cch-cert-art { position:absolute; inset:0; width:100%; height:100%; object-fit:fill; pointer-events:none; user-select:none; }
+.cch-cert-brand { position:absolute; width:30.4%; left:35.1%; top:8.3%; height:8.8%; object-fit:contain; }
+.cch-cert-watermark { position:absolute; top:74.5%; left:32%; width:36%; color:#0e285b; font:700 2.1cqw Georgia,serif; letter-spacing:.07em; text-align:center; opacity:.045; user-select:none; pointer-events:none; }
+.cch-cert-recipient { position:absolute; top:46.8%; left:15%; width:70%; height:15%; display:flex; align-items:center; justify-content:center; text-align:center; white-space:nowrap; overflow:hidden; color:#09245e; font-family:'Edwardian Script ITC','Bickham Script Pro 3','Z003','URW Chancery L','Brush Script MT','Segoe Script',cursive; font-style:italic; font-weight:400; font-size:8.8cqw; letter-spacing:-.04em; line-height:1.1; text-shadow:0 0 1px rgba(153,101,12,.2); }
+.cch-cert-signature { position:absolute; top:74.5%; width:23.2%; height:17.5%; display:flex; flex-direction:column; align-items:center; text-align:center; justify-content:flex-start; font-family: Georgia,'Times New Roman',serif; color:#1a2443; }
+.cch-cert-signature-ceo { left:12.3%; } .cch-cert-signature-founder { right:12.3%; }
+.cch-cert-signature-image { position:absolute; width:95%; height:45%; top:0; left:2.5%; object-fit:contain; object-position:center bottom; mix-blend-mode:multiply; }
+.cch-cert-role { position:absolute;top:65%;display:block; font-size:1.38cqw; letter-spacing:.20em; white-space:nowrap; line-height:1.2; }
+.cch-cert-signer-name { position:absolute;top:82%;display:block; font-size:1.24cqw; white-space:nowrap; max-width:100%; text-overflow:ellipsis; overflow:hidden; }
+.cch-cert-number { position:absolute; left:38%; width:24%; bottom:4.2%; text-align:center; color:#43608f; font:400 1.06cqw Georgia,serif; letter-spacing:.15em; }
+@media print {
+  @page { size: A4 landscape; margin: 0; }
+  html, body { margin:0!important; padding:0!important; background:#fff!important; -webkit-print-color-adjust:exact!important; print-color-adjust:exact!important; }
+  .certificate-toolbar, .certificate-instructions { display:none!important; }
+  .certificate-page { padding:0!important; margin:0!important; min-height:0!important; background:white!important; display:flex!important; justify-content:center!important; align-items:center!important; }
+  .certificate-page .cch-cert-document { width:281mm!important; height:210mm!important; max-width:none!important; margin:0 auto!important; box-shadow:none!important; page-break-inside:avoid; break-inside:avoid; }
+}
+
+.cch-cert-stamp{position:absolute;left:41.8%;top:69.8%;width:16.4%;height:22%;object-fit:contain;mix-blend-mode:multiply}
+
+.cch-cert-brand{display:none}.cch-cert-watermark{display:none}.cch-cert-recipient{font-family:Georgia,serif;font-weight:700;font-style:italic;letter-spacing:-.04em}.cch-cert-signature-image{height:58%;width:100%;left:0}.cch-cert-role{font-size:1.1cqw}.cch-cert-signer-name{font-size:1.25cqw;font-weight:700}

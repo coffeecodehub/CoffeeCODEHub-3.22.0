@@ -1,0 +1,251 @@
+{"text": "Can you build my business website?", "intent": "website"}
+{"text": "I want a new company website", "intent": "website"}
+{"text": "How do I get a responsive website made?", "intent": "website"}
+{"text": "Do you develop ecommerce-ready websites?", "intent": "website"}
+{"text": "I need a Next.js website for my startup", "intent": "website"}
+{"text": "Can you redesign our website?", "intent": "website"}
+{"text": "Can you build a landing page?", "intent": "website"}
+{"text": "What technologies do you use for web development?", "intent": "website"}
+{"text": "Can you create a portfolio website?", "intent": "website"}
+{"text": "Need a fast website with a CMS", "intent": "website"}
+{"text": "Website development services please", "intent": "website"}
+{"text": "Do you make corporate websites?", "intent": "website"}
+{"text": "Mujhe professional website banwani hai", "intent": "website"}
+{"text": "Meri website redesign krni hai", "intent": "website"}
+{"text": "Aap web development krte ho?", "intent": "website"}
+{"text": "Mujhe online website chahiye", "intent": "website"}
+{"text": "business website ki development karni hai", "intent": "website"}
+{"text": "web application banwana hai", "intent": "website"}
+{"text": "ایک ویب سائٹ بنوانی ہے", "intent": "website"}
+{"text": "ویب ڈویلپمنٹ کی سہولت ہے؟", "intent": "website"}
+{"text": "Website ko responsive kr do", "intent": "website"}
+{"text": "Kya aap Next JS par website banatay hain?", "intent": "website"}
+{"text": "Build my company landing page", "intent": "website"}
+{"text": "I need a website for my shop", "intent": "website"}
+{"text": "Can you build an Android app?", "intent": "mobile"}
+{"text": "I need an iOS mobile application", "intent": "mobile"}
+{"text": "Do you offer Flutter apps?", "intent": "mobile"}
+{"text": "How much planning is needed for a mobile app?", "intent": "mobile"}
+{"text": "Mobile app development for my business", "intent": "mobile"}
+{"text": "Can you make a cross-platform app?", "intent": "mobile"}
+{"text": "I need a restaurant mobile app", "intent": "mobile"}
+{"text": "Need React Native development", "intent": "mobile"}
+{"text": "How do you build a delivery app?", "intent": "mobile"}
+{"text": "Do you support Play Store app releases?", "intent": "mobile"}
+{"text": "Mujhe mobile app banwani hai", "intent": "mobile"}
+{"text": "Android app ki development?", "intent": "mobile"}
+{"text": "iPhone ki application chahiye", "intent": "mobile"}
+{"text": "Flutter ka app bana saktay ho?", "intent": "mobile"}
+{"text": "Meri app update karni hai", "intent": "mobile"}
+{"text": "iOS aur android dono app chahiye", "intent": "mobile"}
+{"text": "موبائل ایپ کیسے بنواؤں؟", "intent": "mobile"}
+{"text": "اینڈرائیڈ ایپ چاہیے", "intent": "mobile"}
+{"text": "Can you develop mobile screens?", "intent": "mobile"}
+{"text": "Please make a smartphone app", "intent": "mobile"}
+{"text": "Application ki coding aap krte ho?", "intent": "mobile"}
+{"text": "Build an app for my clients", "intent": "mobile"}
+{"text": "Do you make custom business software?", "intent": "software"}
+{"text": "Need a CRM for my company", "intent": "software"}
+{"text": "Can you automate our office workflows?", "intent": "software"}
+{"text": "I need an admin dashboard system", "intent": "software"}
+{"text": "Do you build SaaS portals?", "intent": "software"}
+{"text": "Need an inventory management system", "intent": "software"}
+{"text": "Custom backend API development", "intent": "software"}
+{"text": "Automate manual work in our company", "intent": "software"}
+{"text": "I want an HR management portal", "intent": "software"}
+{"text": "We need database integration", "intent": "software"}
+{"text": "Software development ki service chahiye", "intent": "software"}
+{"text": "Custom software bna do", "intent": "software"}
+{"text": "Dashboard aur database ka kam", "intent": "software"}
+{"text": "Mujhe ERP system banwana hay", "intent": "software"}
+{"text": "Business automation ka project hai", "intent": "software"}
+{"text": "Employee portal chahiye", "intent": "software"}
+{"text": "کمپنی کے لیے سافٹ ویئر چاہیے", "intent": "software"}
+{"text": "Can you integrate existing software APIs?", "intent": "software"}
+{"text": "Need a reservation management backend", "intent": "software"}
+{"text": "Internal business tools ka solution", "intent": "software"}
+{"text": "Can you build role-based software?", "intent": "software"}
+{"text": "Can you design a UI/UX experience?", "intent": "design"}
+{"text": "Need Figma website mockups", "intent": "design"}
+{"text": "Do you make mobile app wireframes?", "intent": "design"}
+{"text": "I want a prototype before development", "intent": "design"}
+{"text": "Can you improve the navigation design?", "intent": "design"}
+{"text": "Need product design help", "intent": "design"}
+{"text": "Can you design a new dashboard interface?", "intent": "design"}
+{"text": "UX research and user flows needed", "intent": "design"}
+{"text": "We need a design system", "intent": "design"}
+{"text": "UI design ka kam krwana hai", "intent": "design"}
+{"text": "Mujhe Figma design chahiye", "intent": "design"}
+{"text": "Logo and branding design?", "intent": "design"}
+{"text": "User experience behtar karni hai", "intent": "design"}
+{"text": "Prototype bana skte ho?", "intent": "design"}
+{"text": "Mobile screens ka UI chahiye", "intent": "design"}
+{"text": "ڈیزائن اور فگما کی سہولت ہے؟", "intent": "design"}
+{"text": "Can you create responsive designs?", "intent": "design"}
+{"text": "Need interface mockup", "intent": "design"}
+{"text": "Can you make a sleek app design?", "intent": "design"}
+{"text": "Our site needs better visual hierarchy", "intent": "design"}
+{"text": "Design our customer journey", "intent": "design"}
+{"text": "Do you offer technical SEO?", "intent": "seo"}
+{"text": "How will my business rank on Google?", "intent": "seo"}
+{"text": "Can you improve search engine visibility?", "intent": "seo"}
+{"text": "Do you do GEO for AI search?", "intent": "seo"}
+{"text": "Need schema markup and sitemap", "intent": "seo"}
+{"text": "Can you guarantee first Google ranking?", "intent": "seo"}
+{"text": "Help me optimize page speed and metadata", "intent": "seo"}
+{"text": "Do you build backlinks?", "intent": "seo"}
+{"text": "Can you audit my site SEO?", "intent": "seo"}
+{"text": "Website search ranking problem", "intent": "seo"}
+{"text": "Mujhe SEO karwani hai", "intent": "seo"}
+{"text": "Google pe rank kesay karen?", "intent": "seo"}
+{"text": "Meri site par traffic search se nahi aa raha", "intent": "seo"}
+{"text": "Aap GEO optimization krte hain?", "intent": "seo"}
+{"text": "Backlinks aur indexing ka kya scene hai", "intent": "seo"}
+{"text": "گوگل پر رینکنگ کیسے آئے گی؟", "intent": "seo"}
+{"text": "Search console errors fix karna", "intent": "seo"}
+{"text": "Optimize our local SEO", "intent": "seo"}
+{"text": "Can you help with structured data?", "intent": "seo"}
+{"text": "What are your SEO services?", "intent": "seo"}
+{"text": "Do you manage social media marketing?", "intent": "marketing"}
+{"text": "Need Facebook and Instagram campaigns", "intent": "marketing"}
+{"text": "Help with paid ads", "intent": "marketing"}
+{"text": "Can you run digital advertising campaigns?", "intent": "marketing"}
+{"text": "Social media content strategy", "intent": "marketing"}
+{"text": "Do you manage social posts for businesses?", "intent": "marketing"}
+{"text": "Need content calendar planning", "intent": "marketing"}
+{"text": "Can you manage lead generation ads?", "intent": "marketing"}
+{"text": "Marketing performance analytics", "intent": "marketing"}
+{"text": "Digital marketing campaign chahiye", "intent": "marketing"}
+{"text": "Instagram marketing krwana hai", "intent": "marketing"}
+{"text": "Ads chalani hain Facebook par", "intent": "marketing"}
+{"text": "Mujhe social media manager chahiye", "intent": "marketing"}
+{"text": "Marketing se clients kese milen gay?", "intent": "marketing"}
+{"text": "Social media ki post banana", "intent": "marketing"}
+{"text": "سوشل میڈیا مارکیٹنگ چاہیے", "intent": "marketing"}
+{"text": "Run a lead campaign", "intent": "marketing"}
+{"text": "Build our content plan", "intent": "marketing"}
+{"text": "Can you promote my store?", "intent": "marketing"}
+{"text": "Need video ads strategy", "intent": "marketing"}
+{"text": "Do you edit short videos?", "intent": "video"}
+{"text": "Need Instagram Reels editing", "intent": "video"}
+{"text": "Can you make a promo video?", "intent": "video"}
+{"text": "Edit our product advertisement", "intent": "video"}
+{"text": "Need short form video editing", "intent": "video"}
+{"text": "Can you add subtitles to my clips?", "intent": "video"}
+{"text": "Video post production service?", "intent": "video"}
+{"text": "We need social media video content", "intent": "video"}
+{"text": "Edit corporate footage", "intent": "video"}
+{"text": "Mujhe video edit karwani hai", "intent": "video"}
+{"text": "Reels editing kitne ki hoti hai", "intent": "video"}
+{"text": "Video editing ki service chahiye", "intent": "video"}
+{"text": "Marketing video banana hai", "intent": "video"}
+{"text": "Promo clip me effects laganay hain", "intent": "video"}
+{"text": "Capcut video editing krte ho?", "intent": "video"}
+{"text": "ویڈیو ایڈیٹنگ کرنی ہے", "intent": "video"}
+{"text": "Create a brand video", "intent": "video"}
+{"text": "Can you edit TikTok clips?", "intent": "video"}
+{"text": "Need a product walkthrough video", "intent": "video"}
+{"text": "Short videos for our website", "intent": "video"}
+{"text": "How much does a website cost?", "intent": "pricing"}
+{"text": "Please give a quotation", "intent": "pricing"}
+{"text": "What are your rates?", "intent": "pricing"}
+{"text": "How much for an app?", "intent": "pricing"}
+{"text": "Do you offer a discount?", "intent": "pricing"}
+{"text": "What is the estimated budget?", "intent": "pricing"}
+{"text": "What are your monthly fees?", "intent": "pricing"}
+{"text": "Is the first consultation free?", "intent": "pricing"}
+{"text": "Can I get a price estimate?", "intent": "pricing"}
+{"text": "Do you have service packages?", "intent": "pricing"}
+{"text": "Website kitne mein banegi?", "intent": "pricing"}
+{"text": "Mujhe price batao", "intent": "pricing"}
+{"text": "App ki qeemat kitni hai?", "intent": "pricing"}
+{"text": "Monthly charges kya hain?", "intent": "pricing"}
+{"text": "Kitna budget lagega?", "intent": "pricing"}
+{"text": "Kya koi discount hai?", "intent": "pricing"}
+{"text": "قیمت کیا ہوگی؟", "intent": "pricing"}
+{"text": "Rate list send kro", "intent": "pricing"}
+{"text": "Quotation chahiye mujhe", "intent": "pricing"}
+{"text": "Please share your price list", "intent": "pricing"}
+{"text": "Cost and timeline details", "intent": "pricing"}
+{"text": "I want to speak to a human agent", "intent": "human"}
+{"text": "Please connect me to a real person", "intent": "human"}
+{"text": "Human support please", "intent": "human"}
+{"text": "Can I talk with a representative?", "intent": "human"}
+{"text": "Transfer my chat to a staff member", "intent": "human"}
+{"text": "Take me to a live agent", "intent": "human"}
+{"text": "I need an actual person on chat", "intent": "human"}
+{"text": "Ask your team to contact me", "intent": "human"}
+{"text": "I want to speak with your manager", "intent": "human"}
+{"text": "Human takeover requested", "intent": "human"}
+{"text": "Mujhe insaan se baat karni hai", "intent": "human"}
+{"text": "Human agent se connect karo", "intent": "human"}
+{"text": "Mujhe real person chahiye", "intent": "human"}
+{"text": "Koi staff member online hai?", "intent": "human"}
+{"text": "Mujhe call kar lo", "intent": "human"}
+{"text": "Admin se baat karwao", "intent": "human"}
+{"text": "کسی انسان سے بات کرنی ہے", "intent": "human"}
+{"text": "لائیو ایجنٹ چاہیے", "intent": "human"}
+{"text": "Can a person reply instead of AI?", "intent": "human"}
+{"text": "Switch off the bot and connect staff", "intent": "human"}
+{"text": "Talk to human support", "intent": "human"}
+{"text": "How can I get my certificate?", "intent": "certificate"}
+{"text": "Where is my certificate request?", "intent": "certificate"}
+{"text": "My certificate download is not working", "intent": "certificate"}
+{"text": "How to check my application status?", "intent": "certificate"}
+{"text": "Can I take the join-team quiz?", "intent": "certificate"}
+{"text": "I submitted an application but need a certificate", "intent": "certificate"}
+{"text": "How do I access the applicant portal?", "intent": "certificate"}
+{"text": "I want to join the team", "intent": "certificate"}
+{"text": "Are there internships?", "intent": "certificate"}
+{"text": "How do I apply for a role?", "intent": "certificate"}
+{"text": "Certificate kahan se milega?", "intent": "certificate"}
+{"text": "Mera application portal open nahi hota", "intent": "certificate"}
+{"text": "Team join karni hai", "intent": "certificate"}
+{"text": "Quiz kab milega?", "intent": "certificate"}
+{"text": "Internship certificate chahiye", "intent": "certificate"}
+{"text": "Mujhe team mein apply karna hai", "intent": "certificate"}
+{"text": "سرٹیفکیٹ کیسے ملے گا؟", "intent": "certificate"}
+{"text": "Job application status check karna hai", "intent": "certificate"}
+{"text": "I need assessment login", "intent": "certificate"}
+{"text": "How do I download my joining certificate?", "intent": "certificate"}
+{"text": "What is your email address?", "intent": "contact"}
+{"text": "How can I contact CoffeeCODEHub?", "intent": "contact"}
+{"text": "Do you have a WhatsApp number?", "intent": "contact"}
+{"text": "Where is your office?", "intent": "contact"}
+{"text": "Share your contact phone number", "intent": "contact"}
+{"text": "How do I send a project brief?", "intent": "contact"}
+{"text": "Can I email your team?", "intent": "contact"}
+{"text": "Do you have a contact page?", "intent": "contact"}
+{"text": "How can I reach you?", "intent": "contact"}
+{"text": "Apka contact number kya hai?", "intent": "contact"}
+{"text": "Email address bata dein", "intent": "contact"}
+{"text": "WhatsApp per kaise rabta karein", "intent": "contact"}
+{"text": "Kahan office hai?", "intent": "contact"}
+{"text": "Mujhe aapse contact karna hai", "intent": "contact"}
+{"text": "Apni company ka number dein", "intent": "contact"}
+{"text": "فون نمبر کیا ہے؟", "intent": "contact"}
+{"text": "ای میل پر کیسے رابطہ ہوگا؟", "intent": "contact"}
+{"text": "I need your location", "intent": "contact"}
+{"text": "What are your support contacts?", "intent": "contact"}
+{"text": "Where to submit my information?", "intent": "contact"}
+{"text": "Hello", "intent": "general"}
+{"text": "Hi there", "intent": "general"}
+{"text": "Assalam o alaikum", "intent": "general"}
+{"text": "Good morning", "intent": "general"}
+{"text": "Hey", "intent": "general"}
+{"text": "Thank you", "intent": "general"}
+{"text": "Thanks for the reply", "intent": "general"}
+{"text": "How are you?", "intent": "general"}
+{"text": "Can you help?", "intent": "general"}
+{"text": "What does CoffeeCODEHub do?", "intent": "general"}
+{"text": "Tell me about your company", "intent": "general"}
+{"text": "Who are you?", "intent": "general"}
+{"text": "Aap kon hain?", "intent": "general"}
+{"text": "Salam", "intent": "general"}
+{"text": "Shukriya", "intent": "general"}
+{"text": "Mujhe help chahiye", "intent": "general"}
+{"text": "السلام علیکم", "intent": "general"}
+{"text": "شکریہ", "intent": "general"}
+{"text": "Tell me something about your agency", "intent": "general"}
+{"text": "I have a question", "intent": "general"}
+{"text": "Thanks so much", "intent": "general"}

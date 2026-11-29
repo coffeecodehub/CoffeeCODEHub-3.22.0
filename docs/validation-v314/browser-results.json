@@ -1,0 +1,93 @@
+{
+  "tests": [
+    {
+      "test": "React StrictMode: local video autoplays muted without controls or CDN",
+      "pass": true,
+      "detail": {
+        "time": 1.973095,
+        "paused": false,
+        "muted": true,
+        "loop": true,
+        "controls": false,
+        "ready": 4,
+        "source": "http://127.0.0.1:4191/assets/videos/web.mp4?v=314"
+      }
+    },
+    {
+      "test": "Static MP4 server returns video/mp4 and 206 byte ranges",
+      "pass": true,
+      "detail": {
+        "accept-ranges": "bytes",
+        "content-type": "video/mp4",
+        "content-range": "bytes 0-1023/40719"
+      }
+    },
+    {
+      "test": "Local clip reaches end and loops automatically",
+      "pass": true,
+      "detail": {
+        "time": 0.633438,
+        "paused": false
+      }
+    },
+    {
+      "test": "Intersection observer offscreen pause / return resume",
+      "pass": true,
+      "detail": "Paused off-screen and resumed on return"
+    },
+    {
+      "test": "Every service-specific H264 video decodes",
+      "pass": true,
+      "detail": "11 distinct files decoded in Chromium"
+    },
+    {
+      "test": "Reduced motion fallback button actually resumes video",
+      "pass": true,
+      "detail": "Preference respected; explicit opt-in plays"
+    },
+    {
+      "test": "Visitor contacts required; conversation opens via real Express routes",
+      "pass": true,
+      "detail": "Contact gate saved; chat opens"
+    },
+    {
+      "test": "Previously failing Roman Urdu service question receives a real saved answer",
+      "pass": true,
+      "detail": "Grounded website answer, no paid model needed for this FAQ"
+    },
+    {
+      "test": "Slow inference: immediate saved message, live SSE progress, no cleared draft",
+      "pass": true,
+      "detail": "Real streamed progress surfaced before completion; next draft preserved"
+    },
+    {
+      "test": "Lost ACK recovery prevents false timeout and duplicate submissions",
+      "pass": true,
+      "detail": "Connection lost after save recovered from transcript without duplicate/error"
+    },
+    {
+      "test": "Human availability ON cancels in-flight AI and updates visitor header",
+      "pass": true,
+      "detail": "Human switch cancels pending AI publication"
+    },
+    {
+      "test": "Re-open restores saved private conversation and messages",
+      "pass": true,
+      "detail": "Saved session/history restored on re-open (sessionStorage test double in isolated about:blank document)"
+    },
+    {
+      "test": "Mobile chat fits viewport and composer accepts typing",
+      "pass": true,
+      "detail": {
+        "x": 10,
+        "y": 10,
+        "width": 370,
+        "height": 824
+      }
+    }
+  ],
+  "browserPageErrors": [],
+  "fixture": "about:blank document with actual React19 component bundle; sessionStorage test double because sandbox navigation is disabled",
+  "persistence": "in-memory Mongo-shaped test double",
+  "inference": "real retrieval paths plus controlled streamed model fixture; no live Ollama"
+}

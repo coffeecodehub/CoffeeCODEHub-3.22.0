@@ -1,0 +1,123 @@
+[
+  {
+    "file": "frontend/public/assets/videos/web.mp4",
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "width": 960,
+    "height": 540,
+    "duration": 8.0,
+    "audioTracks": 0,
+    "bytes": 40719,
+    "distinctSampleFrames": 3
+  },
+  {
+    "file": "frontend/public/assets/videos/software.mp4",
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "width": 960,
+    "height": 540,
+    "duration": 8.0,
+    "audioTracks": 0,
+    "bytes": 30752,
+    "distinctSampleFrames": 3
+  },
+  {
+    "file": "frontend/public/assets/videos/mobile.mp4",
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "width": 960,
+    "height": 540,
+    "duration": 8.0,
+    "audioTracks": 0,
+    "bytes": 38089,
+    "distinctSampleFrames": 3
+  },
+  {
+    "file": "frontend/public/assets/videos/design.mp4",
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "width": 960,
+    "height": 540,
+    "duration": 8.0,
+    "audioTracks": 0,
+    "bytes": 35631,
+    "distinctSampleFrames": 3
+  },
+  {
+    "file": "frontend/public/assets/videos/wordpress.mp4",
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "width": 960,
+    "height": 540,
+    "duration": 8.0,
+    "audioTracks": 0,
+    "bytes": 35562,
+    "distinctSampleFrames": 3
+  },
+  {
+    "file": "frontend/public/assets/videos/commerce.mp4",
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "width": 960,
+    "height": 540,
+    "duration": 8.0,
+    "audioTracks": 0,
+    "bytes": 27464,
+    "distinctSampleFrames": 3
+  },
+  {
+    "file": "frontend/public/assets/videos/marketing.mp4",
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "width": 960,
+    "height": 540,
+    "duration": 8.0,
+    "audioTracks": 0,
+    "bytes": 26835,
+    "distinctSampleFrames": 3
+  },
+  {
+    "file": "frontend/public/assets/videos/branding.mp4",
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "width": 960,
+    "height": 540,
+    "duration": 8.0,
+    "audioTracks": 0,
+    "bytes": 36554,
+    "distinctSampleFrames": 3
+  },
+  {
+    "file": "frontend/public/assets/videos/teamwork.mp4",
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "width": 960,
+    "height": 540,
+    "duration": 8.0,
+    "audioTracks": 0,
+    "bytes": 36688,
+    "distinctSampleFrames": 3
+  },
+  {
+    "file": "frontend/public/assets/videos/seo.mp4",
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "width": 960,
+    "height": 540,
+    "duration": 8.0,
+    "audioTracks": 0,
+    "bytes": 27379,
+    "distinctSampleFrames": 3
+  },
+  {
+    "file": "frontend/public/assets/videos/video.mp4",
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "width": 960,
+    "height": 540,
+    "duration": 8.0,
+    "audioTracks": 0,
+    "bytes": 51065,
+    "distinctSampleFrames": 3
+  }
+]

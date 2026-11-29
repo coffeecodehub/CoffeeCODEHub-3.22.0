@@ -1,0 +1,479 @@
+{
+  "baseline": "CoffeeCODEHub-V3.7-Updated.zip",
+  "release": "CoffeeCODEHub-V3.8",
+  "note": "No blanket byte-identical UI claim. Home/CSS, media, services and chat changed deliberately for latest requirements; navigation/other page structures and approved logo retained.",
+  "files": [
+    {
+      "path": "frontend/app/(public)/about/page.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/(public)/blog/[slug]/page.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/(public)/blog/page.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/(public)/contact/page.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/(public)/layout.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/(public)/loading.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/(public)/page.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/(public)/project/[id]/page.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/(public)/projects/[id]/page.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/(public)/projects/page.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/(public)/review/page.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/(public)/services/[slug]/page.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/(public)/services/page.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/(public)/team/page.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/admin.css",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/admin/layout.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/admin/page.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/api/revalidate/route.js",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/application/[id]/page.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/application/layout.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/application/page.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/certificate.css",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/certificate/[id]/page.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/globals.css",
+      "status_vs_v37": "modified"
+    },
+    {
+      "path": "frontend/app/layout.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/login/admin/layout.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/login/admin/page.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/not-found.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/robots.js",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/app/sitemap.js",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/apple-touch-icon-v36.png",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/apple-touch-icon-v37.png",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/apple-touch-icon.png",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/approved-logo-original.png",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-mark-v36.svg",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-mark.svg",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-stamp-v36.png",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-stamp-v36.svg",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-stamp-v37.png",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-stamp.png",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-wordmark-light-v36.svg",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-wordmark-v36.svg",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-wordmark-v37.png",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/coffeecodehub-wordmark.svg",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/digital-studio.svg",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/favicon-v36.png",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/favicon-v37.png",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/favicon.png",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/social-card-v36.png",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/social-card-v37.png",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/social-card.png",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/public/brand/support-agent-original.png",
+      "status_vs_v37": "added"
+    },
+    {
+      "path": "frontend/public/brand/support-agent-v38.webp",
+      "status_vs_v37": "added"
+    },
+    {
+      "path": "frontend/src/About.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/Blog.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/BlogDetail.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/CertificatePage.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/Contact.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/Footer.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/Home.jsx",
+      "status_vs_v37": "modified"
+    },
+    {
+      "path": "frontend/src/Navbar.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/ProjectDetail.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/Projects.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/Review.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/ServiceDetail.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/Services.jsx",
+      "status_vs_v37": "modified"
+    },
+    {
+      "path": "frontend/src/Team.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/WhatsappButton.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/components/AboutContent.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/components/AgentAvatar.jsx",
+      "status_vs_v37": "added"
+    },
+    {
+      "path": "frontend/src/components/AssistantLauncher.jsx",
+      "status_vs_v37": "modified"
+    },
+    {
+      "path": "frontend/src/components/BackButton.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/components/CandidateQuiz.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/components/CertificateTemplate.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/components/HeroBackground.jsx",
+      "status_vs_v37": "modified"
+    },
+    {
+      "path": "frontend/src/components/MediaShowcase.jsx",
+      "status_vs_v37": "modified"
+    },
+    {
+      "path": "frontend/src/components/NavigationHistory.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/components/PageBanner.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/components/ProjectAssistant.jsx",
+      "status_vs_v37": "modified"
+    },
+    {
+      "path": "frontend/src/components/Reveal.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/components/ReviewList.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/components/RouterLink.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/components/SEO.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/components/SectionTitle.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/components/ServiceMotion.jsx",
+      "status_vs_v37": "added"
+    },
+    {
+      "path": "frontend/src/components/ServiceRequestModal.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/components/ShowcaseVideo.jsx",
+      "status_vs_v37": "added"
+    },
+    {
+      "path": "frontend/src/components/SiteShell.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/components/SocialLinks.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/components/TeamJoinRequestModal.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/components/admin/DocumentUI.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/components/admin/ImageUpload.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/components/admin/VideoUpload.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/context/SiteProvider.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/context/SiteStateContext.js",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/context/siteDefaults.js",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/context/useSite.js",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/features/admin/AboutMediaManager.jsx",
+      "status_vs_v37": "modified"
+    },
+    {
+      "path": "frontend/src/features/admin/Admin.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/features/admin/AdminLogin.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/features/admin/AdminWorkspace.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/features/admin/BusinessPanel.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/features/admin/CertificateManager.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/features/admin/EmployeeCardManager.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/features/admin/HiringManager.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/features/admin/QuizManager.jsx",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/lib/about-content.js",
+      "status_vs_v37": "modified"
+    },
+    {
+      "path": "frontend/src/lib/api.js",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/lib/brand.js",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/lib/candidate-storage.js",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/lib/data.js",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/lib/media.js",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/lib/metadata.js",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/lib/seo.js",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/lib/server-data.js",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/lib/service-icons.js",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/lib/teamSort.js",
+      "status_vs_v37": "unchanged"
+    },
+    {
+      "path": "frontend/src/lib/video-links.js",
+      "status_vs_v37": "unchanged"
+    }
+  ]
+}

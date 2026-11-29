@@ -1,0 +1,1 @@
+Dependency registry check during this V3.8 editing session failed: EAI_AGAIN registry.npmjs.org. No successful install/build is claimed. The historical V3.7 registry output is separately archived.

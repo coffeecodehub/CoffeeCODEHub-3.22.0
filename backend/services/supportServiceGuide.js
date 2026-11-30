@@ -1,4 +1,4 @@
-const services=require('../../knowledge/services.json');
+const services=require('../knowledge/services.json');
 const normalize=x=>String(x||'').normalize('NFKC').toLowerCase();
 function keyFor(text){
  const q=normalize(text);

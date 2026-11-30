@@ -1,0 +1,518 @@
+[
+  {
+    "key": "website",
+    "slug": "web-development",
+    "title": "Website Development",
+    "category": "Development",
+    "iconIdentifier": "globe",
+    "shortDescription": "Fast, responsive websites and web applications built around your business.",
+    "fullDescription": "We plan and build business websites, blogs, online stores and custom web applications. The best platform depends on who edits the content, what visitors need to do, the integrations you need and your long-term budget. We can help you choose WordPress, React or Next.js instead of choosing a technology before understanding the project.",
+    "keyFeatures": [
+      "Responsive page layouts for phones, tablets and desktops",
+      "Clear navigation, accessible forms and useful validation",
+      "CMS setup or a custom administration workflow where scoped",
+      "Technical SEO foundations: semantic pages, metadata and crawlable content",
+      "Images, loading performance and browser/device testing",
+      "Payment, booking and third-party API integrations where agreed"
+    ],
+    "technologies": [
+      "WordPress / WooCommerce",
+      "React",
+      "Next.js",
+      "Node.js / Express",
+      "PostgreSQL / MongoDB"
+    ],
+    "process": [
+      {
+        "title": "Discover and choose the platform",
+        "description": "Define the audience, page list, content ownership, integrations and acceptance criteria. Compare a content-managed website with a custom web application.",
+        "displayOrder": 0
+      },
+      {
+        "title": "Design the experience",
+        "description": "Map the main visitor journeys, approve wireframes and agree on responsive visual designs before implementation.",
+        "displayOrder": 1
+      },
+      {
+        "title": "Build and connect",
+        "description": "Implement approved pages, CMS or admin flows, forms and the scoped integrations. Review working milestones together.",
+        "displayOrder": 2
+      },
+      {
+        "title": "Test, launch and hand over",
+        "description": "Test core journeys, accessibility and performance, then agree the launch checklist and hand over the agreed source, access and editing guidance.",
+        "displayOrder": 3
+      }
+    ],
+    "timeline": "A small WordPress business site with ready content may be planned around 2–4 weeks; a custom React/Next.js marketing site around 3–6 weeks; a custom web application around 6–12+ weeks. E-commerce, migrations and complex integrations need separate estimates.",
+    "timelineNote": "Illustrative planning ranges only, not a delivery promise. A confirmed schedule follows the agreed scope, ready content and approvals.",
+    "deliverables": [
+      "Agreed responsive pages and functional user journeys",
+      "Configured forms, CMS and integrations included in the scope",
+      "Testing checklist and agreed deployment/handover notes",
+      "Agreed source-code or site access and content-editing guidance"
+    ],
+    "faq": [
+      {
+        "question": "WordPress, React or Next.js: which should I choose?",
+        "answer": "For a blog or content-led business site, WordPress is often practical because non-developers can edit it; plugins need updates and careful selection. React suits highly interactive app interfaces but needs routing and rendering choices. Next.js adds routing and server rendering to React, making it a useful option for custom public sites and web apps; it needs developer-led maintenance. Start with WordPress for a straightforward publishing site, and consider Next.js for custom workflows or integrations."
+      },
+      {
+        "question": "What about an e-commerce website?",
+        "answer": "WooCommerce can suit a content-managed store with standard checkout needs. A custom Next.js storefront can fit unusual product journeys or integrations, but payments, inventory, admin tools and operations need more engineering. We first confirm catalogue size, payment providers, shipping and who manages orders."
+      },
+      {
+        "question": "What affects the price?",
+        "answer": "Page count, custom design, CMS work, checkout, integrations, data migration, content preparation and testing affect the estimate. No fixed CoffeeCODEHub package price is confirmed here. Hosting, domains, subscriptions and third-party fees are agreed separately."
+      },
+      {
+        "question": "Does choosing Next.js guarantee better SEO?",
+        "answer": "No. Server-rendered content can help make pages available to search engines, but content quality, crawlability, page speed, structured metadata and relevant links still matter. A well-built WordPress site can also have strong SEO foundations; no platform guarantees a ranking."
+      },
+      {
+        "question": "Are revisions and maintenance included?",
+        "answer": "Revision rounds, feedback deadlines, bug-fix support and ongoing maintenance must be stated in the agreed proposal. We do not assume unlimited revisions or free lifetime support. Keep domain and hosting ownership, updates and backups explicit."
+      }
+    ],
+    "aliases": [
+      "website-development",
+      "website",
+      "web",
+      "wordpress-development",
+      "ecommerce-development",
+      "software-development"
+    ],
+    "isActive": true,
+    "displayOrder": 0,
+    "formFields": [],
+    "sections": []
+  },
+  {
+    "key": "app",
+    "slug": "mobile-app-development",
+    "title": "App Development",
+    "category": "Development",
+    "iconIdentifier": "mobile",
+    "shortDescription": "Purposeful Android and iOS apps with clear journeys and dependable integrations.",
+    "fullDescription": "We develop mobile apps around the tasks your customers or team need to complete. Discovery covers users, screen flows, data, connectivity and device features before we choose a cross-platform or native approach. The first release focuses on a useful, testable product rather than an unbounded feature list.",
+    "keyFeatures": [
+      "User journeys, responsive mobile screens and accessible interactions",
+      "Login, permissions and account flows where agreed",
+      "Backend APIs, data syncing and administration features",
+      "Push notifications, payments or maps when included in scope",
+      "Android/iOS device testing and release preparation",
+      "Documented handover for the agreed mobile and backend work"
+    ],
+    "technologies": [
+      "Flutter / Dart",
+      "React Native",
+      "Swift / Kotlin when appropriate",
+      "Node.js APIs",
+      "Firebase / database integrations"
+    ],
+    "process": [
+      {
+        "title": "Scope the first release",
+        "description": "Identify the main users, essential screens, offline requirements and device features. Agree what is out of scope.",
+        "displayOrder": 0
+      },
+      {
+        "title": "Prototype key journeys",
+        "description": "Review navigation, onboarding and core actions in a clickable prototype before building.",
+        "displayOrder": 1
+      },
+      {
+        "title": "Develop and integrate",
+        "description": "Implement screens and connect the agreed authentication, backend and device services with regular reviews.",
+        "displayOrder": 2
+      },
+      {
+        "title": "Test and prepare release",
+        "description": "Test real-device journeys, errors and permissions. Prepare agreed store assets and handover; store review remains outside our control.",
+        "displayOrder": 3
+      }
+    ],
+    "timeline": "An initial app MVP can be planned around 8–16+ weeks after scope and design are agreed. Offline syncing, complex roles, hardware features, payments and backend work can extend it; app-store review is separate.",
+    "timelineNote": "Illustrative planning ranges only, not a delivery promise. A confirmed schedule follows the agreed scope, ready content and approvals.",
+    "deliverables": [
+      "Agreed Android/iOS application builds",
+      "Implemented backend/API integrations included in the scope",
+      "Core-flow test results and release checklist",
+      "Agreed source, configuration and handover documentation"
+    ],
+    "faq": [
+      {
+        "question": "Flutter, React Native or native development?",
+        "answer": "Flutter provides a consistent shared interface and Dart codebase. React Native may suit teams already using React and JavaScript/TypeScript. Native Swift/Kotlin can be appropriate for deep device integration or platform-specific experiences, but requires separate platform work. We choose after reviewing your device needs and team."
+      },
+      {
+        "question": "Can my app work offline?",
+        "answer": "Offline work is possible when it is planned: we must decide what data is stored, how changes sync and how conflicts are resolved. It is not an automatic feature of every app."
+      },
+      {
+        "question": "Do you handle app-store approval?",
+        "answer": "Release preparation can be scoped, but store approval and review duration cannot be guaranteed. Developer accounts, policies, fees and required business information are the client’s responsibilities unless agreed otherwise."
+      },
+      {
+        "question": "What drives app cost and timeline?",
+        "answer": "The number of flows, roles, integrations, offline features, device APIs, backend complexity and testing requirements drive the estimate. We need your core use case and target platforms before quoting."
+      },
+      {
+        "question": "What happens after launch?",
+        "answer": "A proposal should define bug-fix support, monitoring, OS compatibility updates and future releases. Ongoing work and revision rounds are agreed, not assumed unlimited."
+      }
+    ],
+    "aliases": [
+      "app-development",
+      "mobile",
+      "app",
+      "android-app-development",
+      "ios-app-development"
+    ],
+    "isActive": true,
+    "displayOrder": 1,
+    "formFields": [],
+    "sections": []
+  },
+  {
+    "key": "social",
+    "slug": "digital-marketing",
+    "title": "Social Media Marketing",
+    "category": "Growth",
+    "iconIdentifier": "bullhorn",
+    "shortDescription": "A clear content plan, consistent publishing and practical campaign reporting.",
+    "fullDescription": "We help plan and manage a social-media presence around your audience, offer and business goals. Work can include content direction, a publishing calendar, campaign assets and reporting. Paid campaigns are scoped separately so creative work, media spend and expectations stay clear.",
+    "keyFeatures": [
+      "Audience, channel and competitor review",
+      "Content pillars, messaging and monthly publishing plans",
+      "Platform-ready creative briefs, captions and scheduled assets",
+      "Approval workflow and publishing support where agreed",
+      "Campaign setup and tracking when included",
+      "Reporting on agreed indicators with practical next actions"
+    ],
+    "technologies": [
+      "Meta Business Suite",
+      "Instagram / Facebook",
+      "LinkedIn",
+      "Canva / Adobe tools",
+      "GA4 / campaign tracking"
+    ],
+    "process": [
+      {
+        "title": "Review the audience and goals",
+        "description": "Confirm target customers, current channels, brand guidelines and measurable campaign objectives.",
+        "displayOrder": 0
+      },
+      {
+        "title": "Build the content calendar",
+        "description": "Plan themes, formats and a practical approval schedule. Agree post volume and content ownership.",
+        "displayOrder": 1
+      },
+      {
+        "title": "Create, approve and publish",
+        "description": "Develop assets and captions, gather feedback and publish or schedule only approved material.",
+        "displayOrder": 2
+      },
+      {
+        "title": "Measure and improve",
+        "description": "Review the agreed performance indicators and use the findings to plan the next content cycle.",
+        "displayOrder": 3
+      }
+    ],
+    "timeline": "Initial channel review and content planning can take 1–2 weeks. Publishing and optimization usually follow an agreed monthly cycle. Results depend on audience, creative, offer, consistency and media spend.",
+    "timelineNote": "Illustrative planning ranges only, not a delivery promise. A confirmed schedule follows the agreed scope, ready content and approvals.",
+    "deliverables": [
+      "Approved content strategy and calendar",
+      "Agreed number of creative assets and captions",
+      "Campaign/tracking setup if included",
+      "Periodic reporting with recommendations"
+    ],
+    "faq": [
+      {
+        "question": "Which platforms should my business use?",
+        "answer": "Choose the channels your customers actually use. Visual consumer offers may fit Instagram/Facebook; B2B expertise may fit LinkedIn. We review the audience and available content rather than opening every channel."
+      },
+      {
+        "question": "Is advertising spend included?",
+        "answer": "Do not assume it is. Media budget, creative production, campaign management and third-party charges must be itemized in the scope."
+      },
+      {
+        "question": "Can you guarantee leads or follower growth?",
+        "answer": "No fixed number of leads, followers or sales is guaranteed. We agree meaningful indicators and improve campaigns based on evidence."
+      },
+      {
+        "question": "Will I approve content before it goes live?",
+        "answer": "An approval workflow and response deadlines should be agreed before publishing. Account access and permissions also need to be defined."
+      },
+      {
+        "question": "Do you reply to all comments and messages?",
+        "answer": "Community management, hours, escalation rules and response targets are separate scope items. Unlimited daily moderation is not implied."
+      }
+    ],
+    "aliases": [
+      "social-media-marketing",
+      "social-media",
+      "marketing"
+    ],
+    "isActive": true,
+    "displayOrder": 2,
+    "formFields": [],
+    "sections": []
+  },
+  {
+    "key": "design",
+    "slug": "ui-ux-design",
+    "title": "UI/UX Design",
+    "category": "Design",
+    "iconIdentifier": "palette",
+    "shortDescription": "Clear user flows, thoughtful interfaces and prototypes ready for development.",
+    "fullDescription": "We design websites and apps so people can understand what to do next. We start with user goals and information structure, then create wireframes and visual designs. Clickable prototypes help test important journeys before your team commits to development.",
+    "keyFeatures": [
+      "User journeys and information architecture",
+      "Wireframes for agreed screens and states",
+      "Responsive high-fidelity interface design",
+      "Reusable components, typography and spacing guidance",
+      "Clickable prototype for important user flows",
+      "Developer handover with states and interaction notes"
+    ],
+    "technologies": [
+      "Figma",
+      "FigJam",
+      "Interactive prototypes",
+      "Component libraries",
+      "Accessibility review"
+    ],
+    "process": [
+      {
+        "title": "Understand the users",
+        "description": "Review goals, existing research, common tasks and any current usability problems.",
+        "displayOrder": 0
+      },
+      {
+        "title": "Map and wireframe",
+        "description": "Arrange content and journeys, then review simple screen layouts before visual styling.",
+        "displayOrder": 1
+      },
+      {
+        "title": "Design and prototype",
+        "description": "Develop the visual direction, reusable components and interactive flows with agreed feedback rounds.",
+        "displayOrder": 2
+      },
+      {
+        "title": "Validate and hand over",
+        "description": "Review usability and accessibility considerations, document states and provide the agreed design files.",
+        "displayOrder": 3
+      }
+    ],
+    "timeline": "A focused 5–10-screen flow may be planned around 2–4 weeks. Larger products, new research, complex design systems and repeated stakeholder reviews require a separate schedule.",
+    "timelineNote": "Illustrative planning ranges only, not a delivery promise. A confirmed schedule follows the agreed scope, ready content and approvals.",
+    "deliverables": [
+      "Agreed editable design files and approved screens",
+      "Clickable prototype for core journeys",
+      "Reusable component/style guidance included in scope",
+      "Developer handover notes and exported assets"
+    ],
+    "faq": [
+      {
+        "question": "Does UI/UX include coding?",
+        "answer": "Not automatically. Design deliverables and implementation are separate scope items. We can discuss development after the design direction is approved."
+      },
+      {
+        "question": "Can you redesign an existing website or app?",
+        "answer": "Yes, we can scope a review of current journeys and prioritize confusing screens. Share the current product, audience and main usability problem."
+      },
+      {
+        "question": "Will the designs work on phones and desktops?",
+        "answer": "Responsive layouts and breakpoints should be specified in the design scope, together with empty, loading and error states."
+      },
+      {
+        "question": "How many revisions do we get?",
+        "answer": "The proposal should define feedback rounds and what counts as a scope change. There is no confirmed unlimited-revision policy."
+      },
+      {
+        "question": "What will the developer receive?",
+        "answer": "Handover can include editable Figma files, components, spacing/typography rules, assets and interaction/state notes for the agreed screens."
+      }
+    ],
+    "aliases": [
+      "uiux",
+      "ui-design",
+      "ux-design"
+    ],
+    "isActive": true,
+    "displayOrder": 3,
+    "formFields": [],
+    "sections": []
+  },
+  {
+    "key": "video",
+    "slug": "video-editing",
+    "title": "Video Editing",
+    "category": "Creative",
+    "iconIdentifier": "camera",
+    "shortDescription": "Purposeful edits, clean pacing and platform-ready video exports.",
+    "fullDescription": "We turn supplied footage into focused stories for social media, product demonstrations and brand communication. The brief defines the audience, key message, format and intended platform. Editing can include cuts, captions, basic color correction, audio cleanup and motion graphics when agreed.",
+    "keyFeatures": [
+      "Footage review, story structure and edit direction",
+      "Pacing, cuts and transitions that support the message",
+      "Captions and platform-safe text layout where agreed",
+      "Basic color matching and audio balancing",
+      "Motion graphics or screen callouts where scoped",
+      "Exports for the agreed aspect ratios and platforms"
+    ],
+    "technologies": [
+      "Adobe Premiere Pro",
+      "DaVinci Resolve",
+      "After Effects",
+      "Caption / audio tools",
+      "H.264 / platform exports"
+    ],
+    "process": [
+      {
+        "title": "Brief and collect assets",
+        "description": "Confirm duration, references, platform, brand rules, licensed music and the available footage.",
+        "displayOrder": 0
+      },
+      {
+        "title": "Create the first cut",
+        "description": "Build the structure and pacing around the approved message before polishing every shot.",
+        "displayOrder": 1
+      },
+      {
+        "title": "Refine the edit",
+        "description": "Apply consolidated feedback, captions, agreed graphics and audio/color finishing.",
+        "displayOrder": 2
+      },
+      {
+        "title": "Export and deliver",
+        "description": "Check final playback, text safe areas and aspect ratios; deliver agreed files and versions.",
+        "displayOrder": 3
+      }
+    ],
+    "timeline": "A straightforward 30–60-second edit with ready footage may be planned around 3–7 business days. Longer videos, footage organization, custom motion graphics and extra versions need a separate estimate.",
+    "timelineNote": "Illustrative planning ranges only, not a delivery promise. A confirmed schedule follows the agreed scope, ready content and approvals.",
+    "deliverables": [
+      "Approved edited video in agreed resolutions and aspect ratios",
+      "Caption files or burned-in captions when scoped",
+      "Agreed thumbnail or cut-down versions",
+      "Project/source files only where explicitly included"
+    ],
+    "faq": [
+      {
+        "question": "Do you film the footage too?",
+        "answer": "This service describes editing supplied footage. Filming, actors, voiceover and location work are not assumed included; they need a separate agreement."
+      },
+      {
+        "question": "Can one video be used on several platforms?",
+        "answer": "Yes, we can scope versions for landscape, square and vertical formats. Reframing, captions and platform lengths may require additional editing time."
+      },
+      {
+        "question": "Who supplies music and stock assets?",
+        "answer": "The scope must identify who supplies or licenses them. We cannot assume an arbitrary song or online clip is cleared for commercial use."
+      },
+      {
+        "question": "Can you add captions and motion graphics?",
+        "answer": "They can be included. Confirm languages, caption accuracy review, graphics complexity and required export formats before quoting."
+      },
+      {
+        "question": "What is the revision policy?",
+        "answer": "Agree the number of consolidated feedback rounds and the deadline for notes. A new concept, replacement footage or extra versions may change the scope."
+      }
+    ],
+    "aliases": [
+      "video",
+      "editing",
+      "video-production"
+    ],
+    "isActive": true,
+    "displayOrder": 4,
+    "formFields": [],
+    "sections": []
+  },
+  {
+    "key": "seo",
+    "slug": "seo-geo",
+    "title": "SEO / GEO",
+    "category": "Growth",
+    "iconIdentifier": "trending",
+    "shortDescription": "Useful content and technical improvements for search and AI-assisted discovery.",
+    "fullDescription": "We review how search engines and AI-assisted search tools can understand your website. Work starts with a technical/content audit, then prioritizes crawlability, page structure, metadata, internal linking and useful answers to real customer questions. GEO complements SEO; neither guarantees a ranking or an AI citation.",
+    "keyFeatures": [
+      "Technical SEO and content opportunity audit",
+      "Search-intent research and page/content planning",
+      "Metadata, heading and internal-link recommendations",
+      "Sitemaps, robots rules and indexing checks where appropriate",
+      "Structured data based on real visible content",
+      "Clear answer-focused content and measurement for GEO"
+    ],
+    "technologies": [
+      "Google Search Console",
+      "GA4",
+      "Lighthouse",
+      "Schema.org structured data",
+      "Crawl / keyword research tools"
+    ],
+    "process": [
+      {
+        "title": "Audit and establish a baseline",
+        "description": "Review indexability, existing content, technical issues and the site’s current measurement setup.",
+        "displayOrder": 0
+      },
+      {
+        "title": "Prioritize the work",
+        "description": "Map queries to pages and rank fixes by impact, effort and the agreed business goals.",
+        "displayOrder": 1
+      },
+      {
+        "title": "Implement and improve content",
+        "description": "Apply scoped technical fixes, strengthen useful content and add factual structured data where appropriate.",
+        "displayOrder": 2
+      },
+      {
+        "title": "Measure and iterate",
+        "description": "Track agreed indicators, verify changes and plan further improvements without promising a specific search position.",
+        "displayOrder": 3
+      }
+    ],
+    "timeline": "An initial audit may take 1–2 weeks, with a prioritized implementation phase of roughly 2–6 weeks depending on the site. Search and AI-discovery results take ongoing work and have no guaranteed deadline.",
+    "timelineNote": "Illustrative planning ranges only, not a delivery promise. A confirmed schedule follows the agreed scope, ready content and approvals.",
+    "deliverables": [
+      "Technical/content audit and prioritized roadmap",
+      "Agreed on-page or technical changes and implementation notes",
+      "Content briefs or revisions included in the scope",
+      "Baseline and follow-up reporting for agreed measures"
+    ],
+    "faq": [
+      {
+        "question": "What is GEO?",
+        "answer": "Generative Engine Optimization is making useful, accurate website information easier for AI-assisted search tools to understand and reference. It is not a guarantee that a particular tool will mention your business."
+      },
+      {
+        "question": "Can you guarantee first place on Google?",
+        "answer": "No. Rankings and AI citations are controlled by external systems. We focus on sound technical foundations, helpful content and measurable improvements."
+      },
+      {
+        "question": "Do you create backlinks?",
+        "answer": "Genuine mentions can be earned through useful resources, relevant partnerships and outreach. We do not promise bulk paid links, spam directories or guaranteed rankings."
+      },
+      {
+        "question": "Is SEO a one-time project?",
+        "answer": "An audit or implementation can be a fixed project, but content, competitors and websites change. Ongoing reporting and improvement should be scoped separately."
+      },
+      {
+        "question": "What access will you need?",
+        "answer": "We may need appropriate access to the CMS, analytics and Search Console for the agreed work. Never send passwords in the public chat; use a secure access-sharing method with the team."
+      }
+    ],
+    "aliases": [
+      "seo",
+      "geo",
+      "search-engine-optimization",
+      "seo-services"
+    ],
+    "isActive": true,
+    "displayOrder": 5,
+    "formFields": [],
+    "sections": []
+  }
+]

@@ -1,5 +1,5 @@
 // Public presentation defaults only. Admin records and their IDs are never rewritten.
-const catalog=require('../../knowledge/services.json');
+const catalog=require('../knowledge/services.json');
 const plain=value=>value?.toObject?value.toObject():value||{};
 const key=value=>String(value||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 function definition(value={}){

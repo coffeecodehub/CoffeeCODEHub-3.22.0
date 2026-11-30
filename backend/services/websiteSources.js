@@ -3,7 +3,7 @@
 const crypto = require('node:crypto');
 const {publicServices} = require('./serviceCatalog');
 const {cleanAnswerText}=require('./websiteAnswerPlan');
-const PUBLIC_ABOUT=require('../../knowledge/about-public.json');
+const PUBLIC_ABOUT=require('../knowledge/about-public.json');
 const clean = value => String(value ?? '').replace(/<script\b[^>]*>[\s\S]*?<\/script\s*>/gi,' ').replace(/<style\b[^>]*>[\s\S]*?<\/style\s*>/gi,' ').replace(/<[^>]+>/g,' ').replace(/&nbsp;|&#160;/gi,' ').replace(/&amp;/gi,'&').replace(/[\u0000-\u001f]/g,' ').replace(/\s+/g,' ').trim();
 const published = x => x && x.isPublished !== false && x.isActive !== false && x.status !== 'draft';
 function splitText(value, limit=700){

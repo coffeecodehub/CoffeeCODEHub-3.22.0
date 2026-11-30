@@ -1,6 +1,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
-const root = path.resolve(__dirname, '../../knowledge');
+const root = path.resolve(__dirname, '../knowledge');
 const clean = s => String(s || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
 const stop = new Set(('the a an in on at is are was were to for with from about this that and or of by you your we our can will have has how what why who ' +
  'i me my want ask know tell please do does could would give get more much also it its them they us company coffeecodehub coffee code hub ' +

@@ -23,7 +23,7 @@ const clean=(s,max=1800)=>typeof s==='string'?s.replace(/<[^>]*>/g,' ').replace(
   portfolio:projects.map(p=>({title:clean(p.title),description:clean([p.shortDescription,p.fullDescription].filter(Boolean).join(' ')),category:clean(p.category)})),
   articles:blogs.map(b=>({title:clean(b.title),description:clean(b.excerpt),category:clean(b.category)})),
   faqs:[...(home?.about?.faqs||[]),...services.flatMap(s=>s.faq||[])].filter(f=>f.question&&f.answer).slice(0,40).map(f=>({question:clean(f.question),answer:clean(f.answer)}))};
- const target=path.resolve(__dirname,'../../knowledge/generated/site.json');await fs.mkdir(path.dirname(target),{recursive:true});await fs.writeFile(target,JSON.stringify(data,null,2)+'\n');
+ const target=path.resolve(__dirname,'../knowledge/generated/site.json');await fs.mkdir(path.dirname(target),{recursive:true});await fs.writeFile(target,JSON.stringify(data,null,2)+'\n');
  console.log('Published website knowledge generated:',target,'services:',services.length,'projects:',projects.length,'blogs:',blogs.length);
  await mongoose.disconnect();
 })().catch(e=>{console.error('Knowledge build failed:',e.message);process.exitCode=1;mongoose.disconnect().catch(()=>{});});

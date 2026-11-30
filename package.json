@@ -6,7 +6,7 @@
     "setup": "npm ci --prefix backend && npm ci --include=dev --prefix frontend",
     "dev:frontend": "npm run dev --prefix frontend",
     "dev:backend": "npm run dev --prefix backend",
-    "build": "npm run build --prefix frontend",
+    "build": "npm ci --prefix backend && npm --prefix backend run build",
     "start:frontend": "npm run start --prefix frontend",
     "start:backend": "npm run start --prefix backend",
     "check": "npm run check --prefix frontend",
@@ -47,7 +47,8 @@
     "test:integration:sales": "node backend/testing/sales-mongo-integration.cjs",
     "test:integration": "npm run test:integration:website && npm run test:integration:sales && npm run test:integration:missions",
     "sales:missions": "npm run sales:missions --prefix backend",
-    "test:integration:missions": "node backend/testing/sales-missions-mongo-integration.cjs"
+    "test:integration:missions": "node backend/testing/sales-missions-mongo-integration.cjs",
+    "start": "node backend/server.js"
   },
   "engines": {
     "node": ">=22.16.0"

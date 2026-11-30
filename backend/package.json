@@ -26,7 +26,8 @@
     "sales:check": "node scripts/sales-agent-preflight.js",
     "jobs:once": "node scripts/managed-jobs.js",
     "deploy:check": "node scripts/sales-agent-preflight.js --target=website",
-    "sales:missions": "node scripts/sales-mission-once.js"
+    "sales:missions": "node scripts/sales-mission-once.js",
+    "build": "node --check server.js"
   },
   "dependencies": {
     "bcryptjs": "^3.0.2",
@@ -41,13 +42,12 @@
     "mongoose": "^9.6.2",
     "multer": "^2.0.2",
     "nodemailer": "10.5.0",
+    "pdf-lib": "^1.17.1",
+    "qrcode": "^1.5.4",
     "resend": "^6.26.0",
     "sharp": "^0.35.5",
-    "slugify": "^1.6.6",
-    "pdf-lib": "^1.17.1",
-    "qrcode": "^1.5.4"
+    "slugify": "^1.6.6"
   },
-  "devDependencies": {},
   "engines": {
     "node": ">=22.16.0"
   }
